@@ -1,0 +1,7 @@
+**/node_modules
+.git
+iphone
+deploy.sh
+docker-compose.yml
+*.apkg
+decks/state.json

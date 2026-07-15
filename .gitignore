@@ -1,0 +1,15 @@
+# Node
+**/node_modules
+
+# Runtime progress DB (seeded to the homelab volume; kept locally for seeding)
+decks/state.json
+
+# Deploy build artifacts
+*.tar
+
+# Anki export packages / backups (large binaries)
+*.apkg
+
+# macOS
+.DS_Store
+.playwright-mcp
