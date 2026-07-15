@@ -1,0 +1,1114 @@
+[
+ {
+  "name": "Dark Psychology",
+  "preset": "Culture",
+  "cfg": {
+   "retention": 0.8,
+   "newPerDay": 5,
+   "revPerDay": 150,
+   "learnSteps": [
+    1,
+    10
+   ],
+   "relearnSteps": [
+    10
+   ],
+   "maxIvl": 365,
+   "order": "random"
+  },
+  "cards": [
+   {
+    "id": 1784043193178,
+    "n": 1784043193177,
+    "q": "<div class=\"front\">Ben Franklin effect</div>",
+    "a": "<div class=\"back\">Someone who does you a favor becomes more likely to like you afterward, reversing the intuition that we only help people we already like. Benjamin Franklin won over a political rival not with kindness but by asking to borrow a rare book, after which the rival began treating him warmly. Cognitive dissonance drives the effect — the helper's brain cannot justify aiding someone they dislike, so it rewrites the attitude to \"I must like him, or I wouldn't have helped.\" Once someone invests effort in you, they unconsciously root for you and protect what they helped build, tying part of their identity to your success. Manipulators plant a series of small requests — lending a pen, explaining a task, giving advice — each acting as a silent hook that entangles the target in false loyalty. The tactic is invisible because the influenced person feels noble and generous for helping, while their emotional script is rewritten without conscious permission. The mind follows the path of least resistance rather than the truth when reconciling actions with feelings.</div><div class=\"ro\">Cineva care îți face o favoare ajunge, ulterior, să te placă mai mult, răsturnând intuiția că ajutăm doar oamenii pe care deja îi plăcem. Benjamin Franklin și-a câștigat un rival politic nu prin amabilitate, ci cerându-i să-i împrumute o carte rară, după care rivalul a început să-l trateze cu căldură. Efectul este condus de disonanța cognitivă — creierul celui care ajută nu poate justifica sprijinirea cuiva pe care nu-l place, așa că își rescrie atitudinea în „trebuie să-mi placă, altfel nu l-aș fi ajutat”. Odată ce cineva investește efort în tine, începe inconștient să țină cu tine și să protejeze ceea ce a ajutat să construiască, legând o parte din identitatea sa de succesul tău. Manipulatorii plantează o serie de cereri mici — împrumutul unui pix, explicarea unei sarcini, oferirea unui sfat — fiecare acționând ca un cârlig tăcut care prinde ținta într-o loialitate falsă. Tactica este invizibilă pentru că persoana influențată se simte nobilă și generoasă pentru că a ajutat, în timp ce scenariul ei emoțional este rescris fără permisiune conștientă. Mintea urmează calea celei mai mici rezistențe, nu adevărul, atunci când reconciliază acțiunile cu sentimentele.</div>"
+   },
+   {
+    "id": 1784043193180,
+    "n": 1784043193179,
+    "q": "<div class=\"front\">Triangulation</div>",
+    "a": "<div class=\"back\">A third party is deliberately introduced into a two-person dynamic to create tension, rivalry, or confusion, letting the manipulator control both sides without appearing overtly aggressive. It is a signature tactic of narcissists, toxic partners, and power-hungry leaders to keep others unbalanced and emotionally dependent. It operates through indirect channels — gossip, twisted retellings of private conversations, strategic praise of someone else in your presence, whispers, glances, and strategic silence. The induced insecurity (&quot;Why do I feel replaced? Why am I jealous?&quot;) chips at self-esteem, making the target more pliable and eager to regain value in the manipulator&#x27;s eyes. Common forms include a partner flirting with or referencing others to trigger insecurity, a parent pitting siblings against each other, and a boss praising one employee in front of another to breed competition. The illusion makes you blame the third person as your rival, while the real weapon is the orchestrator who provokes reactions and then steps back claiming innocence. The victim ends up treating the very person who caused the chaos as the only stable point in it.</div><div class=\"ro\">O terță persoană este introdusă deliberat într-o dinamică de doi, pentru a crea tensiune, rivalitate sau confuzie, permițându-i manipulatorului să controleze ambele părți fără să pară în mod evident agresiv. Este o tactică semnătură a narcisiștilor, a partenerilor toxici și a liderilor însetați de putere, menită să-i mențină pe ceilalți dezechilibrați și dependenți emoțional. Funcționează prin canale indirecte — bârfe, relatări deformate ale conversațiilor private, laude strategice aduse altcuiva în prezența ta, șoapte, priviri și tăceri calculate. Nesiguranța indusă („De ce mă simt înlocuit? De ce sunt gelos?”) erodează stima de sine, făcând ținta mai maleabilă și mai dornică să-și recâștige valoarea în ochii manipulatorului. Forme comune includ un partener care flirtează sau face referire la alții pentru a stârni gelozia, un părinte care își pune copiii unii împotriva altora, sau un șef care laudă un angajat în fața altuia pentru a stârni competiția. Iluzia te face să dai vina pe terța persoană, considerând-o rivalul tău, în timp ce arma reală este orchestratorul care provoacă reacțiile și apoi se retrage, pretinzând nevinovăție. Victima ajunge să trateze exact persoana care a provocat haosul ca fiind singurul punct stabil din el.</div>"
+   },
+   {
+    "id": 1784043193182,
+    "n": 1784043193181,
+    "q": "<div class=\"front\">Negative reinforcement loop</div>",
+    "a": "<div class=\"back\">Behavior is controlled by strategically removing discomfort — relief from inflicted pain is made to feel like a gift — rather than by offering rewards. The manipulator inflicts criticism, silent treatment, or anxiety, then restores warmth the moment you comply, teaching your brain &quot;do what they want and the pain stops.&quot; This conditions you like an animal avoiding a shock; over time you walk on eggshells, preempt their moods, and suppress your needs and identity. The rules keep shifting by design — you are never meant to win, only to keep chasing the feeling of &quot;okay.&quot; It rewires you to associate peace with compliance and surrender, until you thank the person who hurts you simply for not hurting you today.</div><div class=\"ro\">Comportamentul este controlat prin înlăturarea strategică a disconfortului — ușurarea de durerea provocată este făcută să pară un cadou — mai degrabă decât prin oferirea de recompense. Manipulatorul provoacă critici, tratament tăcut sau anxietate, apoi restabilește căldura chiar în clipa în care te conformezi, învățându-ți creierul că „dacă faci ce vrea, durerea se oprește”. Acest lucru te condiționează ca pe un animal care evită un șoc electric; în timp, începi să mergi ca pe ouă, să-i anticipezi stările și să-ți suprimi nevoile și identitatea. Regulile se schimbă mereu, în mod deliberat — nu ești menit să câștigi niciodată, ci doar să alergi continuu după senzația de „e bine”. Te reprogramează să asociezi liniștea cu supunerea și capitularea, până ajungi să-i mulțumești persoanei care te rănește doar pentru că azi nu te-a rănit.</div>"
+   },
+   {
+    "id": 1784043193184,
+    "n": 1784043193183,
+    "q": "<div class=\"front\">Intermittent reinforcement</div>",
+    "a": "<div class=\"back\">Rewards (affection, approval, attention) are delivered unpredictably rather than consistently, creating powerful emotional dependence — described as emotional gambling. Consistent reinforcement builds trust; intermittent reinforcement builds obsession. It mirrors the psychological pattern of slot machines and gambling addiction — not knowing when the reward comes makes the brain work overtime to earn it. Dopamine surges at the anticipation of the reward, not at its receipt, and that anticipation becomes the drug. The toxic partner controls when you feel loved and when you feel worthless; you trap yourself chasing the version of them that once made you feel alive. The vividly remembered highs eclipse the abuse, so you excuse the bad because you are starving for the good. The manipulator gives just enough to keep hope alive but never enough to feel secure, keeping you chasing an emotional jackpot that may never come.</div><div class=\"ro\">Recompensele (afecțiune, aprobare, atenție) sunt oferite imprevizibil, nu constant, creând o dependență emoțională puternică — descrisă drept un fel de „jocuri de noroc emoționale”. Întărirea constantă construiește încredere; întărirea intermitentă construiește obsesie. Ea reproduce tiparul psihologic al aparatelor de tip slot machine și al dependenței de jocuri de noroc — faptul că nu știi când vine recompensa îl face pe creier să muncească suplimentar ca s-o obțină. Dopamina crește în anticiparea recompensei, nu la primirea ei, iar acea anticipare devine drogul propriu-zis. Partenerul toxic controlează când te simți iubit și când te simți fără valoare; te prinzi singur în capcana de a alerga după versiunea lui care cândva te-a făcut să te simți viu. Momentele înălțătoare, ținute minte vivid, eclipsează abuzul, așa că scuzi răul pentru că ești flămând după bine. Manipulatorul oferă exact atât cât să mențină speranța vie, dar niciodată suficient cât să te simți în siguranță, ținându-te să alergi după un jackpot emoțional care s-ar putea să nu vină niciodată.</div>"
+   },
+   {
+    "id": 1784043193186,
+    "n": 1784043193185,
+    "q": "<div class=\"front\">Covert contracts</div>",
+    "a": "<div class=\"back\">One person creates an unspoken mental agreement — &quot;if I do this for you, you will do that for me&quot; — without ever communicating the expectation. On the surface it looks like generosity or love, but underneath an invisible debt is being tallied and entitlement grows. When the secret expectation goes unmet, the manipulator lashes out, withdraws, goes cold, or guilt-trips, leaving you punished for violating a contract you never agreed to. They commonly arise when someone fears rejection or direct communication, hiding desires inside acts of service instead of stating them. Confrontation is met with denial (&quot;I never said I expected anything&quot;) and martyr-framing that paints you as ungrateful. Both sides feel betrayed — the manipulator because the &quot;deal&quot; broke, the target because the care received turns out to have been bait.</div><div class=\"ro\">O persoană creează o înțelegere mentală nerostită — „dacă fac asta pentru tine, tu vei face aia pentru mine” — fără să comunice vreodată așteptarea. La suprafață pare generozitate sau iubire, dar dedesubt se acumulează o datorie invizibilă și crește un sentiment de îndreptățire. Când așteptarea secretă nu este îndeplinită, manipulatorul izbucnește, se retrage, devine rece sau te încarcă cu vinovăție, lăsându-te pedepsit pentru încălcarea unui contract la care nu ai consimțit niciodată. Astfel de contracte apar de obicei atunci când cineva se teme de respingere sau de comunicarea directă, ascunzându-și dorințele în spatele unor „fapte bune” în loc să le exprime. Confruntarea este întâmpinată cu negare („niciodată nu am spus că aștept ceva”) și cu o poziție de martir care te prezintă drept ingrat. Ambele părți se simt trădate — manipulatorul pentru că „înțelegerea” s-a rupt, ținta pentru că grija primită se dovedește a fi fost o momeală.</div>"
+   },
+   {
+    "id": 1784043193188,
+    "n": 1784043193187,
+    "q": "<div class=\"front\">Foot-in-the-mouth technique</div>",
+    "a": "<div class=\"back\">A manipulator first asks how you are feeling; once you politely answer &quot;fine,&quot; compliance with their subsequent request rises sharply.</div><div class=\"ro\">Un manipulator te întreabă mai întâi cum te simți; odată ce răspunzi politicos „bine”, șansele să te conformezi cererii sale ulterioare cresc brusc.</div>"
+   },
+   {
+    "id": 1784043193190,
+    "n": 1784043193189,
+    "q": "<div class=\"front\">Foot-in-the-mouth</div>",
+    "a": "<div class=\"back\">Affirming you are doing well creates a mental contradiction — &quot;if I&#x27;m okay, I should be helpful&quot; — so refusing right after their show of concern feels emotionally wrong. It weaponizes politeness, guilt, and social conditioning; saying no feels like violating an unspoken social rule. It works best when the target is distracted or emotionally off-balance, and is used by salespeople, bosses, friends, and family — sometimes unknowingly.</div><div class=\"ro\">A afirma că îți merge bine creează o contradicție mentală — „dacă sunt bine, ar trebui să fiu de ajutor” — astfel încât să refuzi imediat după acest gest aparent de grijă pare, emoțional, greșit. Tactica transformă politețea, vinovăția și condiționarea socială în arme; a spune nu pare o încălcare a unei reguli sociale nescrise. Funcționează cel mai bine când ținta este distrasă sau dezechilibrată emoțional și este folosită de vânzători, șefi, prieteni și familie — uneori chiar fără ca ei să-și dea seama.</div>"
+   },
+   {
+    "id": 1784043193192,
+    "n": 1784043193191,
+    "q": "<div class=\"front\">Reverse psychology</div>",
+    "a": "<div class=\"back\">Suggesting the opposite of what you want exploits the target&#x27;s instinct to rebel, prove autonomy, or assert control so they do exactly what you intended. It exploits reactance — the emotional response that drives people to reclaim autonomy the moment they sense their freedom of choice is threatened. Telling a stubborn person &quot;you probably won&#x27;t go for it — it&#x27;s not really your thing&quot; flares their ego so the desired idea becomes &quot;theirs.&quot; It works especially well on children, rebels, and authority-averse personalities, but also in adult relationships, negotiations, and sales. Making something feel out of reach or disapproved of makes it desirable — emotional rebellion, not logic. If confronted, the manipulator can truthfully say &quot;I never told you to do it,&quot; and the victim feels smart for &quot;proving them wrong.&quot;</div><div class=\"ro\">A sugera exact opusul a ceea ce vrei exploatează instinctul țintei de a se răzvrăti, de a-și dovedi autonomia sau de a-și afirma controlul, astfel încât ea ajunge să facă exact ce ai intenționat. Tactica exploatează reactanța — răspunsul emoțional care îi împinge pe oameni să-și revendice autonomia în clipa în care simt că libertatea lor de alegere este amenințată. Spunându-i unei persoane încăpățânate „probabil nu te-ai băga — oricum nu e genul tău” îi aprinzi ego-ul, astfel încât ideea dorită devine „a ei”. Funcționează mai ales pe copii, pe rebeli și pe personalitățile care resping autoritatea, dar și în relațiile dintre adulți, în negocieri și în vânzări. Faptul că ceva pare inaccesibil sau dezaprobat îl face dezirabil — este o rebeliune emoțională, nu logică. Dacă este confruntat, manipulatorul poate spune, pe bună dreptate, „niciodată nu ți-am spus să o faci”, iar victima se simte isteață pentru că i-a „demonstrat că greșește”.</div>"
+   },
+   {
+    "id": 1784043193194,
+    "n": 1784043193193,
+    "q": "<div class=\"front\">Gaslighting by omission</div>",
+    "a": "<div class=\"back\">The abuser never lies outright but strategically leaves out key details, so your sense of reality is distorted by what is not said. You notice gaps that don&#x27;t add up, but questions are met with calm deflection — &quot;I didn&#x27;t think it mattered,&quot; &quot;you must have misunderstood,&quot; &quot;I never said that.&quot; Because no explicit lie exists, you can&#x27;t prove deceit, so the doubt turns inward and you blame yourself, becoming anxious and hypervigilant. The manipulator curates the narrative — omitting context, timelines, names, and motivations that would empower you — while wearing a mask of innocence. Over time you stop asking questions and stop trusting your gut, reasoning that &quot;if something were wrong, they would have told me.&quot;</div><div class=\"ro\">Abuzatorul nu minte niciodată în mod direct, dar omite strategic detalii esențiale, astfel încât simțul tău al realității este distorsionat de ceea ce nu se spune. Observi goluri care nu se leagă, dar întrebările tale sunt întâmpinate cu o deviere calmă — „nu am crezut că contează”, „probabil ai înțeles greșit”, „niciodată n-am spus asta”. Pentru că nu există o minciună explicită, nu poți dovedi înșelăciunea, așa că îndoiala se întoarce spre interior și te învinovățești, devenind anxios și hipervigilent. Manipulatorul curatoriază narațiunea — omițând contextul, cronologia, numele și motivațiile care te-ar putea împuternici — în timp ce poartă o mască a nevinovăției. În timp, încetezi să mai pui întrebări și să ai încredere în instinctul tău, raționând că „dacă ceva ar fi fost în neregulă, mi-ar fi spus”.</div>"
+   },
+   {
+    "id": 1784043193196,
+    "n": 1784043193195,
+    "q": "<div class=\"front\">Semantic infiltration</div>",
+    "a": "<div class=\"back\">Emotionally or ideologically loaded language is slipped into everyday communication until the words themselves reshape your thoughts, beliefs, and behavior. Language doesn&#x27;t just describe reality — it creates it; once you adopt their terms, you see the world through their lens and debate within their frame instead of questioning it. Calling surveillance a &quot;security measure,&quot; war &quot;peacekeeping,&quot; or emotional abuse &quot;tough love&quot; shifts your emotional response toward acceptance. Manipulators rename rather than argue facts — your hesitation becomes &quot;fear,&quot; your boundaries &quot;selfishness,&quot; your anger &quot;drama&quot; — and accepting the label once starts the damage. Propagandists, politicians, cult leaders, corporations, and abusers use it — cults coin special terms for outsiders, marketers call consumers &quot;communities,&quot; abusers say &quot;I just have high standards&quot; instead of &quot;I&#x27;m controlling.&quot; There are no threats or demands, just words — beliefs are changed not by argument but by slow infection of meaning.</div><div class=\"ro\">Un limbaj încărcat emoțional sau ideologic este strecurat în comunicarea zilnică până când cuvintele înseși îți remodelează gândurile, convingerile și comportamentul. Limbajul nu doar descrie realitatea — o creează; odată ce adopți termenii lor, vezi lumea prin lentila lor și dezbați în interiorul cadrului lor, în loc să-l pui la îndoială. A numi supravegherea „măsură de securitate”, războiul „menținerea păcii” sau abuzul emoțional „dragoste dură” îți deplasează reacția emoțională spre acceptare. Manipulatorii redenumesc lucrurile în loc să dispute faptele — ezitarea ta devine „frică”, limitele tale devin „egoism”, furia ta devine „dramă” — iar acceptarea etichetei o singură dată declanșează prejudiciul. Propagandiștii, politicienii, liderii de sectă, corporațiile și abuzatorii folosesc această tactică — sectele inventează termeni speciali pentru cei din afară, marketerii numesc consumatorii „comunități”, abuzatorii spun „pur și simplu am standarde înalte” în loc de „sunt un controlor”. Nu există amenințări sau cereri, doar cuvinte — convingerile nu se schimbă prin argumentare, ci printr-o infectare lentă a sensului.</div>"
+   },
+   {
+    "id": 1784043193198,
+    "n": 1784043193197,
+    "q": "<div class=\"front\">Boundary erosion</div>",
+    "a": "<div class=\"back\">A person&#x27;s limits are broken down gradually — a drip of small requests, jokes, and &quot;just this once&quot; — rather than one big violation. The abuser never attacks the core first; each crossing is framed as normal, justified, or loving (&quot;I only check your messages because I care,&quot; &quot;you&#x27;re too sensitive,&quot; &quot;it was just a joke&quot;). Emotional fatigue reshapes reality — each ignored inner alarm quiets your instincts until you second-guess your right to have boundaries at all. The tactic succeeds when you stop defending yourself not because you can&#x27;t, but because you no longer believe you&#x27;re allowed to.</div><div class=\"ro\">Limitele unei persoane sunt erodate treptat — printr-o picurare de cereri mici, glume și „doar de data asta” — mai degrabă decât printr-o singură încălcare mare. Abuzatorul nu atacă niciodată miezul chestiunii de la început; fiecare depășire a limitei este prezentată drept normală, justificată sau plină de afecțiune („îți verific mesajele doar pentru că îmi pasă”, „ești prea sensibil”, „a fost doar o glumă”). Oboseala emoțională remodelează realitatea — fiecare alarmă interioară ignorată îți amorțește instinctele, până ajungi să te îndoiești chiar de dreptul de a avea limite. Tactica reușește atunci când încetezi să te aperi, nu pentru că nu poți, ci pentru că nu mai crezi că ai voie.</div>"
+   },
+   {
+    "id": 1784043193200,
+    "n": 1784043193199,
+    "q": "<div class=\"front\">Love bombing</div>",
+    "a": "<div class=\"back\">Overwhelming affection, constant messages, grand gestures, and rushed declarations are used to hook a target — control dressed as passion, not love. It floods the nervous system with dopamine and overwhelms emotional defenses, creating rapid dependency before you have time to think. Healthy relationships build trust gradually; love bombing races past boundaries, accelerating intimacy at a dangerous pace that keeps you too intoxicated to see red flags. The manipulator studies your needs, wounds, and insecurities, then mirrors back the exact partner you always hoped for, saying things like &quot;we&#x27;re soulmates&quot; within days or weeks. After the bombing, affection becomes inconsistent — withdrawal, criticism, withheld attention — so you start chasing and working for crumbs of the validation that once came freely. The memory of the early high drives you to blame yourself and try harder to recover a version of the person that never actually existed.</div><div class=\"ro\">Afecțiune copleșitoare, mesaje constante, gesturi grandioase și declarații pripite sunt folosite pentru a agăța o țintă — este control deghizat în pasiune, nu iubire adevărată. Inundă sistemul nervos cu dopamină și copleșește apărările emoționale, creând o dependență rapidă înainte să ai timp să gândești. Relațiile sănătoase construiesc încrederea treptat; bombardamentul cu afecțiune trece în goană peste limite, accelerând intimitatea într-un ritm periculos care te ține prea „intoxicat” ca să vezi semnalele de alarmă. Manipulatorul îți studiază nevoile, rănile și nesiguranțele, apoi îți reflectă exact partenerul pe care ți l-ai dorit dintotdeauna, spunând lucruri precum „suntem suflete pereche” în doar câteva zile sau săptămâni. După bombardament, afecțiunea devine inconstantă — retragere, critici, atenție refuzată — astfel încât ajungi să alergi și să muncești pentru firimiturile validării care cândva venea de la sine. Amintirea acelui vârf inițial te face să te învinovățești și să încerci și mai mult să recuperezi o versiune a persoanei care, de fapt, nu a existat niciodată.</div>"
+   },
+   {
+    "id": 1784043193202,
+    "n": 1784043193201,
+    "q": "<div class=\"front\">Information withholding</div>",
+    "a": "<div class=\"back\">The manipulator controls you by deliberately refusing to share critical truths — not lying, just keeping you uninformed so you cannot make informed choices or protect yourself. Knowledge is power — keeping you in the dark keeps you powerless and dependent on their selective storytelling for your sense of reality. Confrontation is met with feigned innocence — &quot;I didn&#x27;t think it mattered,&quot; &quot;you never asked,&quot; &quot;I was protecting you&quot; — making you feel unreasonable for wanting the truth. Your instincts sense something is off but you can&#x27;t prove it, so you question your gut, memory, and worth while the manipulator appears blameless.</div><div class=\"ro\">Manipulatorul te controlează refuzând deliberat să-ți împărtășească adevăruri esențiale — nu minte, ci pur și simplu te ține neinformat, astfel încât să nu poți face alegeri în cunoștință de cauză sau să te protejezi. Cunoașterea înseamnă putere — ținându-te în întuneric, te ține neputincios și dependent de povestirea lui selectivă pentru simțul tău al realității. Confruntarea este întâmpinată cu o nevinovăție prefăcută — „nu am crezut că contează”, „nu m-ai întrebat niciodată”, „te protejam” — făcându-te să te simți nerezonabil pentru că vrei adevărul. Instinctele tale simt că ceva nu e în regulă, dar nu poți dovedi, așa că îți pui la îndoială intuiția, memoria și valoarea proprie, în timp ce manipulatorul pare fără vină.</div>"
+   },
+   {
+    "id": 1784043193204,
+    "n": 1784043193203,
+    "q": "<div class=\"front\">Guilt tripping</div>",
+    "a": "<div class=\"back\">The manipulator turns your morality, responsibility, or love against you, making you feel like the villain for having needs, boundaries, or independence. It works through subtle comments, sighs, and emotional withdrawal — &quot;I guess I&#x27;ll just do it myself, like always,&quot; &quot;after everything I&#x27;ve done for you&quot; — planting seeds of shame rather than attacking directly. It hijacks empathy — the manipulator paints themselves as the victim of your healthy choices, so &quot;I need space&quot; becomes selfish and self-care becomes abandonment. It most often comes from loved ones — parents, partners, friends — who know your emotional pressure points and imply rather than ask, withdrawing love instead of arguing. Every time you give in out of guilt, you teach the manipulator that hurting your heart a little is all it takes to get what they want. It is emotional extortion, not emotional honesty — designed to make you betray yourself so they don&#x27;t have to feel uncomfortable.</div><div class=\"ro\">Manipulatorul îți întoarce moralitatea, simțul responsabilității sau iubirea împotriva ta, făcându-te să te simți răufăcătorul pentru că ai nevoi, limite sau independență. Funcționează prin comentarii subtile, oftaturi și retragere emoțională — „cred că o voi face singur, ca de obicei”, „după tot ce am făcut pentru tine” — plantând semințe de rușine în loc să atace direct. Deturnează empatia — manipulatorul se pictează pe sine drept victima alegerilor tale sănătoase, astfel încât „am nevoie de spațiu” devine egoism, iar grija față de tine însuți devine abandon. Vine cel mai adesea de la persoane iubite — părinți, parteneri, prieteni — care îți cunosc punctele sensibile emoționale și sugerează în loc să întrebe, retrăgându-și iubirea în loc să se certe. De fiecare dată când cedezi din vinovăție, îl înveți pe manipulator că e suficient să-ți rănească puțin inima ca să obțină ce vrea. Este extorcare emoțională, nu onestitate emoțională — concepută să te facă să te trădezi pe tine însuți, ca el să nu se simtă incomod.</div>"
+   },
+   {
+    "id": 1784043193206,
+    "n": 1784043193205,
+    "q": "<div class=\"front\">Disqualification</div>",
+    "a": "<div class=\"back\">Mixed signals — closeness then distance, validation then rejection — are deployed deliberately to keep you chasing approval you can never quite catch.</div><div class=\"ro\">Semnale contradictorii — apropiere urmată de distanță, validare urmată de respingere — sunt folosite în mod deliberat pentru a te ține alergând după o aprobare pe care nu o poți prinde niciodată complet.</div>"
+   },
+   {
+    "id": 1784043193208,
+    "n": 1784043193207,
+    "q": "<div class=\"front\">Push-pull</div>",
+    "a": "<div class=\"back\">The pull phase showers attention and charm until you drop your guard and invest; the push phase then withdraws, criticizes, mocks, or goes cold, leaving you spinning. The push creates insecurity and the pull gives temporary relief, so your brain ties comfort to the same person causing the pain — they become both the wound and the bandage. You chase the initial high like an addict trying to recreate the first hit, apologizing even when you did nothing wrong. Signals include teasing disguised as flirting, praise followed by a sharp dig, and possessiveness one day with indifference the next — calculated inconsistency that yo-yos your self-esteem.</div><div class=\"ro\">Faza de atragere te copleșește cu atenție și farmec până îți lași garda jos și investești emoțional; faza de respingere se retrage apoi, critică, batjocorește sau devine rece, lăsându-te complet dezorientat. Respingerea creează nesiguranță, iar atragerea oferă o ușurare temporară, astfel încât creierul tău leagă confortul de aceeași persoană care provoacă durerea — ea devine deopotrivă rana și bandajul. Alergi după euforia inițială ca un dependent care încearcă să recreeze primul „high”, cerându-ți scuze chiar și atunci când nu ai greșit cu nimic. Semnalele includ tachinări deghizate în flirt, laude urmate de o înțepătură ascuțită și posesivitate într-o zi, urmată de indiferență în alta — o inconsecvență calculată care îți face stima de sine să oscileze ca un yo-yo.</div>"
+   },
+   {
+    "id": 1784043193210,
+    "n": 1784043193209,
+    "q": "<div class=\"front\">Micro invalidations</div>",
+    "a": "<div class=\"back\">Small, repeated dismissals disguised as jokes, casual remarks, or advice erode your sense of reality and identity one wound at a time. &quot;You don&#x27;t know what tired is,&quot; &quot;don&#x27;t get your hopes up,&quot; &quot;that&#x27;s just life — everyone goes through it,&quot; &quot;you&#x27;re being too sensitive.&quot; Their power is repetition — each comment is too quiet to spark confrontation but sharp enough to scar, and damage accumulates like drops of poison in water. They train you to shrink, doubt your emotions before expressing them, and believe your experiences need someone else&#x27;s approval to be valid. The damage cuts deeper when the dismissals come from someone you trust — a parent, partner, friend, or mentor.</div><div class=\"ro\">Respingeri mici și repetate, deghizate în glume, remarci ocazionale sau sfaturi, îți erodează simțul realității și al identității, rană cu rană. „Tu nu știi ce înseamnă obosit”, „nu-ți face speranțe”, „așa e viața — toată lumea trece prin asta”, „ești prea sensibil”. Puterea lor stă în repetiție — fiecare comentariu este prea discret ca să declanșeze o confruntare, dar suficient de tăios ca să lase o cicatrice, iar prejudiciul se acumulează precum picăturile de otravă în apă. Te învață să te faci mic, să te îndoiești de emoțiile tale înainte de a le exprima și să crezi că experiențele tale au nevoie de aprobarea altcuiva ca să fie valide. Prejudiciul taie și mai adânc atunci când respingerile vin de la cineva în care ai încredere — un părinte, un partener, un prieten sau un mentor.</div>"
+   },
+   {
+    "id": 1784043193212,
+    "n": 1784043193211,
+    "q": "<div class=\"front\">Forced teaming</div>",
+    "a": "<div class=\"back\">The manipulator manufactures a false sense of partnership using inclusive language (&quot;we&#x27;re in this together,&quot; &quot;looks like we&#x27;ve got a problem, don&#x27;t we?&quot;) to lower defenses and fast-track trust. It exploits tribal wiring — humans instinctively bond with and protect those who seem to share their group and struggles. It is deployed in moments of vulnerability — a stranger who &quot;helps&quot; then says &quot;we make a good team,&quot; a coworker who steals your idea then claims shared cause, a caught-lying partner who says &quot;we just have to fix this.&quot; It is a favorite of predators and con artists because getting you to see them as &quot;us&quot; grants access to your space, mind, and decisions. The alliance was spoken into existence rather than built or earned — and when things go wrong, they make you feel jointly responsible.</div><div class=\"ro\">Manipulatorul fabrică un fals sentiment de parteneriat, folosind un limbaj incluziv („suntem în asta împreună”, „se pare că avem o problemă, nu-i așa?”) pentru a-ți coborî apărarea și a grăbi încrederea. Exploatează cablajul nostru tribal — oamenii se leagă instinctiv de cei care par să le împărtășească grupul și luptele și îi protejează. Este folosită în momente de vulnerabilitate — un străin care „te ajută” și apoi spune „formăm o echipă bună”, un coleg care îți fură ideea și apoi pretinde o cauză comună, un partener prins mințind care spune „trebuie doar să reparăm asta împreună”. Este tactica preferată a prădătorilor și a escrocilor, pentru că determinându-te să-i vezi ca pe „noi” le oferă acces la spațiul, mintea și deciziile tale. Alianța a fost rostită în existență, nu construită sau câștigată — iar atunci când lucrurile merg prost, te fac să te simți responsabil în comun.</div>"
+   },
+   {
+    "id": 1784043193214,
+    "n": 1784043193213,
+    "q": "<div class=\"front\">Minimization</div>",
+    "a": "<div class=\"back\">The manipulator doesn&#x27;t deny what happened — they insist it &quot;wasn&#x27;t that bad,&quot; stripping your experience of its meaning to deflect responsibility and silence confrontation. &quot;You&#x27;re overreacting,&quot; &quot;it was just a joke,&quot; &quot;I didn&#x27;t mean it like that — you&#x27;re too sensitive,&quot; &quot;I didn&#x27;t hit you that hard, I was just stressed,&quot; &quot;it&#x27;s not like I cheated.&quot; It gaslights without full denial, letting just enough truth through that the manipulator appears reasonable while teaching you your pain isn&#x27;t valid unless someone else confirms it. The core move is shifting focus from what they did to how you reacted — their offense becomes your fault. Repeated dismissal creates emotional isolation — you start apologizing for your tears and saying &quot;it&#x27;s fine&quot; when it isn&#x27;t, downplaying your own suffering to survive the relationship.</div><div class=\"ro\">Manipulatorul nu neagă ce s-a întâmplat — insistă că „nu a fost chiar așa de grav”, golind experiența ta de sens pentru a devia responsabilitatea și a stinge confruntarea. „Exagerezi”, „a fost doar o glumă”, „nu am vrut să spun asta — ești prea sensibil”, „nu te-am lovit chiar așa de tare, eram doar stresat”, „nu e ca și cum te-aș fi înșelat”. Este o formă de gaslighting fără negare totală, lăsând să treacă exact atât adevăr cât să pară rezonabil, în timp ce te învață că durerea ta nu este validă decât dacă o confirmă altcineva. Mișcarea centrală este mutarea atenției de la ce a făcut el la cum ai reacționat tu — greșeala lui devine vina ta. Respingerea repetată creează izolare emoțională — începi să-ți ceri scuze pentru lacrimi și să spui „e în regulă” când nu este, minimizându-ți propria suferință ca să supraviețuiești relației.</div>"
+   },
+   {
+    "id": 1784043193216,
+    "n": 1784043193215,
+    "q": "<div class=\"front\">Future faking</div>",
+    "a": "<div class=\"back\">Grand, vivid promises about the future (&quot;we&#x27;ll move in together,&quot; &quot;you&#x27;re on track for a big promotion&quot;) are made to extract present commitment with no intention of following through — hope weaponized. It exploits the human craving for hope, meaning, and purpose; you attach emotionally to a future that will probably never happen and shrink your present needs for it. The promised future keeps getting pushed back with fresh excuses, and whenever you near confrontation they drop another fantasy — &quot;we&#x27;re almost there, just be patient.&quot; The promises function as emotional currency, buying your silence, loyalty, and time. Watch the widening gap between words and actions; victims stay because giving up means admitting the beloved version of the person never existed.</div><div class=\"ro\">Promisiuni grandioase și vii despre viitor („ne vom muta împreună”, „ești pe cale să primești o promovare mare”) sunt făcute pentru a extrage un angajament prezent, fără nicio intenție de a fi respectate — speranța transformată în armă. Exploatează dorința umană de speranță, sens și scop; te atașezi emoțional de un viitor care probabil nu se va întâmpla niciodată și îți reduci nevoile prezente în favoarea lui. Viitorul promis este mereu amânat cu scuze noi, iar de fiecare dată când te apropii de o confruntare, mai aruncă o altă fantezie — „suntem aproape, ai doar puțină răbdare”. Promisiunile funcționează ca monedă emoțională, cumpărându-ți tăcerea, loialitatea și timpul. Urmărește prăpastia tot mai mare dintre cuvinte și fapte; victimele rămân pentru că renunțarea ar însemna să admită că versiunea iubită a persoanei nu a existat niciodată.</div>"
+   },
+   {
+    "id": 1784043193218,
+    "n": 1784043193217,
+    "q": "<div class=\"front\">Silent treatment</div>",
+    "a": "<div class=\"back\">Deliberate withdrawal of communication, affection, and acknowledgement is used to create uncertainty, guilt, and desperation — punishment by absence, not presence. It masquerades as &quot;needing space,&quot; but the silence is calculated and loud with meaning: &quot;you are not worth my words.&quot; It exploits the fact that the brain processes social rejection like physical pain, so the silence itself functions as emotional starvation. The longer it lasts, the more compliant you become when it breaks — the relief feels like rescue, so you learn to speak less, demand less, and trigger less. It typically follows a disagreement — no eye contact, no messages, no closure — and your apologies are met with cold; the goal is dominance, not conflict resolution.</div><div class=\"ro\">Retragerea deliberată a comunicării, afecțiunii și recunoașterii este folosită pentru a crea nesiguranță, vinovăție și disperare — o pedeapsă prin absență, nu prin prezență. Se deghizează în „am nevoie de spațiu”, dar tăcerea este calculată și strigă cu subînțeles: „nu meriți cuvintele mele”. Exploatează faptul că creierul procesează respingerea socială la fel ca durerea fizică, astfel încât tăcerea în sine funcționează ca o înfometare emoțională. Cu cât durează mai mult, cu atât devii mai supus atunci când se termină — ușurarea se simte ca o salvare, așa că înveți să vorbești mai puțin, să ceri mai puțin și să declanșezi mai puțin. De obicei urmează unui dezacord — fără contact vizual, fără mesaje, fără încheiere — iar scuzele tale sunt întâmpinate cu răceală; scopul este dominația, nu rezolvarea conflictului.</div>"
+   },
+   {
+    "id": 1784043193220,
+    "n": 1784043193219,
+    "q": "<div class=\"front\">Moral licensing</div>",
+    "a": "<div class=\"back\">Past good deeds are treated as moral credit that gives perceived permission to do bad things — &quot;look at all I&#x27;ve done for you, how could you accuse me?&quot; Your mind weighs the person&#x27;s remembered kindness against their present harm, so you excuse mistreatment because it doesn&#x27;t match your image of them. Leaders and bosses point to track records of fairness or altruism (&quot;I&#x27;ve always been ethical&quot;) to mask current exploitation. Good deeds do not cancel bad behavior — virtue can serve as camouflage, and boundaries erode through remembered kindness rather than threats.</div><div class=\"ro\">Faptele bune din trecut sunt tratate ca un credit moral care oferă o permisiune percepută de a face lucruri rele — „uite tot ce am făcut pentru tine, cum poți să mă acuzi?”. Mintea ta cântărește bunătatea de care îți amintești la acea persoană în raport cu răul prezent, așa că scuzi maltratarea pentru că nu se potrivește cu imaginea pe care o ai despre ea. Liderii și șefii invocă un istoric de corectitudine sau altruism („am fost mereu etic”) pentru a masca exploatarea actuală. Faptele bune nu anulează comportamentul rău — virtutea poate servi drept camuflaj, iar limitele se erodează prin bunătatea din amintire, nu prin amenințări.</div>"
+   },
+   {
+    "id": 1784043193222,
+    "n": 1784043193221,
+    "q": "<div class=\"front\">Tactical ignorance</div>",
+    "a": "<div class=\"back\">The manipulator deliberately pretends not to notice, know, or understand — weaponized &quot;I didn&#x27;t know&quot; — to avoid accountability and force others to overcompensate. The aim is exhaustion, not understanding — while you repeat, explain, and seek clarity, they gain leverage and you look emotional, irrational, or demanding. &quot;Forgetting&quot; clearly stated boundaries, &quot;misinterpreting&quot; explained emotions, and claiming &quot;I wasn&#x27;t aware you felt that way&quot; after ignoring your concerns. It hides in plain sight — you can&#x27;t easily call out someone who just acts confused, and your benefit-of-the-doubt instinct keeps them protected.</div><div class=\"ro\">Manipulatorul se preface deliberat că nu observă, nu știe sau nu înțelege — un „nu am știut” transformat în armă — pentru a evita responsabilitatea și a-i forța pe ceilalți să supra-compenseze. Scopul este epuizarea ta, nu înțelegerea — în timp ce tu repeți, explici și cauți claritate, el câștigă avantaj, iar tu pari emotiv, irațional sau pretențios. „Uită” limite exprimate clar, „interpretează greșit” emoții deja explicate și pretinde „nu știam că te simți așa” după ce ți-a ignorat îngrijorările. Se ascunde la vedere — nu poți acuza ușor pe cineva care doar se preface confuz, iar instinctul tău de a-i acorda beneficiul îndoielii îl protejează.</div>"
+   },
+   {
+    "id": 1784043193224,
+    "n": 1784043193223,
+    "q": "<div class=\"front\">Flooding</div>",
+    "a": "<div class=\"back\">The abuser bombards you with excessive information, intense emotion, rapid-fire demands, or chaotic behavior all at once to disorient your thinking and shut down resistance. Sudden overload pushes your nervous system into fight-flight-freeze — most often freeze — and in that paralysis critical thinking shuts down and the need for peace overrides the need for truth. The chaos is not loss of control; the intensity IS the control — performed chaos to force submission. Used in arguments (yelling too fast to answer), toxic workplaces (stacked deadlines and meetings that prevent reflection), and love bombing (praise and gifts delivered too fast to evaluate). Surviving repeated floods trains you to avoid confrontation, walk on eggshells, and suppress your needs — a self-betrayal engineered by the manipulator.</div><div class=\"ro\">Abuzatorul te bombardează dintr-o dată cu informații excesive, emoții intense, cereri rapid-focale sau comportament haotic, pentru a-ți dezorienta gândirea și a-ți dezactiva rezistența. Supraîncărcarea bruscă îți împinge sistemul nervos în modul luptă-fugi-îngheață — cel mai adesea îngheață — iar în acea paralizie gândirea critică se oprește și nevoia de liniște înlocuiește nevoia de adevăr. Haosul nu este o pierdere a controlului; intensitatea ESTE controlul — un haos jucat pentru a forța supunerea. Este folosit în certuri (țipete prea rapide ca să poți răspunde), la locuri de muncă toxice (termene și ședințe suprapuse care împiedică reflecția) și în bombardamentul de afecțiune (laude și cadouri oferite prea repede ca să le poți evalua). Supraviețuirea unor astfel de valuri repetate te antrenează să eviți confruntarea, să mergi ca pe ouă și să-ți suprimi nevoile — o auto-trădare inginerită de manipulator.</div>"
+   },
+   {
+    "id": 1784043193226,
+    "n": 1784043193225,
+    "q": "<div class=\"front\">Bait and blame</div>",
+    "a": "<div class=\"back\">A provocation (passive-aggressive comment, vague accusation, loaded question) lures you into reacting, then your reaction is twisted into proof that you are the problem. Bait like &quot;must be nice not to care&quot; is followed, once you respond, by &quot;wow, you&#x27;re so sensitive — see, this is why I can&#x27;t talk to you.&quot; The manipulator ends up looking calm and reasonable while you look hysterical or defensive — a no-win scenario where you&#x27;re punished simply for responding. Over time you self-censor and live in preemptive guilt, going quiet not because you healed but because honesty was repeatedly used as ammunition against you.</div><div class=\"ro\">O provocare (un comentariu pasiv-agresiv, o acuzație vagă, o întrebare încărcată) te atrage să reacționezi, iar apoi reacția ta este răstălmăcită drept dovadă că tu ești problema. O momeală de tipul „trebuie să fie frumos să nu-ți pese” este urmată, odată ce răspunzi, de „vai, ești așa de sensibil — vezi, de-asta nu pot să vorbesc cu tine”. Manipulatorul ajunge să pară calm și rezonabil, în timp ce tu pari isteric sau defensiv — un scenariu în care nu poți câștiga niciodată, fiind pedepsit pur și simplu pentru că ai reacționat. În timp, ajungi să te auto-cenzurezi și să trăiești într-o vinovăție anticipată, tăcând nu pentru că te-ai vindecat, ci pentru că onestitatea ta a fost folosită în mod repetat drept muniție împotriva ta.</div>"
+   },
+   {
+    "id": 1784043193228,
+    "n": 1784043193227,
+    "q": "<div class=\"front\">Controlled confusion</div>",
+    "a": "<div class=\"back\">The manipulator deliberately generates chaos, mixed messages, and contradictions — strategic miscommunication — to destabilize your reality and make you depend on them for clarity. Saying one thing and doing the opposite, praising then criticizing seconds later, rewriting past conversations, denying their own contradictions, vague answers, and subject changes near the truth. The brain craves coherence — when things don&#x27;t add up we blame ourselves first (&quot;did I hear it wrong?&quot;), and that self-doubt is the vulnerability being exploited. The manipulator becomes the only stable point in a fog they themselves created; when someone can define reality for you, they own your mind. Used in abusive relationships, toxic workplaces, cults, and high-pressure sales — cognitive overload exhausts you into agreeing just to make the chaos stop.</div><div class=\"ro\">Manipulatorul generează deliberat haos, mesaje contradictorii și inconsecvențe — o comunicare defectuoasă strategică — pentru a-ți destabiliza realitatea și a te face dependent de el pentru claritate. Spune un lucru și face opusul, laudă și apoi critică la câteva secunde distanță, rescrie conversații trecute, își neagă propriile contradicții, oferă răspunsuri vagi și schimbă subiectul chiar când se apropie de adevăr. Creierul tânjește după coerență — când lucrurile nu se leagă, ne învinovățim mai întâi pe noi înșine („am auzit greșit?”), iar acea îndoială de sine este vulnerabilitatea exploatată. Manipulatorul devine singurul punct stabil într-o ceață pe care chiar el a creat-o; atunci când cineva îți poate defini realitatea, îți deține mintea. Este folosită în relații abuzive, la locuri de muncă toxice, în secte și în vânzări sub presiune mare — supraîncărcarea cognitivă te epuizează până accepți doar ca haosul să se oprească.</div>"
+   },
+   {
+    "id": 1784043193230,
+    "n": 1784043193229,
+    "q": "<div class=\"front\">Identity undermining</div>",
+    "a": "<div class=\"back\">A slow, deliberate campaign of comments about your personality, habits, appearance, and dreams (&quot;you&#x27;re so dramatic,&quot; &quot;you&#x27;re not really the creative type&quot;) aims to erase your sense of self. The attacks land as concern, jokes, or feedback rather than insults, which is why they stick when repeated. You abandon joys, hesitate before speaking or setting goals, and eventually seek the manipulator&#x27;s permission to exist as yourself. When you try to reclaim yourself, they protest &quot;you&#x27;ve changed — this isn&#x27;t you,&quot; blaming you for the very brokenness they engineered. Victory for the manipulator is not controlling your actions but making you forget you ever had the right to choose who you are.</div><div class=\"ro\">O campanie lentă și deliberată de comentarii despre personalitatea, obiceiurile, înfățișarea și visurile tale („ești așa de dramatic”, „tu nu ești chiar genul creativ”) urmărește să-ți șteargă simțul propriei identități. Atacurile ajung deghizate în grijă, glume sau feedback, nu în insulte, motiv pentru care se lipesc atunci când sunt repetate. Renunți la bucuriile tale, eziți înainte de a vorbi sau de a-ți stabili obiective și, în cele din urmă, ajungi să cauți permisiunea manipulatorului ca să exiști ca tine însuți. Când încerci să te recuperezi, el protestează „te-ai schimbat — nu mai ești tu”, învinovățindu-te pentru chiar dărâmarea pe care el a inginerit-o. Victoria pentru manipulator nu înseamnă controlul acțiunilor tale, ci faptul că te face să uiți că ai avut vreodată dreptul să alegi cine ești.</div>"
+   },
+   {
+    "id": 1784043193232,
+    "n": 1784043193231,
+    "q": "<div class=\"front\">Victim playing</div>",
+    "a": "<div class=\"back\">The manipulator performs woundedness — tears, sulking, &quot;I guess I&#x27;m always the bad guy&quot; — not from genuine suffering but to deflect accountability, harvest sympathy, and flip the power dynamic. It hijacks the instinct to protect people in pain; your compassion becomes the leash they pull, and you end up apologizing and comforting even when they crossed the line. Their betrayal becomes your insensitivity, their aggression becomes a reaction to hurt, their manipulation gets rebranded as self-defense. It works even when you consciously recognize it, because guilt doesn&#x27;t respond to logic — watching someone crumble triggers the primal urge to soothe. They don&#x27;t need to be right, only pitied — pity disarms anger, confuses accountability, and keeps you emotionally handcuffed.</div><div class=\"ro\">Manipulatorul joacă rolul celui rănit — lacrimi, îmbufnare, „cred că eu sunt mereu răul de serviciu” — nu din suferință autentică, ci pentru a devia responsabilitatea, a culege compasiune și a răsturna dinamica puterii. Deturnează instinctul de a proteja oamenii aflați în suferință; compasiunea ta devine lesa de care el trage, iar tu ajungi să-ți ceri scuze și să-l consolezi chiar și atunci când a depășit limita. Trădarea lui devine insensibilitatea ta, agresiunea lui devine o reacție la durere, manipularea lui este rebrand-uită drept autoapărare. Funcționează chiar și atunci când o recunoști conștient, pentru că vinovăția nu răspunde la logică — a vedea pe cineva prăbușindu-se declanșează impulsul primar de a-l alina. Nu are nevoie să aibă dreptate, ci doar să fie compătimit — mila dezarmează furia, încurcă responsabilitatea și te ține încătușat emoțional.</div>"
+   },
+   {
+    "id": 1784043193234,
+    "n": 1784043193233,
+    "q": "<div class=\"front\">False consensus trick</div>",
+    "a": "<div class=\"back\">The manipulator claims everyone agrees with them (&quot;everyone thinks you&#x27;re too sensitive,&quot; &quot;you&#x27;re the only one who sees it that way&quot;) to isolate you and corner you into compliance.</div><div class=\"ro\">Manipulatorul pretinde că toată lumea este de acord cu el („toată lumea crede că ești prea sensibil”, „tu ești singurul care vede lucrurile așa”) pentru a te izola și a te împinge în colț, spre supunere.</div>"
+   },
+   {
+    "id": 1784043193236,
+    "n": 1784043193235,
+    "q": "<div class=\"front\">False consensus</div>",
+    "a": "<div class=\"back\">It preys on the primal fear of tribal rejection — we are wired for social survival, so feeling like the lone outlier makes us doubt ourselves rather than the crowd. It needs suggestion, not facts — invisible armies of approval and imaginary others (friends, exes, coworkers) who allegedly agree but never actually appear. You conform not because you&#x27;re convinced but because you&#x27;re afraid to be wrong alone; once your voice feels like madness, you stop using it.</div><div class=\"ro\">Exploatează frica primară de respingere tribală — suntem programați pentru supraviețuire socială, așa că a te simți singurul aflat în afara grupului te face să te îndoiești de tine, nu de mulțime. Are nevoie doar de sugestie, nu de fapte — armate invizibile de aprobare și oameni imaginari (prieteni, foști parteneri, colegi) care presupus sunt de acord, dar nu apar niciodată de fapt. Te conformezi nu pentru că ești convins, ci pentru că ți-e teamă să greșești singur; odată ce vocea ta pare nebunie, încetezi s-o mai folosești.</div>"
+   },
+   {
+    "id": 1784043193238,
+    "n": 1784043193237,
+    "q": "<div class=\"front\">Deliberate misinterpretation</div>",
+    "a": "<div class=\"back\">The manipulator intentionally twists your words into a distorted, usually negative version — responding to a straw man and punishing you for it. &quot;I felt hurt when you ignored me&quot; becomes &quot;so now I&#x27;m a terrible person&quot;; &quot;I need time to think&quot; becomes an accusation of abandonment. Every clarification you attempt supplies more material to twist, forcing you onto permanent defense and making you internalize fault (&quot;maybe I wasn&#x27;t clear&quot;). By recasting your feelings as attacks and your vulnerability as manipulation, they avoid accountability and control the narrative until you stop speaking up.</div><div class=\"ro\">Manipulatorul îți răstălmăcește intenționat cuvintele într-o versiune distorsionată, de obicei negativă — răspunzând unui om de paie și pedepsindu-te pentru el. „M-am simțit rănit când m-ai ignorat” devine „deci acum sunt un om groaznic”; „am nevoie de timp să mă gândesc” devine o acuzație de abandon. Fiecare clarificare pe care încerci să o faci oferă mai mult material de răstălmăcit, forțându-te într-o apărare permanentă și făcându-te să internalizezi vina („poate nu am fost destul de clar”). Recadrându-ți sentimentele drept atacuri și vulnerabilitatea drept manipulare, el evită responsabilitatea și controlează narațiunea până când încetezi să te mai exprimi.</div>"
+   },
+   {
+    "id": 1784043193240,
+    "n": 1784043193239,
+    "q": "<div class=\"front\">Anchoring negative emotions</div>",
+    "a": "<div class=\"back\">The manipulator repeatedly pairs ordinary moments with distress — humiliating you after joy, fighting whenever you see friends, going cold when you succeed — until neutral situations trigger trained fear.</div><div class=\"ro\">Manipulatorul asociază în mod repetat momente obișnuite cu suferință — te umilește după momente de bucurie, se ceartă cu tine de fiecare dată când îți vezi prietenii, devine rece atunci când reușești ceva — până când situațiile neutre declanșează o frică antrenată.</div>"
+   },
+   {
+    "id": 1784043193242,
+    "n": 1784043193241,
+    "q": "<div class=\"front\">Anchoring</div>",
+    "a": "<div class=\"back\">Anchoring needs only repetition, not logic; the more often a negative emotion pairs with a trigger, the stronger the anchor. &quot;We need to talk&quot; makes your stomach drop, a tone of voice makes your hands sweat, a room in your own home becomes dreaded — the body responds on autopilot. It bypasses rational thought — you can tell yourself you&#x27;re safe, but the forged emotional associations make your body flinch anyway. Eventually the manipulator needn&#x27;t act at all — like invisible electric fences, the anchors make you avoid joy, success, and self-expression on your own.</div><div class=\"ro\">Ancorarea are nevoie doar de repetiție, nu de logică; cu cât o emoție negativă se asociază mai des cu un declanșator, cu atât ancora devine mai puternică. „Trebuie să vorbim” îți face stomacul să se strângă, un anumit ton al vocii îți face palmele să transpire, o cameră din propria ta casă devine temută — corpul răspunde pe pilot automat. Ocolește gândirea rațională — poți să-ți spui că ești în siguranță, dar asocierile emoționale forjate îți fac corpul să tresară oricum. În cele din urmă, manipulatorul nici nu mai trebuie să facă nimic — ca niște garduri electrice invizibile, ancorele te fac să eviți bucuria, succesul și autoexprimarea de la sine.</div>"
+   },
+   {
+    "id": 1784043193244,
+    "n": 1784043193243,
+    "q": "<div class=\"front\">Ingratiation</div>",
+    "a": "<div class=\"back\">Calculated flattery, helpfulness, and apparent admiration lower your defenses and build trust that will later be cashed in for control — kindness as a transaction. They compliment your intelligence and strength, help &quot;just because,&quot; remember tiny details, mirror your values, and echo your language to feel like the perfect ally. Every favor plants a seed of &quot;you owe me&quot;; they invest to become indispensable, so refusing their eventual ask feels like betrayal. It thrives where people crave approval — workplaces, social circles, and romantic beginnings. The reveal is the reversal — the person who praised your independence later criticizes you for not needing anyone, and the flattery vanishes the moment you stop serving their agenda.</div><div class=\"ro\">Lingușirea calculată, atitudinea săritoare și admirația aparentă îți coboară apărarea și construiesc o încredere care va fi ulterior valorificată pentru control — bunătatea ca o tranzacție. Îți laudă inteligența și forța, te ajută „pur și simplu așa”, își amintește detalii mărunte, îți oglindește valorile și îți preia limbajul, pentru a părea aliatul perfect. Fiecare favoare plantează o sămânță de „îmi ești dator”; el investește pentru a deveni indispensabil, astfel încât să refuzi cererea lui eventuală pare o trădare. Prosperă acolo unde oamenii tânjesc după aprobare — locuri de muncă, cercuri sociale și începuturi romantice. Dezvăluirea vine odată cu răsturnarea — persoana care ți-a lăudat independența te critică mai târziu pentru că nu ai nevoie de nimeni, iar lingușirea dispare în clipa în care încetezi să-i mai servești agenda.</div>"
+   },
+   {
+    "id": 1784043193246,
+    "n": 1784043193245,
+    "q": "<div class=\"front\">Emotional blackmail</div>",
+    "a": "<div class=\"back\">Fear, guilt, and obligation are used to force compliance — not &quot;do this or else&quot; but &quot;if you loved me, you would&quot; — so refusing feels like destroying the relationship. Your own empathy, loyalty, and compassion are turned against you, forcing a choice between your needs and their approval with no right answer. &quot;I guess I&#x27;ll just be alone forever if you leave,&quot; &quot;I sacrificed everything for you and this is how you repay me,&quot; &quot;if you don&#x27;t take my side, don&#x27;t expect me around when you need someone.&quot; Compliance is extracted by implying withdrawal of love, affection, access, or stability rather than stating threats outright. You come to feel responsible for their moods and happiness, sacrificing your truth for peace and learning that their love is conditional. Counter: real love does not demand payment in guilt or emotional ransom.</div><div class=\"ro\">Frica, vinovăția și obligația sunt folosite pentru a forța supunerea — nu „fă asta, altfel...”, ci „dacă m-ai iubi, ai face-o” — astfel încât a refuza pare că distrugi relația. Propria ta empatie, loialitate și compasiune sunt întoarse împotriva ta, forțându-te să alegi între nevoile tale și aprobarea lui, fără nicio variantă corectă. „Cred că voi rămâne singur pentru totdeauna dacă pleci”, „am sacrificat totul pentru tine și așa mă răsplătești”, „dacă nu ții partea mea, să nu te aștepți să fiu prin preajmă când ai nevoie de cineva”. Supunerea este extrasă prin sugerarea retragerii iubirii, afecțiunii, accesului sau stabilității, nu prin amenințări rostite direct. Ajungi să te simți responsabil pentru stările lui de spirit și fericirea lui, sacrificându-ți adevărul pentru liniște și învățând că iubirea lui este condiționată. Contra-măsură: iubirea reală nu cere plată în vinovăție sau răscumpărare emoțională.</div>"
+   },
+   {
+    "id": 1784043193248,
+    "n": 1784043193247,
+    "q": "<div class=\"front\">Feigning ignorance</div>",
+    "a": "<div class=\"back\">Someone pretends not to know, understand, or remember — strategic amnesia — to dodge accountability, stall confrontation, and shift the emotional burden onto you. When you seek clarity they offer fog — blank faces, &quot;wait, what are you talking about?&quot;, &quot;I don&#x27;t remember saying that&quot; — despite clearly remembering the promise or boundary. Your rising frustration at the evasion is used as proof you&#x27;re the unstable one, making you the &quot;overreactor.&quot; Its believability — you want to believe they&#x27;re merely clueless; but if they can convince you they don&#x27;t know what they&#x27;re doing, they never have to stop doing it.</div><div class=\"ro\">Cineva se preface că nu știe, nu înțelege sau nu-și amintește — o amnezie strategică — pentru a evita responsabilitatea, a tergiversa confruntarea și a-ți muta ție povara emoțională. Când cauți claritate, el îți oferă ceață — priviri goale, „stai, despre ce vorbești?”, „nu-mi amintesc să fi spus asta” — deși își amintește clar promisiunea sau limita respectivă. Frustrarea ta tot mai mare față de evaziune este folosită drept dovadă că tu ești cel instabil, făcându-te „cel care exagerează”. Credibilitatea tacticii stă în faptul că vrei să crezi că el pur și simplu nu are habar; dar dacă reușește să te convingă că nu știe ce face, nu va trebui niciodată să se oprească din a o face.</div>"
+   },
+   {
+    "id": 1784043193250,
+    "n": 1784043193249,
+    "q": "<div class=\"front\">Preemptive invalidation</div>",
+    "a": "<div class=\"back\">Your thoughts, feelings, or boundaries are dismissed before you even express them — &quot;I already know what you&#x27;re going to say, it&#x27;s ridiculous,&quot; &quot;you&#x27;re not going to start with your drama again?&quot; By labeling your emotional response invalid in advance, they silence you without ever hearing what&#x27;s real — you internalize the script and censor yourself before speaking. It&#x27;s favored by people who fear being challenged and want emotional control without accountability, pre-casting you as the crazy, needy, overly emotional one. It erases your autonomy before you use it, training you to mistrust your perception and bury emotions deep enough that they never threaten the manipulator&#x27;s comfort.</div><div class=\"ro\">Gândurile, sentimentele sau limitele tale sunt respinse înainte chiar să le exprimi — „știu deja ce vei spune, e ridicol”, „nu vei începe iar cu drama ta?”. Etichetându-ți în avans răspunsul emoțional drept nevalid, el te reduce la tăcere fără să audă vreodată ce este real — tu internalizezi acest scenariu și te auto-cenzurezi înainte de a vorbi. Este preferată de oamenii care se tem să fie confruntați și vor control emoțional fără responsabilitate, pre-etichetându-te drept nebun, nevoiaș sau prea emotiv. Îți șterge autonomia înainte să o poți folosi, antrenându-te să nu ai încredere în propria percepție și să-ți îngropi emoțiile suficient de adânc încât să nu-i mai amenințe niciodată confortul manipulatorului.</div>"
+   },
+   {
+    "id": 1784043193252,
+    "n": 1784043193251,
+    "q": "<div class=\"front\">Cognitive load disruption</div>",
+    "a": "<div class=\"back\">The manipulator floods your mind with too many thoughts, demands, or stimuli at once so you cannot think critically, decide soundly, or spot manipulation in real time. It exploits limited cognitive bandwidth — the brain can only process so much before clarity gives way to chaos. Fast-paced talking, contradictory instructions, rapid emotional shifts, non-stop texting, guilt-tripping mid-problem-solving, and layering tasks on top of tension. You address one accusation and five more are thrown at you — you end up defending things you never said, lose the original point, and shut down from mental fatigue rather than agreement. Used in high-pressure sales, cult indoctrination, and workplace exploitation — overload with charts, deadlines, moral language, or fear until resistance drops and &quot;yes&quot; ends the pressure. The overload can masquerade as passion, urgency, or care; afterward they offer relief on their terms and you mistake exhaustion-driven submission for choice.</div><div class=\"ro\">Manipulatorul îți inundă mintea cu prea multe gânduri, cereri sau stimuli deodată, astfel încât nu mai poți gândi critic, decide corect sau depista manipularea în timp real. Exploatează capacitatea cognitivă limitată — creierul poate procesa doar atât înainte ca claritatea să lase loc haosului. Vorbire în ritm alert, instrucțiuni contradictorii, schimbări emoționale rapide, mesaje fără oprire, încărcare cu vinovăție în mijlocul rezolvării unei probleme și suprapunerea sarcinilor peste tensiune. Abordezi o acuzație și îți sunt aruncate alte cinci — ajungi să te aperi de lucruri pe care nu le-ai spus niciodată, pierzi ideea inițială și te oprești din oboseală mentală, nu pentru că ești de acord. Este folosită în vânzări sub presiune mare, în îndoctrinarea de sectă și în exploatarea la locul de muncă — supraîncarci cu grafice, termene limită, limbaj moral sau frică, până când rezistența scade și un „da” pune capăt presiunii. Supraîncărcarea se poate deghiza în pasiune, urgență sau grijă; ulterior, el oferă ușurare în condițiile lui, iar tu confunzi supunerea provocată de epuizare cu o alegere reală.</div>"
+   },
+   {
+    "id": 1784043193254,
+    "n": 1784043193253,
+    "q": "<div class=\"front\">Comparative devaluation</div>",
+    "a": "<div class=\"back\">Your worth is diminished through constant comparison to others, real or imagined — &quot;why can&#x27;t you be more like her?&quot;, &quot;my ex would have handled this better&quot; — cutting you down sideways through praise of someone else. The comparisons aren&#x27;t compliments to the third party; they&#x27;re engineered to make you feel inadequate and replaceable so you work harder for the manipulator&#x27;s approval. It creates a validation hunger only the manipulator can feed, and they control when — or whether — to feed it, occasionally tossing a breadcrumb of praise to keep you chasing &quot;finally being enough.&quot; It doesn&#x27;t say &quot;you made a mistake&quot;; it says &quot;you are less than,&quot; and over time you internalize the distorted lens and measure yourself against a curated highlight reel. The point is to keep you striving, never succeeding — always just behind whoever they&#x27;ve placed on the pedestal.</div><div class=\"ro\">Valoarea ta este diminuată printr-o comparație constantă cu alții, reali sau imaginari — „de ce nu poți fi mai ca ea?”, „fosta mea parteneră ar fi gestionat asta mai bine” — te tai pe la spate prin lauda adusă altcuiva. Comparațiile nu sunt complimente pentru terța persoană; sunt concepute să te facă să te simți inadecvat și înlocuibil, ca să muncești mai mult pentru aprobarea manipulatorului. Creează o foame de validare pe care doar manipulatorul o poate hrăni, iar el controlează când — sau dacă — o hrănește, aruncând ocazional o firimitură de laudă ca să continui să alergi după senzația de „în sfârșit sunt suficient”. Nu spune „ai greșit”; spune „ești mai puțin”, iar în timp internalizezi lentila distorsionată și te măsori în raport cu o colecție selectată de „cele mai bune momente” ale altora. Scopul este să te țină luptând, dar niciodată reușind — mereu puțin în urma celui pe care l-a pus el pe piedestal.</div>"
+   },
+   {
+    "id": 1784043193256,
+    "n": 1784043193255,
+    "q": "<div class=\"front\">Idealization-devaluation-discard cycle</div>",
+    "a": "<div class=\"back\">The idealization-devaluation-discard cycle is a narcissistic control pattern that systematically builds you up, breaks you down, then throws you away — a strategy, not a relationship — designed to keep you emotionally addicted while stripping your identity.</div><div class=\"ro\">Ciclul idealizare-devalorizare-abandonare este un tipar narcisist de control care te construiește sistematic, apoi te dărâmă și, în final, te aruncă — este o strategie, nu o relație — conceput să te mențină dependent emoțional, în timp ce îți dizolvă identitatea.</div>"
+   },
+   {
+    "id": 1784043193258,
+    "n": 1784043193257,
+    "q": "<div class=\"front\">Idealization (love-bombing) phase</div>",
+    "a": "<div class=\"back\">Idealization floods you with affection, admiration, and mirroring of your dreams and values to create an intense, fast, intoxicating connection that is a hook, not love — the manipulator is studying what makes you feel alive so they can make you feel dependent.</div><div class=\"ro\">Idealizarea te inundă cu afecțiune, admirație și o oglindire a visurilor și valorilor tale, pentru a crea o conexiune intensă, rapidă și amețitoare, care este un cârlig, nu iubire — manipulatorul studiază ce te face să te simți viu, ca să te poată face dependent.</div>"
+   },
+   {
+    "id": 1784043193260,
+    "n": 1784043193259,
+    "q": "<div class=\"front\">Devaluation phase</div>",
+    "a": "<div class=\"back\">In devaluation, the person who once worshipped you begins criticizing you (subtly, then cruelly), mocking flaws, dismissing feelings, and shifting the energy without explanation, so you work harder, give more, and apologize for things you didn&#x27;t do to get back to how it was.</div><div class=\"ro\">În faza de devalorizare, persoana care cândva te venera începe să te critice (întâi subtil, apoi crud), să-ți batjocorească defectele, să-ți respingă sentimentele și să schimbe energia fără explicații, astfel încât muncești mai mult, dai mai mult și îți ceri scuze pentru lucruri pe care nu le-ai făcut, doar ca să recapeți ce a fost înainte.</div>"
+   },
+   {
+    "id": 1784043193262,
+    "n": 1784043193261,
+    "q": "<div class=\"front\">Devaluation pedestal mechanism</div>",
+    "a": "<div class=\"back\">The pedestal the manipulator put you on was never real — it was a stage built for your fall, and the more you try to reclaim their love, the more they withdraw.</div><div class=\"ro\">Piedestalul pe care te-a pus manipulatorul nu a fost niciodată real — a fost o scenă construită pentru căderea ta, iar cu cât încerci mai mult să-i recâștigi iubirea, cu atât el se retrage mai mult.</div>"
+   },
+   {
+    "id": 1784043193264,
+    "n": 1784043193263,
+    "q": "<div class=\"front\">Discard phase</div>",
+    "a": "<div class=\"back\">In the discard phase the manipulator ghosts you, replaces you, blames you, or pretends you never mattered, leaving you combing through memories for proof the beginning wasn&#x27;t a lie while they move on to a new target.</div><div class=\"ro\">În faza de abandonare, manipulatorul dispare fără urmă, te înlocuiește, te învinovățește sau se preface că nu ai contat niciodată, lăsându-te să scotocești prin amintiri în căutarea unei dovezi că începutul nu a fost o minciună, în timp ce el trece mai departe către o nouă țintă.</div>"
+   },
+   {
+    "id": 1784043193266,
+    "n": 1784043193265,
+    "q": "<div class=\"front\">Cycle&#x27;s devastation mechanism</div>",
+    "a": "<div class=\"back\">The cycle is devastating because it is tailored to your deepest desires and then weaponized against you — you were used as a mirror for their fantasy, and when you needed something back, they shattered the illusion and made you feel like the problem.</div><div class=\"ro\">Ciclul este devastator pentru că este croit pe măsura celor mai profunde dorințe ale tale și apoi transformat în armă împotriva ta — ai fost folosit ca o oglindă pentru fantezia lor, iar atunci când ai avut nevoie de ceva la rândul tău, ei au spulberat iluzia și te-au făcut să te simți tu problema.</div>"
+   },
+   {
+    "id": 1784043193268,
+    "n": 1784043193267,
+    "q": "<div class=\"front\">Post-discard grief signal</div>",
+    "a": "<div class=\"back\">After discard you miss not who the manipulator was but who they pretended to be — recognizing this distinction helps break the attachment.</div><div class=\"ro\">După abandonare, nu îți este dor de cine a fost cu adevărat manipulatorul, ci de cine s-a prefăcut că este — recunoașterea acestei distincții ajută la ruperea atașamentului.</div>"
+   },
+   {
+    "id": 1784043193270,
+    "n": 1784043193269,
+    "q": "<div class=\"front\">Plausible deniability framing</div>",
+    "a": "<div class=\"back\">Plausible deniability framing crafts words and actions vaguely or ambiguously enough that the manipulator can deny everything when confronted (&quot;That&#x27;s not what I meant,&quot; &quot;You&#x27;re reading too much into it,&quot; &quot;I was just joking&quot;).</div><div class=\"ro\">Încadrarea prin negare plauzibilă construiește cuvinte și acțiuni suficient de vagi sau ambigue încât manipulatorul să poată nega totul atunci când este confruntat („nu asta am vrut să spun”, „citești prea mult în asta”, „glumeam doar”).</div>"
+   },
+   {
+    "id": 1784043193272,
+    "n": 1784043193271,
+    "q": "<div class=\"front\">Plausible deniability mechanism</div>",
+    "a": "<div class=\"back\">The tactic acts just close enough to the line to hurt but never clearly enough to prove, trapping you between what happened and what you can&#x27;t demonstrate, so every attempt to defend yourself makes you look unstable.</div><div class=\"ro\">Tactica acționează suficient de aproape de limită cât să rănească, dar niciodată suficient de clar cât să poată fi dovedită, prinzându-te între ceea ce s-a întâmplat și ceea ce nu poți demonstra, astfel încât fiecare încercare de a te apăra te face să pari instabil.</div>"
+   },
+   {
+    "id": 1784043193274,
+    "n": 1784043193273,
+    "q": "<div class=\"front\">Plausible deniability delivery channels</div>",
+    "a": "<div class=\"back\">Manipulators deliver deniable emotional punches through facial expressions, tone, body language, and innocent-sounding wording — hurting you without leaving fingerprints while playing the victim or saint.</div><div class=\"ro\">Manipulatorii livrează lovituri emoționale negabile prin expresii faciale, ton al vocii, limbaj corporal și formulări cu aspect nevinovat — te rănesc fără să lase amprente, jucând în același timp rolul victimei sau al sfântului.</div>"
+   },
+   {
+    "id": 1784043193276,
+    "n": 1784043193275,
+    "q": "<div class=\"front\">Plausible deniability double win</div>",
+    "a": "<div class=\"back\">When you finally explode in frustration, the manipulator steps back and says &quot;I didn&#x27;t realize you were so emotional,&quot; winning twice — once by wounding you and again by making you doubt it happened.</div><div class=\"ro\">Când în cele din urmă explodezi de frustrare, manipulatorul se retrage și spune „nu mi-am dat seama că ești atât de emotiv”, câștigând de două ori — o dată rănindu-te și a doua oară făcându-te să te îndoiești că s-a întâmplat cu adevărat.</div>"
+   },
+   {
+    "id": 1784043193278,
+    "n": 1784043193277,
+    "q": "<div class=\"front\">Truth sandwich technique</div>",
+    "a": "<div class=\"back\">The truth sandwich hides a lie or distortion between two layers of undeniable truth, so the falsehood is internalized because it feels true in context — disarming with structure rather than convincing with logic.</div><div class=\"ro\">Sandvișul de adevăr ascunde o minciună sau o distorsiune între două straturi de adevăr incontestabil, astfel încât falsitatea este internalizată pentru că pare adevărată în context — dezarmează prin structură, nu convinge prin logică.</div>"
+   },
+   {
+    "id": 1784043193280,
+    "n": 1784043193279,
+    "q": "<div class=\"front\">Truth sandwich structure</div>",
+    "a": "<div class=\"back\">The first true statement builds rapport and lowers your guard, the middle carries the manipulation, and the closing truth reassures and reinforces the whole message (&quot;I&#x27;ve always supported your dreams / your behavior has been selfish / I just want what&#x27;s best for us&quot;).</div><div class=\"ro\">Prima afirmație adevărată construiește o legătură și îți coboară garda, mijlocul poartă manipularea, iar adevărul final liniștește și întărește întregul mesaj („te-am susținut mereu în visurile tale / comportamentul tău a fost egoist / vreau doar ce e mai bine pentru noi”).</div>"
+   },
+   {
+    "id": 1784043193282,
+    "n": 1784043193281,
+    "q": "<div class=\"front\">Truth sandwich neural mechanism</div>",
+    "a": "<div class=\"back\">Exposure to recognized truth drops your guard and stops your scanning for danger, so your brain processes the entire sandwiched message as trustworthy and the lie slips under the radar.</div><div class=\"ro\">Expunerea la un adevăr recunoscut îți coboară garda și îți oprește scanarea după pericol, astfel încât creierul procesează întregul mesaj „sandviș” ca fiind demn de încredere, iar minciuna trece neobservată.</div>"
+   },
+   {
+    "id": 1784043193284,
+    "n": 1784043193283,
+    "q": "<div class=\"front\">Truth sandwich and pattern-seeking</div>",
+    "a": "<div class=\"back\">The tactic exploits your pattern-seeking nature — if parts of a message align with your memory or values, you instinctively give the rest a pass; it is used in arguments, politics, relationships, and sales.</div><div class=\"ro\">Tactica exploatează tendința ta naturală de a căuta tipare — dacă părți dintr-un mesaj se aliniază cu memoria sau valorile tale, treci instinctiv cu vederea restul; este folosită în certuri, politică, relații și vânzări.</div>"
+   },
+   {
+    "id": 1784043193286,
+    "n": 1784043193285,
+    "q": "<div class=\"front\">Truth sandwich detection signal</div>",
+    "a": "<div class=\"back\">You often don&#x27;t realize you&#x27;ve absorbed the lie until you react to it emotionally with unexplained guilt, fear, or shame — because it sounded like someone who cares, not like manipulation.</div><div class=\"ro\">Adesea nu-ți dai seama că ai absorbit minciuna decât atunci când reacționezi emoțional la ea, cu vinovăție, frică sau rușine nejustificate — pentru că a sunat ca cineva căruia îi pasă, nu ca o manipulare.</div>"
+   },
+   {
+    "id": 1784043193288,
+    "n": 1784043193287,
+    "q": "<div class=\"front\">Gaslighting by proxy</div>",
+    "a": "<div class=\"back\">Gaslighting by proxy recruits third parties — friends, family, co-workers, even therapists — to reinforce the manipulator&#x27;s distorted version of reality, discredit your experiences, and isolate you emotionally.</div><div class=\"ro\">Gaslighting-ul prin proxy recrutează terțe persoane — prieteni, familie, colegi, chiar și terapeuți — pentru a întări versiunea distorsionată a realității a manipulatorului, a-ți discredita experiențele și a te izola emoțional.</div>"
+   },
+   {
+    "id": 1784043193290,
+    "n": 1784043193289,
+    "q": "<div class=\"front\">Proxy narrative pre-framing</div>",
+    "a": "<div class=\"back\">The manipulator frames the narrative before you can speak, telling others &quot;She&#x27;s been acting really unstable lately&quot; while playing the concerned victim, so people already view you through a distorted lens when you tell your side.</div><div class=\"ro\">Manipulatorul încadrează narațiunea înainte ca tu să apuci să vorbești, spunându-le altora „s-a comportat foarte instabil în ultima vreme” în timp ce joacă rolul victimei îngrijorate, astfel încât oamenii te privesc deja printr-o lentilă distorsionată atunci când îți spui versiunea ta.</div>"
+   },
+   {
+    "id": 1784043193292,
+    "n": 1784043193291,
+    "q": "<div class=\"front\">Proxy gaslighting effects</div>",
+    "a": "<div class=\"back\">Each time trusted people echo the manipulator (&quot;Maybe they didn&#x27;t mean it that way&quot;), a piece of your confidence dies — you doubt your memory, emotions, and instincts, and stop speaking up because no one will believe you.</div><div class=\"ro\">De fiecare dată când oameni de încredere repetă cuvintele manipulatorului („poate nu a vrut să spună asta”), o parte din încrederea ta moare — te îndoiești de memoria, emoțiile și instinctele tale și încetezi să te mai exprimi pentru că nimeni nu te va crede.</div>"
+   },
+   {
+    "id": 1784043193294,
+    "n": 1784043193293,
+    "q": "<div class=\"front\">Proxy gaslighting goal</div>",
+    "a": "<div class=\"back\">Gaslighting by proxy is not about convincing you but about convincing everyone else so thoroughly that you feel like the crazy one in your own story, while the manipulator sits at the center, untouchable and admired.</div><div class=\"ro\">Gaslighting-ul prin proxy nu urmărește să te convingă pe tine, ci să-i convingă pe toți ceilalți atât de temeinic încât să te simți tu cel nebun în propria poveste, în timp ce manipulatorul stă în centru, intangibil și admirat.</div>"
+   },
+   {
+    "id": 1784043193296,
+    "n": 1784043193295,
+    "q": "<div class=\"front\">False flattery</div>",
+    "a": "<div class=\"back\">False flattery uses insincere praise not to uplift but to control — emotional bait that feeds your ego just enough to lower defenses and hook your need for validation.</div><div class=\"ro\">Lingușirea falsă folosește laude nesincere nu pentru a te înălța, ci pentru a te controla — este o momeală emoțională care îți hrănește ego-ul exact atât cât să-ți coboare apărarea și să-ți agațe nevoia de validare.</div>"
+   },
+   {
+    "id": 1784043193298,
+    "n": 1784043193297,
+    "q": "<div class=\"front\">False flattery targeting</div>",
+    "a": "<div class=\"back\">The manipulator flatters you because they&#x27;ve studied you — watching how you light up when praised — and says exactly what you crave (&quot;You&#x27;re the smartest one here,&quot; &quot;No one does it like you&quot;).</div><div class=\"ro\">Manipulatorul te lingușește pentru că te-a studiat — a observat cum te luminezi la față când ești lăudat — și spune exact ce tânjești să auzi („ești cel mai deștept de aici”, „nimeni nu face ca tine”).</div>"
+   },
+   {
+    "id": 1784043193300,
+    "n": 1784043193299,
+    "q": "<div class=\"front\">False flattery dopamine mechanism</div>",
+    "a": "<div class=\"back\">The praise triggers dopamine, you associate the manipulator with that good feeling, and later they extract favors, silence, or compliance just by reminding you how amazing you are.</div><div class=\"ro\">Lauda declanșează eliberarea de dopamină, iar tu asociezi manipulatorul cu acea stare plăcută; mai târziu, el obține favoruri, tăcere sau supunere doar amintindu-ți cât de minunat/minunată ești.</div>"
+   },
+   {
+    "id": 1784043193302,
+    "n": 1784043193301,
+    "q": "<div class=\"front\">False flattery vulnerability profile</div>",
+    "a": "<div class=\"back\">False flattery is most effective on people who don&#x27;t fully believe in their own value — the insecure, exhausted, or those healing from rejection, for whom the praise feels necessary rather than nice.</div><div class=\"ro\">Flatarea falsă funcționează cel mai bine pe oamenii care nu cred pe deplin în propria valoare — cei nesiguri, epuizați sau cei care se vindecă după o respingere, pentru care lauda pare necesară, nu doar plăcută.</div>"
+   },
+   {
+    "id": 1784043193304,
+    "n": 1784043193303,
+    "q": "<div class=\"front\">False flattery inconsistency</div>",
+    "a": "<div class=\"back\">The flattery is deliberately inconsistent — brilliant one day, questioned the next — and the emotional whiplash keeps you off balance and chasing approval; the compliments were tools, and once you&#x27;re hooked the praise becomes the leash.</div><div class=\"ro\">Flatarea este inconsecventă în mod deliberat — azi ești genial(ă), mâine ești pus(ă) la îndoială — iar acest du-te-vino emoțional te ține dezechilibrat(ă) și în goană după aprobare; complimentele au fost unelte, iar odată ce ești prins(ă) în capcană, lauda devine lesa.</div>"
+   },
+   {
+    "id": 1784043193306,
+    "n": 1784043193305,
+    "q": "<div class=\"front\">Mimicry for rapport building</div>",
+    "a": "<div class=\"back\">Mimicry for rapport building is calculated mirroring of someone&#x27;s voice, gestures, energy, interests, and beliefs to create a false sense of connection, trust, and emotional safety — influence through reflection.</div><div class=\"ro\">Mimarea pentru construirea unei relații este o oglindire calculată a vocii, gesturilor, energiei, intereselor și convingerilor cuiva, pentru a crea un fals sentiment de conexiune, încredere și siguranță emoțională — influență prin reflectare.</div>"
+   },
+   {
+    "id": 1784043193308,
+    "n": 1784043193307,
+    "q": "<div class=\"front\">Mimicry biological mechanism</div>",
+    "a": "<div class=\"back\">Mimicry exploits deeply wired biology: we trust what feels like us, and matched rhythm, pace, posture, or values light up a primal &quot;belonging&quot; signal in the brain that drops your guard without your awareness.</div><div class=\"ro\">Mimarea exploatează o biologie profund înrădăcinată: avem încredere în ceea ce ne seamănă, iar ritmul, tempoul, postura sau valorile similare activează un semnal primar de „apartenență” în creier, care îți lasă garda jos fără să-ți dai seama.</div>"
+   },
+   {
+    "id": 1784043193310,
+    "n": 1784043193309,
+    "q": "<div class=\"front\">Mimicry customization signals</div>",
+    "a": "<div class=\"back\">The manipulator studies you and adapts — softening tone for introverts, adopting your sarcasm, suddenly sharing your music or hobbies — and uses lines like &quot;It&#x27;s crazy how alike we are&quot; to fake soulmate-level connection.</div><div class=\"ro\">Manipulatorul te studiază și se adaptează — își înmoaie tonul pentru introvertiți, preia sarcasmul tău, brusc are aceleași preferințe muzicale sau hobby-uri — și folosește replici precum „E o nebunie cât de asemănători suntem” pentru a simula o conexiune la nivel de suflet-pereche.</div>"
+   },
+   {
+    "id": 1784043193312,
+    "n": 1784043193311,
+    "q": "<div class=\"front\">Mimicry&#x27;s true goal</div>",
+    "a": "<div class=\"back\">Mimicry is trust acquisition, not connection — creating alignment so you open up, attach faster, and become easier to manipulate; it is common in sales, seduction, cult recruitment, and toxic relationships.</div><div class=\"ro\">Mimarea este o modalitate de a câștiga încredere, nu conexiune reală — creează o aliniere care te face să te deschizi, să te atașezi mai repede și să devii mai ușor de manipulat; este întâlnită frecvent în vânzări, seducție, recrutarea în culte și relații toxice.</div>"
+   },
+   {
+    "id": 1784043193314,
+    "n": 1784043193313,
+    "q": "<div class=\"front\">Mimicry aftermath</div>",
+    "a": "<div class=\"back\">When the mask slips and a colder, controlling person emerges, part of you holds on because of the remembered early connection — but that version never existed; it was you reflected back at yourself to gain access to your trust.</div><div class=\"ro\">Când masca alunecă și apare o persoană mai rece și mai dominatoare, o parte din tine se agață de amintirea conexiunii inițiale — dar acea versiune nu a existat niciodată; era doar propria ta reflexie, folosită pentru a câștiga acces la încrederea ta.</div>"
+   },
+   {
+    "id": 1784043193316,
+    "n": 1784043193315,
+    "q": "<div class=\"front\">Jealousy induction</div>",
+    "a": "<div class=\"back\">Jealousy induction deliberately provokes jealousy — mentioning exes, complimenting strangers, flirting in front of you then denying it — to gain power, provoke insecurity, and manipulate your behavior.</div><div class=\"ro\">Inducerea geloziei provoacă gelozie în mod intenționat — aducerea în discuție a foștilor parteneri, complimentarea unor necunoscuți, flirtul în fața ta urmat de negare — pentru a obține putere, a provoca nesiguranță și a-ți manipula comportamentul.</div>"
+   },
+   {
+    "id": 1784043193318,
+    "n": 1784043193317,
+    "q": "<div class=\"front\">Jealousy induction power mechanism</div>",
+    "a": "<div class=\"back\">When the manipulator sees you growing secure, they destabilize you with doubt so you question your attractiveness and place in their life while they watch calmly, feeding off your reaction as proof they&#x27;ve got you.</div><div class=\"ro\">Când manipulatorul observă că devii tot mai sigur(ă) pe tine, te destabilizează cu îndoieli, astfel încât să-ți pui la îndoială atractivitatea și locul pe care îl ocupi în viața lui, în timp ce el privește calm, hrănindu-se din reacția ta ca dovadă că te are sub control.</div>"
+   },
+   {
+    "id": 1784043193320,
+    "n": 1784043193319,
+    "q": "<div class=\"front\">Jealousy induction blame reversal</div>",
+    "a": "<div class=\"back\">When you confront them, they accuse you of being jealous, needy, or insecure, making you ashamed of emotions they deliberately triggered; boundary attempts are twisted into &quot;I can&#x27;t even talk to other people now.&quot;</div><div class=\"ro\">Când îi confrunți, te acuză că ești gelos(oasă), nevoiaș(ă) sau nesigur(ă), făcându-te să te rușinezi de emoții pe care el/ea le-a provocat intenționat; încercările tale de a stabili limite sunt răstălmăcite în „Acum nu mai pot vorbi cu nimeni.”</div>"
+   },
+   {
+    "id": 1784043193322,
+    "n": 1784043193321,
+    "q": "<div class=\"front\">Jealousy induction dependency</div>",
+    "a": "<div class=\"back\">Over time jealousy induction makes you dependent — over-giving, over-pleasing, and overthinking to feel less replaceable; they don&#x27;t need to leave you for someone else, they just need you to believe they might.</div><div class=\"ro\">În timp, inducerea geloziei te face dependent(ă) — dai prea mult, încerci prea mult să placi și analizezi excesiv totul, ca să te simți mai puțin înlocuibil(ă); nu e nevoie să te părăsească pentru altcineva, e suficient să te facă să crezi că ar putea.</div>"
+   },
+   {
+    "id": 1784043193324,
+    "n": 1784043193323,
+    "q": "<div class=\"front\">Weaponized incompetence</div>",
+    "a": "<div class=\"back\">Weaponized incompetence is deliberately pretending to be bad at a task (dishes, bills, appointments, emotional conversations) so you take over, relieving them of responsibility and permanently lowering your expectations — a lack of effort disguised as helplessness.</div><div class=\"ro\">Incompetența folosită ca armă înseamnă a te preface intenționat că ești incapabil(ă) la o sarcină (vase, facturi, programări, conversații emoționale), astfel încât celălalt să preia responsabilitatea, scutindu-te de ea și coborând permanent așteptările tale — o lipsă de efort deghizată în neputință.</div>"
+   },
+   {
+    "id": 1784043193326,
+    "n": 1784043193325,
+    "q": "<div class=\"front\">Weaponized incompetence trap mechanism</div>",
+    "a": "<div class=\"back\">They fumble, sigh, or make such a mess that it&#x27;s easier for you to do it yourself, making you the fixer and default adult; the moment you lower the bar, they never have to meet it again.</div><div class=\"ro\">Se bâlbâie, oftează sau fac atâta dezordine încât devine mai simplu să faci tu treaba, transformându-te în cel/cea care rezolvă totul, adultul implicit; din momentul în care cobori ștacheta, ei nu mai trebuie să o atingă vreodată.</div>"
+   },
+   {
+    "id": 1784043193328,
+    "n": 1784043193327,
+    "q": "<div class=\"front\">Weaponized incompetence deniability</div>",
+    "a": "<div class=\"back\">The tactic appears unthreatening — they don&#x27;t argue or yell, they just &quot;can&#x27;t&quot; — so your frustration looks unreasonable and your demands make you seem like a nag.</div><div class=\"ro\">Tactica pare inofensivă — nu se ceartă și nu țipă, pur și simplu „nu pot” — astfel încât frustrarea ta pare nejustificată, iar cerințele tale te fac să pari cicălitor/cicălitoare.</div>"
+   },
+   {
+    "id": 1784043193330,
+    "n": 1784043193329,
+    "q": "<div class=\"front\">Weaponized incompetence recognition signal</div>",
+    "a": "<div class=\"back\">&quot;You&#x27;re just better at it than me&quot; is not praise but the plan; the tactic thrives where one person is already more emotionally responsible and produces imbalance, silent resentment, and burnout.</div><div class=\"ro\">„Tu ești pur și simplu mai bun(ă) la asta decât mine” nu este un compliment, ci planul; tactica prosperă acolo unde o persoană este deja mai responsabilă emoțional și produce dezechilibru, resentimente tăcute și epuizare.</div>"
+   },
+   {
+    "id": 1784043193332,
+    "n": 1784043193331,
+    "q": "<div class=\"front\">Framing with false urgency</div>",
+    "a": "<div class=\"back\">False urgency forces rushed decisions by manufacturing artificial time-sensitive consequences (&quot;Once-in-a-lifetime chance,&quot; &quot;If you don&#x27;t act now it&#x27;ll be too late,&quot; &quot;No time to talk it through — trust me&quot;), relying on fear rather than facts.</div><div class=\"ro\">Urgența falsă forțează decizii pripite prin fabricarea unor consecințe artificiale legate de timp („Șansa vieții tale”, „Dacă nu acționezi acum, va fi prea târziu”, „Nu avem timp să discutăm — ai încredere în mine”), bazându-se pe frică, nu pe fapte.</div>"
+   },
+   {
+    "id": 1784043193334,
+    "n": 1784043193333,
+    "q": "<div class=\"front\">False urgency neural mechanism</div>",
+    "a": "<div class=\"back\">The brain interprets manufactured urgency as importance and enters fight-or-flight, seeking the fastest exit from discomfort — so you comply to escape the pressure, sacrificing clarity. Counter: even a few minutes to think would likely change your decision, which is exactly what the manipulator prevents.</div><div class=\"ro\">Creierul interpretează urgența fabricată drept importanță și intră în starea de luptă-sau-fugi, căutând cea mai rapidă ieșire din disconfort — astfel te supui doar ca să scapi de presiune, sacrificând claritatea. Contracarare: chiar și câteva minute de gândire ți-ar schimba probabil decizia, exact ceea ce manipulatorul vrea să evite.</div>"
+   },
+   {
+    "id": 1784043193336,
+    "n": 1784043193335,
+    "q": "<div class=\"front\">False urgency contexts</div>",
+    "a": "<div class=\"back\">The tactic is used in abusive relationships to push sexual, financial, and emotional boundaries, in sales to get a yes before the fine print, and by cult leaders and shady employers.</div><div class=\"ro\">Tactica este folosită în relațiile abuzive pentru a forța limitele sexuale, financiare și emoționale, în vânzări pentru a obține un „da” înainte de a citi litera mică, precum și de liderii de culte și angajatorii dubioși.</div>"
+   },
+   {
+    "id": 1784043193338,
+    "n": 1784043193337,
+    "q": "<div class=\"front\">False urgency aftermath signal</div>",
+    "a": "<div class=\"back\">Once you comply, the urgency evaporates as if it never existed, and shame sets in — the manipulator counts on you staying quiet out of embarrassment.</div><div class=\"ro\">De îndată ce te supui, urgența se evaporă de parcă nici n-ar fi existat, iar rușinea se instalează — manipulatorul mizează pe faptul că vei tăcea din jenă.</div>"
+   },
+   {
+    "id": 1784043193340,
+    "n": 1784043193339,
+    "q": "<div class=\"front\">Deceptive framing</div>",
+    "a": "<div class=\"back\">Deceptive framing controls perception by twisting how information is presented rather than what is said — selective truths, loaded language, and spin that make harmful actions seem harmless or virtuous.</div><div class=\"ro\">Încadrarea înșelătoare controlează percepția prin denaturarea modului în care este prezentată informația, nu a ceea ce se spune — adevăruri selective, limbaj încărcat și manipulare a discursului care fac ca acțiuni dăunătoare să pară inofensive sau chiar virtuoase.</div>"
+   },
+   {
+    "id": 1784043193342,
+    "n": 1784043193341,
+    "q": "<div class=\"front\">Deceptive framing relabeling examples</div>",
+    "a": "<div class=\"back\">&quot;I ignored your needs&quot; becomes &quot;I gave you space&quot;; &quot;I broke your trust&quot; becomes &quot;I made a mistake because I care so much, I got scared&quot; — actions that should provoke anger are dressed in words that provoke sympathy or guilt.</div><div class=\"ro\">„Ți-am ignorat nevoile” devine „Ți-am oferit spațiu”; „Ți-am trădat încrederea” devine „Am greșit pentru că îmi pasă prea mult, m-am speriat” — acțiuni care ar trebui să provoace furie sunt îmbrăcate în cuvinte care provoacă compasiune sau vinovăție.</div>"
+   },
+   {
+    "id": 1784043193344,
+    "n": 1784043193343,
+    "q": "<div class=\"front\">Deceptive framing moral high ground</div>",
+    "a": "<div class=\"back\">The reframing casts the manipulator as victim, martyr, or rational one, making you feel foolish for being upset and doubting your own instincts even though your gut knows something is wrong.</div><div class=\"ro\">Reformularea îl înfățișează pe manipulator drept victimă, martir sau persoana rațională, făcându-te să te simți ridicol(ă) pentru că ești supărat(ă) și să-ți pui la îndoială propriile instincte, chiar dacă simți în adâncul tău că ceva nu e în regulă.</div>"
+   },
+   {
+    "id": 1784043193346,
+    "n": 1784043193345,
+    "q": "<div class=\"front\">Deceptive framing narrative control</div>",
+    "a": "<div class=\"back\">They don&#x27;t deny facts — they reshape the narrative so facts feel different, emphasizing what benefits them and omitting what doesn&#x27;t, until you may even defend them because your hurt &quot;doesn&#x27;t make sense&quot; in their version.</div><div class=\"ro\">Nu neagă faptele — reconfigurează povestea astfel încât faptele să pară altfel, subliniind ce îi avantajează și omițând ce nu, până ajungi să-i aperi chiar tu, pentru că durerea ta „nu are sens” în versiunea lor.</div>"
+   },
+   {
+    "id": 1784043193348,
+    "n": 1784043193347,
+    "q": "<div class=\"front\">Deceptive framing abuse justifications</div>",
+    "a": "<div class=\"back\">In toxic relationships the tactic justifies control and abuse with lines like &quot;I only check your messages because I care about our trust&quot; and &quot;I raise my voice because you don&#x27;t listen unless I do.&quot;</div><div class=\"ro\">În relațiile toxice, tactica justifică controlul și abuzul prin replici precum „Îți verific mesajele doar pentru că țin la încrederea dintre noi” sau „Ridic vocea pentru că altfel nu mă asculți.”</div>"
+   },
+   {
+    "id": 1784043193350,
+    "n": 1784043193349,
+    "q": "<div class=\"front\">Entrapment through reciprocal obligation</div>",
+    "a": "<div class=\"back\">This tactic weaponizes generosity, exploiting the deep human instinct to return kindness — but the manipulator&#x27;s generosity is bait, not a gift, creating invisible chains of guilt, pressure, and control.</div><div class=\"ro\">Această tactică transformă generozitatea într-o armă, exploatând instinctul uman profund de a răsplăti bunătatea — dar generozitatea manipulatorului este o momeală, nu un dar, creând lanțuri invizibile de vinovăție, presiune și control.</div>"
+   },
+   {
+    "id": 1784043193352,
+    "n": 1784043193351,
+    "q": "<div class=\"front\">Reciprocal obligation escalation</div>",
+    "a": "<div class=\"back\">It starts with unsolicited favors and well-timed support, then the true cost surfaces: requests for your time, silence, loyalty, or body, and hesitation triggers &quot;After everything I&#x27;ve done for you&quot; guilt.</div><div class=\"ro\">Începe cu favoruri nesolicitate și sprijin oferit la momentul potrivit, apoi iese la iveală adevăratul preț: cereri legate de timpul, tăcerea, loialitatea sau corpul tău, iar orice ezitare declanșează vinovăția de tipul „După tot ce am făcut pentru tine”.</div>"
+   },
+   {
+    "id": 1784043193354,
+    "n": 1784043193353,
+    "q": "<div class=\"front\">Reciprocal obligation moral trap</div>",
+    "a": "<div class=\"back\">Saying no feels like betrayal rather than a boundary, so you compromise and justify things you&#x27;d normally reject — but the scales never balance because balancing was never the point. Counter: real giving doesn&#x27;t demand repayment and real kindness doesn&#x27;t come with a hook.</div><div class=\"ro\">A spune nu pare o trădare, nu o limită sănătoasă, așa că faci compromisuri și justifici lucruri pe care în mod normal le-ai refuza — dar balanța nu se echilibrează niciodată, pentru că echilibrul nu a fost niciodată scopul. Contracarare: dăruirea autentică nu cere nimic în schimb, iar bunătatea reală nu vine cu o capcană ascunsă.</div>"
+   },
+   {
+    "id": 1784043193356,
+    "n": 1784043193355,
+    "q": "<div class=\"front\">Triadic closure manipulation</div>",
+    "a": "<div class=\"back\">Triadic closure manipulation exploits the social psychology principle that if A is close to B and B is close to C, A and C tend to develop trust — the manipulator weaponizes that trust triangle for leverage over everyone inside it.</div><div class=\"ro\">Manipularea prin închiderea triadică exploatează principiul de psihologie socială conform căruia, dacă A este apropiat de B, iar B este apropiat de C, atunci A și C tind să dezvolte încredere între ei — manipulatorul transformă acest triunghi al încrederii într-o pârghie de control asupra tuturor celor implicați.</div>"
+   },
+   {
+    "id": 1784043193358,
+    "n": 1784043193357,
+    "q": "<div class=\"front\">Triadic closure seeding</div>",
+    "a": "<div class=\"back\">The manipulator positions themselves as the connector while controlling what each person knows about the other, planting bias in advance (&quot;She can be emotional sometimes,&quot; &quot;Don&#x27;t take what he says too seriously&quot;).</div><div class=\"ro\">Manipulatorul se poziționează drept legătura dintre ceilalți, controlând ce știe fiecare despre celălalt și semănând în avans idei părtinitoare („Uneori e cam emotivă”, „Nu lua prea în serios ce spune el”).</div>"
+   },
+   {
+    "id": 1784043193360,
+    "n": 1784043193359,
+    "q": "<div class=\"front\">Triadic closure enforcement</div>",
+    "a": "<div class=\"back\">They then use the triangle to distort perception and triangulate blame — &quot;Even person C agrees with me,&quot; &quot;We&#x27;re all on the same page&quot; — so you&#x27;re defending yourself against an engineered dynamic, not just one person.</div><div class=\"ro\">Apoi folosesc triunghiul pentru a distorsiona percepția și a triangula vina — „Chiar și persoana C e de acord cu mine”, „Suntem cu toții pe aceeași lungime de undă” — astfel încât ajungi să te aperi în fața unei dinamici construite artificial, nu doar în fața unei singure persoane.</div>"
+   },
+   {
+    "id": 1784043193362,
+    "n": 1784043193361,
+    "q": "<div class=\"front\">Triadic closure isolation signal</div>",
+    "a": "<div class=\"back\">Feeling ganged up on, second-guessing your instincts because someone always sides with them, and feeling paranoid or alone are signs of engineered social manipulation, not paranoia; the triangle was built to contain you, not include you.</div><div class=\"ro\">Senzația că ești atacat(ă) de mai mulți deodată, îndoiala față de propriile instincte pentru că mereu cineva ia partea lor, precum și sentimentul de paranoia sau de izolare sunt semne ale unei manipulări sociale construite deliberat, nu paranoia adevărată; triunghiul a fost creat ca să te țină încolțit(ă), nu ca să te includă.</div>"
+   },
+   {
+    "id": 1784043193364,
+    "n": 1784043193363,
+    "q": "<div class=\"front\">Halo effect</div>",
+    "a": "<div class=\"back\">The halo effect is a cognitive bias where one positive trait creates the unconscious assumption that everything else about a person is also good — attractive people are assumed kind, charming people honest, successful people emotionally stable.</div><div class=\"ro\">Efectul de halo este o eroare cognitivă prin care o singură trăsătură pozitivă creează presupunerea inconștientă că totul la acea persoană este la fel de bun — oamenii atrăgători sunt considerați amabili, cei fermecători sunt considerați cinstiți, iar cei de succes sunt considerați echilibrați emoțional.</div>"
+   },
+   {
+    "id": 1784043193366,
+    "n": 1784043193365,
+    "q": "<div class=\"front\">Halo effect exploitation</div>",
+    "a": "<div class=\"back\">Manipulators weaponize the halo effect by polishing one dazzling trait (looks, charisma, success, public generosity) so brightly that you never question the shadows behind it — misdirection, not seduction.</div><div class=\"ro\">Manipulatorii transformă efectul de halo într-o armă, lustruind o singură trăsătură strălucitoare (aspect fizic, carismă, succes, generozitate publică) atât de intens încât nu mai pui niciodată la îndoială umbrele din spatele ei — este o deturnare a atenției, nu seducție.</div>"
+   },
+   {
+    "id": 1784043193368,
+    "n": 1784043193367,
+    "q": "<div class=\"front\">Halo effect excuse-making signal</div>",
+    "a": "<div class=\"back\">Under the halo you explain away coldness, cruelty, and control (&quot;They&#x27;re just stressed,&quot; &quot;That&#x27;s not who they really are&quot;) because your mind fills in the blanks and stops looking closely.</div><div class=\"ro\">Sub influența halo-ului, tu explici și scuzi răceala, cruzimea și controlul („E doar stresat(ă)”, „Nu ăsta e adevăratul lui/ei chip”), pentru că mintea ta completează golurile și încetează să mai privească atent.</div>"
+   },
+   {
+    "id": 1784043193370,
+    "n": 1784043193369,
+    "q": "<div class=\"front\">Halo effect social armor</div>",
+    "a": "<div class=\"back\">When you finally question inconsistencies or set boundaries, others disbelieve you because they see the manipulator&#x27;s brilliance, not their damage — you fight both the manipulation and the public illusion.</div><div class=\"ro\">Când în sfârșit pui la îndoială inconsecvențele sau stabilești limite, ceilalți nu te cred, pentru că văd strălucirea manipulatorului, nu daunele provocate de el — te lupți deopotrivă cu manipularea și cu iluzia publică.</div>"
+   },
+   {
+    "id": 1784043193372,
+    "n": 1784043193371,
+    "q": "<div class=\"front\">Desensitization by gradual exposure</div>",
+    "a": "<div class=\"back\">Gradual desensitization conditions you to accept unacceptable behavior through tiny, escalating boundary violations — starting with a mean joke or broken promise — until what once shocked you feels normal.</div><div class=\"ro\">Desensibilizarea treptată te condiționează să accepți un comportament inacceptabil prin încălcări mici, tot mai frecvente ale limitelor tale — începând cu o glumă răutăcioasă sau o promisiune neonorată — până când ceea ce odată te șoca începe să pară normal.</div>"
+   },
+   {
+    "id": 1784043193374,
+    "n": 1784043193373,
+    "q": "<div class=\"front\">Desensitization nervous system mechanism</div>",
+    "a": "<div class=\"back\">Your nervous system&#x27;s alarm bells go quiet with repeated low-level exposure; you lower expectations and call it maturity or patience when you&#x27;re actually being conditioned and your baseline for &quot;normal&quot; is being reset.</div><div class=\"ro\">Semnalele de alarmă ale sistemului tău nervos se estompează în urma expunerii repetate, de intensitate mică; îți cobori așteptările și numești asta maturitate sau răbdare, când de fapt ești condiționat(ă), iar reperul tău pentru „normal” este resetat.</div>"
+   },
+   {
+    "id": 1784043193376,
+    "n": 1784043193375,
+    "q": "<div class=\"front\">Desensitization dosing strategy</div>",
+    "a": "<div class=\"back\">Full-force cruelty on day one would make you run, so harm is introduced slowly, never extreme enough to demand confrontation but enough to leave a mark, until your instincts are dulled and your fight response is replaced with silence.</div><div class=\"ro\">Cruzimea în forță maximă din prima zi te-ar face să fugi, așa că răul este introdus treptat, niciodată suficient de extrem încât să ceară o confruntare, dar suficient cât să lase o urmă, până când instinctele tale se tocesc, iar reacția de luptă este înlocuită cu tăcerea.</div>"
+   },
+   {
+    "id": 1784043193378,
+    "n": 1784043193377,
+    "q": "<div class=\"front\">Desensitization contexts and wake-up signal</div>",
+    "a": "<div class=\"back\">The tactic operates in abusive relationships, cults, authoritarian systems, and toxic workplaces, feeling like adaptation rather than brainwashing. Counter: an outsider asking &quot;Wait, how are you okay with this?&quot; is a critical reality check — like waking up in a house already on fire.</div><div class=\"ro\">Tactica funcționează în relații abuzive, culte, sisteme autoritare și locuri de muncă toxice, resimțindu-se ca o adaptare, nu ca o spălare de creier. Contracarare: o persoană din afară care întreabă „Stai puțin, cum de ești ok cu asta?” reprezintă o verificare crucială a realității — ca și cum te-ai trezi într-o casă deja cuprinsă de flăcări.</div>"
+   },
+   {
+    "id": 1784043193380,
+    "n": 1784043193379,
+    "q": "<div class=\"front\">Mirroring vulnerabilities</div>",
+    "a": "<div class=\"back\">Mirroring vulnerabilities is pretending to share your deepest fears, wounds, and traumas (&quot;I went through the exact same thing&quot;) to build trust fast and lower defenses — stolen pain creating an emotional illusion, not shared pain.</div><div class=\"ro\">Oglindirea vulnerabilităților înseamnă a te preface că împărtășești aceleași temeri, răni și traume profunde („Am trecut prin exact același lucru”), pentru a construi rapid încredere și a-ți coborî apărarea — este durere furată care creează o iluzie emoțională, nu durere împărtășită.</div>"
+   },
+   {
+    "id": 1784043193382,
+    "n": 1784043193381,
+    "q": "<div class=\"front\">Vulnerability mirroring mechanism</div>",
+    "a": "<div class=\"back\">Every vulnerability you expose becomes a script for the manipulator to perform back at you, and each mirrored wound deepens the bond because it feels like fate rather than manipulation.</div><div class=\"ro\">Fiecare vulnerabilitate pe care o dezvălui devine un scenariu pe care manipulatorul îl joacă înapoi pentru tine, iar fiecare rană oglindită adâncește legătura, pentru că pare destin, nu manipulare.</div>"
+   },
+   {
+    "id": 1784043193384,
+    "n": 1784043193383,
+    "q": "<div class=\"front\">Vulnerability mirroring fast-track effect</div>",
+    "a": "<div class=\"back\">The false intimacy makes you trust them more than people you&#x27;ve known for years, fast-tracking emotional investment and making you overlook red flags because someone finally &quot;understands&quot; you.</div><div class=\"ro\">Intimitatea falsă te face să ai mai multă încredere în el/ea decât în oameni pe care îi cunoști de ani de zile, accelerând investiția emoțională și făcându-te să treci cu vederea semnalele de alarmă, pentru că în sfârșit cineva te „înțelege”.</div>"
+   },
+   {
+    "id": 1784043193386,
+    "n": 1784043193385,
+    "q": "<div class=\"front\">Vulnerability mirroring weaponization</div>",
+    "a": "<div class=\"back\">After the power shift, the fears, triggers, and weak spots you shared are used to manipulate, guilt, and silence you — emotional burglary, not bonding; they exploited the open wound they helped you expose.</div><div class=\"ro\">După ce echilibrul de putere se schimbă, temerile, declanșatorii și punctele slabe pe care le-ai împărtășit sunt folosite pentru a te manipula, a te face să te simți vinovat(ă) și a te reduce la tăcere — este un furt emoțional, nu o apropiere; ți-au exploatat rana deschisă pe care te-au ajutat chiar ei s-o expui.</div>"
+   },
+   {
+    "id": 1784043193388,
+    "n": 1784043193387,
+    "q": "<div class=\"front\">Shame anchoring</div>",
+    "a": "<div class=\"back\">Shame anchoring intentionally attaches shame to specific behaviors, desires, or self-expressions — via a smirk, eye-roll, or cutting remark at a vulnerable moment — so humiliation drags you back every time you try to act freely.</div><div class=\"ro\">Ancorarea rușinii atașează intenționat rușinea unor comportamente, dorințe sau forme de exprimare specifice — printr-un zâmbet strâmb, o dare a ochilor peste cap sau o remarcă tăioasă într-un moment vulnerabil — astfel încât umilința te trage înapoi de fiecare dată când încerci să te exprimi liber.</div>"
+   },
+   {
+    "id": 1784043193390,
+    "n": 1784043193389,
+    "q": "<div class=\"front\">Shame anchoring precision mechanism</div>",
+    "a": "<div class=\"back\">The tactic doesn&#x27;t require repetition, only precision: one well-timed jab in a moment of vulnerability installs the emotional reflex, and afterward you shame yourself — silencing your voice and hiding your joy without further input from them.</div><div class=\"ro\">Tactica nu necesită repetiție, ci precizie: o singură lovitură bine plasată într-un moment de vulnerabilitate instalează reflexul emoțional, iar după aceea te ruşinezi singur(ă) — îți reduci la tăcere vocea și îți ascunzi bucuria fără să mai fie nevoie de vreo intervenție din partea lor.</div>"
+   },
+   {
+    "id": 1784043193392,
+    "n": 1784043193391,
+    "q": "<div class=\"front\">Shame anchoring deniability cloak</div>",
+    "a": "<div class=\"back\">It often comes cloaked in humor or &quot;honesty&quot; (&quot;I&#x27;m just being real,&quot; &quot;Can&#x27;t you take a joke?&quot;), so confronting it makes you seem oversensitive and doubles the shame.</div><div class=\"ro\">Vine adesea deghizată în umor sau „sinceritate” („Doar sunt sincer(ă)”, „Nu poți lua o glumă?”), astfel încât dacă o confrunți pari hipersensibil(ă), iar rușinea se dublează.</div>"
+   },
+   {
+    "id": 1784043193394,
+    "n": 1784043193393,
+    "q": "<div class=\"front\">Shame anchoring end state</div>",
+    "a": "<div class=\"back\">You shrink — stop sharing, stop shining — not because someone broke you loudly but because shame was anchored to the parts of you that felt most alive, until freedom itself feels dangerous.</div><div class=\"ro\">Te retragi în tine — nu mai împărtășești, nu mai strălucești — nu pentru că cineva te-a distrus zgomotos, ci pentru că rușinea a fost ancorată tocmai în părțile din tine care se simțeau cel mai vii, până când libertatea în sine începe să pară periculoasă.</div>"
+   },
+   {
+    "id": 1784043193396,
+    "n": 1784043193395,
+    "q": "<div class=\"front\">Selective memory manipulation</div>",
+    "a": "<div class=\"back\">Selective memory manipulation is intentionally &quot;remembering&quot; only the parts of events that serve the manipulator&#x27;s narrative — every favor they did, none of yours; your outbursts, never the weeks of provocation — to rewrite reality and avoid accountability.</div><div class=\"ro\">Manipularea prin memorie selectivă înseamnă a-și „aminti” intenționat doar acele părți ale evenimentelor care servesc povestea manipulatorului — fiecare favoare pe care a făcut-o el/ea, niciuna dintre ale tale; izbucnirile tale, dar niciodată săptămânile de provocare — pentru a rescrie realitatea și a evita responsabilitatea.</div>"
+   },
+   {
+    "id": 1784043193398,
+    "n": 1784043193397,
+    "q": "<div class=\"front\">Selective memory as covert gaslighting</div>",
+    "a": "<div class=\"back\">It is gaslighting in disguise: rather than flatly denying your reality, it edits reality just enough to plant doubt (&quot;That&#x27;s not how I remember it&quot;), until you wonder if you&#x27;re overreacting or misremembering.</div><div class=\"ro\">Este gaslighting deghizat: în loc să-ți nege pe față realitatea, o modifică suficient cât să semene îndoiala („Nu așa îmi amintesc eu”), până ajungi să te întrebi dacă reacționezi exagerat sau dacă îți amintești greșit.</div>"
+   },
+   {
+    "id": 1784043193400,
+    "n": 1784043193399,
+    "q": "<div class=\"front\">Selective memory dependence mechanism</div>",
+    "a": "<div class=\"back\">Once you can&#x27;t trust your own memory, you start relying on theirs — handing over your reality — and hesitation before raising valid concerns is the manipulator&#x27;s victory.</div><div class=\"ro\">Odată ce nu-ți mai poți avea încredere în propria memorie, începi să te bazezi pe a lui/ei — predându-ți propria realitate — iar ezitarea ta înainte de a ridica o problemă întemeiată este victoria manipulatorului.</div>"
+   },
+   {
+    "id": 1784043193402,
+    "n": 1784043193401,
+    "q": "<div class=\"front\">Selective memory identity erosion</div>",
+    "a": "<div class=\"back\">If they decide what happened, they decide who you were in that moment — over time your truth is replaced by their fiction until you&#x27;re unsure which version is real, producing an identity crisis, not just confusion.</div><div class=\"ro\">Dacă ei decid ce s-a întâmplat, ei decid și cine ai fost tu în acel moment — cu timpul, adevărul tău este înlocuit de ficțiunea lor, până nu mai știi sigur care versiune e reală, ceea ce produce o criză de identitate, nu doar confuzie.</div>"
+   },
+   {
+    "id": 1784043193404,
+    "n": 1784043193403,
+    "q": "<div class=\"front\">Unpredictable reward system</div>",
+    "a": "<div class=\"back\">The unpredictable reward system offers praise, affection, and approval inconsistently — adored one moment, ignored the next — operating like emotional gambling that turns your nervous system into a slot machine.</div><div class=\"ro\">Sistemul recompensei imprevizibile oferă laudă, afecțiune și aprobare în mod inconsecvent — adorat(ă) într-o clipă, ignorat(ă) în următoarea — funcționând ca un joc de noroc emoțional care îți transformă sistemul nervos într-un aparat de jocuri de noroc.</div>"
+   },
+   {
+    "id": 1784043193406,
+    "n": 1784043193405,
+    "q": "<div class=\"front\">Intermittent reinforcement dopamine mechanism</div>",
+    "a": "<div class=\"back\">When warmth returns after painful withdrawal, the relief floods your system with dopamine more powerfully than steady love ever could, because the hit comes after pain — addicting you to the chase and the pattern, not the person.</div><div class=\"ro\">Când căldura revine după o retragere dureroasă, ușurarea îți inundă organismul cu dopamină mult mai puternic decât ar putea-o face vreodată o iubire constantă, pentru că acest impuls vine după durere — creându-ți dependență de urmărire și de tipar, nu de persoană.</div>"
+   },
+   {
+    "id": 1784043193408,
+    "n": 1784043193407,
+    "q": "<div class=\"front\">Intermittent reinforcement inconsistency logic</div>",
+    "a": "<div class=\"back\">If they treated you badly all the time you&#x27;d leave, and if well all the time you&#x27;d relax — mixing cruelty with kindness keeps your emotions unstable and your focus entirely on them.</div><div class=\"ro\">Dacă te-ar trata mereu urât ai pleca, iar dacă te-ar trata mereu bine te-ai relaxa — amestecul de cruzime și bunătate îți menține emoțiile instabile și atenția complet îndreptată spre el/ea.</div>"
+   },
+   {
+    "id": 1784043193410,
+    "n": 1784043193409,
+    "q": "<div class=\"front\">Unpredictable reward behavioral effects</div>",
+    "a": "<div class=\"back\">You work harder to please, silence your needs, analyze every word for clues to earn the reward, blame yourself for their distance, and end up rewarding them for hurting you simply because they stopped. Counter: remember that peace shouldn&#x27;t feel like winning a game you were never meant to play.</div><div class=\"ro\">Muncești mai mult ca să placi, îți reduci la tăcere nevoile, analizezi fiecare cuvânt în căutare de indicii pentru a merita recompensa, te învinovățești pentru distanța lui/ei și ajungi să-l/o răsplătești pentru că te-a rănit, doar pentru că a încetat s-o facă. Contracarare: adu-ți aminte că pacea nu ar trebui să semene cu victoria într-un joc la care nu ar fi trebuit niciodată să participi.</div>"
+   },
+   {
+    "id": 1784043193412,
+    "n": 1784043193411,
+    "q": "<div class=\"front\">Phantom norms</div>",
+    "a": "<div class=\"back\">Phantom norms are invisible rules the manipulator invents and enforces as if universally understood (&quot;Everyone knows you don&#x27;t do that,&quot; &quot;That&#x27;s just basic respect&quot;) — you never agreed to them, but breaking one is punished as serious betrayal.</div><div class=\"ro\">Normele fantomă sunt reguli invizibile pe care manipulatorul le inventează și le impune ca și cum ar fi general acceptate („Toată lumea știe că nu se face asta”, „E doar un respect elementar”) — nu ai fost niciodată de acord cu ele, dar încălcarea uneia este pedepsită ca o trădare gravă.</div>"
+   },
+   {
+    "id": 1784043193414,
+    "n": 1784043193413,
+    "q": "<div class=\"front\">Phantom norms characteristics</div>",
+    "a": "<div class=\"back\">The rules are vague, shifting, never mutual or explicit, and entirely in the manipulator&#x27;s favor — and they change whenever it suits the manipulator&#x27;s agenda.</div><div class=\"ro\">Regulile sunt vagi, schimbătoare, niciodată reciproce sau explicite, și complet în favoarea manipulatorului — se schimbă ori de câte ori îi convine acestuia.</div>"
+   },
+   {
+    "id": 1784043193416,
+    "n": 1784043193415,
+    "q": "<div class=\"front\">Phantom norms hypervigilance effect</div>",
+    "a": "<div class=\"back\">You end up walking on eggshells, overthinking every move, losing spontaneity and confidence, and scanning for clues about what&#x27;s acceptable without ever knowing the criteria.</div><div class=\"ro\">Ajungi să calci pe coajă de ou, să analizezi excesiv fiecare mișcare, să-ți pierzi spontaneitatea și încrederea în sine, căutând mereu indicii despre ce este acceptabil, fără să cunoști vreodată criteriile.</div>"
+   },
+   {
+    "id": 1784043193418,
+    "n": 1784043193417,
+    "q": "<div class=\"front\">Phantom norms internalized guilt</div>",
+    "a": "<div class=\"back\">You internalize the idea that you&#x27;re failing socially or morally because someone keeps reacting as if you &quot;should have known better&quot; — but the rules are custom-designed to keep you off balance, obedient, and apologizing.</div><div class=\"ro\">Interiorizezi ideea că eșuezi social sau moral, pentru că cineva continuă să reacționeze de parcă „ar fi trebuit să știi mai bine” — dar regulile sunt concepute special ca să te țină dezechilibrat(ă), supus(ă) și mereu în postura de a-ți cere scuze.</div>"
+   },
+   {
+    "id": 1784043193420,
+    "n": 1784043193419,
+    "q": "<div class=\"front\">Echoic agreement trap</div>",
+    "a": "<div class=\"back\">The echoic agreement trap disguises control as agreement — mirroring your thoughts, values, dreams, and frustrations so convincingly (&quot;It&#x27;s like you&#x27;re saying everything I&#x27;ve been thinking&quot;) that you believe you&#x27;ve found someone who truly understands you.</div><div class=\"ro\">Capcana acordului ecou deghizează controlul în acord — oglindind gândurile, valorile, visurile și frustrările tale atât de convingător („Parcă spui exact ce gândeam și eu”) încât ajungi să crezi că ai găsit pe cineva care te înțelege cu adevărat.</div>"
+   },
+   {
+    "id": 1784043193422,
+    "n": 1784043193421,
+    "q": "<div class=\"front\">Echoic agreement collection phase</div>",
+    "a": "<div class=\"back\">The agreement is tactical, not real: the manipulator collects your values, language, and emotional patterns because a mirrored mind is interpreted by your brain as trustworthiness and truth.</div><div class=\"ro\">Acordul este tactic, nu real: manipulatorul îți colectează valorile, limbajul și tiparele emoționale, deoarece o minte reflectată este interpretată de creierul tău drept încredere și adevăr.</div>"
+   },
+   {
+    "id": 1784043193424,
+    "n": 1784043193423,
+    "q": "<div class=\"front\">Echoic agreement redirection phase</div>",
+    "a": "<div class=\"back\">Once trust is gained, the agreement wavers — you&#x27;re gently questioned, corrected, and redirected, and because you&#x27;ve bonded so deeply you assume you&#x27;re the one misunderstanding, so you conform to their values thinking they were yours all along.</div><div class=\"ro\">Odată câștigată încrederea, acordul începe să șovăie: ești pus sub semnul întrebării cu blândețe, corectat și redirecționat, iar pentru că te-ai atașat atât de profund, presupui că tu ești cel care înțelege greșit, așa că te conformezi valorilor lor crezând că au fost dintotdeauna ale tale.</div>"
+   },
+   {
+    "id": 1784043193426,
+    "n": 1784043193425,
+    "q": "<div class=\"front\">Echoic agreement identity theft</div>",
+    "a": "<div class=\"back\">The trap gets you to hand over your identity piece by piece until you see someone else&#x27;s reflection in the mirror — common in toxic relationships, cults, manipulative friendships, and abusive dynamics.</div><div class=\"ro\">Capcana te face să îți predai identitatea bucată cu bucată, până când vezi în oglindă reflexia altcuiva — frecventă în relațiile toxice, culte, prietenii manipulatoare și dinamici abuzive.</div>"
+   },
+   {
+    "id": 1784043193428,
+    "n": 1784043193427,
+    "q": "<div class=\"front\">False scarcity illusion</div>",
+    "a": "<div class=\"back\">False scarcity manufactures the illusion that love, opportunity, attention, or time is extremely limited (&quot;You&#x27;re lucky I chose you,&quot; &quot;Others would kill to be with me&quot;) to pressure you into action, compliance, or dependence.</div><div class=\"ro\">Falsa raritate creează iluzia că dragostea, oportunitatea, atenția sau timpul sunt extrem de limitate („Ai noroc că te-am ales”, „Alții ar da orice să fie cu mine”), pentru a te presa să acționezi, să te supui sau să devii dependent.</div>"
+   },
+   {
+    "id": 1784043193430,
+    "n": 1784043193429,
+    "q": "<div class=\"front\">False scarcity survival hijack</div>",
+    "a": "<div class=\"back\">The illusion hijacks survival instincts — urgency, fear of loss, and the need to secure your spot — making you feel replaceable, rushed, and not good enough, and reframing love and opportunity as luck rather than something you deserve.</div><div class=\"ro\">Iluzia deturnează instinctele de supraviețuire — urgența, teama de pierdere și nevoia de a-ți asigura locul — făcându-te să te simți înlocuibil, grăbit și insuficient de bun, și reformulând dragostea și oportunitatea ca noroc, nu ca ceva ce meriți.</div>"
+   },
+   {
+    "id": 1784043193432,
+    "n": 1784043193431,
+    "q": "<div class=\"front\">False scarcity behavioral effect</div>",
+    "a": "<div class=\"back\">Believing scarcity, you hustle for affection, walk on eggshells, and accept treatment you&#x27;d never tolerate if you weren&#x27;t afraid of losing what little you think you&#x27;re offered.</div><div class=\"ro\">Crezând în raritate, te zbați pentru afecțiune, calci pe ouă și accepți un tratament pe care nu l-ai tolera niciodată dacă nu ți-ar fi teamă că pierzi puținul pe care crezi că ți se oferă.</div>"
+   },
+   {
+    "id": 1784043193434,
+    "n": 1784043193433,
+    "q": "<div class=\"front\">False scarcity contexts</div>",
+    "a": "<div class=\"back\">The tactic is used by narcissists to keep partners compliant, in toxic workplaces (&quot;jobs like this don&#x27;t come around often&quot;), and in marketing, cult recruitment, and abusive friendships — what matters is that you believe the offer is rare, not that it&#x27;s valuable.</div><div class=\"ro\">Tactica este folosită de narcisiști pentru a-și menține partenerii supuși, în locuri de muncă toxice („nu prea apar joburi ca ăsta”), precum și în marketing, recrutarea în culte și prietenii abuzive — important este să crezi că oferta e rară, nu că e valoroasă.</div>"
+   },
+   {
+    "id": 1784043193436,
+    "n": 1784043193435,
+    "q": "<div class=\"front\">False scarcity as theater</div>",
+    "a": "<div class=\"back\">The urgency is theater — the manipulator often dangles the same offer to others and never intended to walk away; they just wanted to see how far you&#x27;d go to keep them.</div><div class=\"ro\">Urgența este teatru — manipulatorul le oferă adesea aceeași „ofertă” și altora și nu a intenționat niciodată să plece; a vrut doar să vadă până unde ești dispus să mergi ca să îl păstrezi.</div>"
+   },
+   {
+    "id": 1784043193438,
+    "n": 1784043193437,
+    "q": "<div class=\"front\">Tactical praise withdrawal</div>",
+    "a": "<div class=\"back\">Tactical praise withdrawal gives affection and validation generously early, then suddenly and strategically removes it — the praise becomes a drug and its absence becomes withdrawal.</div><div class=\"ro\">Retragerea tactică a laudelor oferă din belșug afecțiune și validare la început, apoi le retrage brusc și strategic — lauda devine un drog, iar absența ei devine sevraj.</div>"
+   },
+   {
+    "id": 1784043193440,
+    "n": 1784043193439,
+    "q": "<div class=\"front\">Praise withdrawal silent vacuum</div>",
+    "a": "<div class=\"back\">The praise stops in silence, not anger: behaviors that once earned affection now earn nothing, and your nervous system panics, asking what you did wrong.</div><div class=\"ro\">Lauda se oprește în tăcere, nu în furie: comportamente care odată aduceau afecțiune acum nu mai aduc nimic, iar sistemul tău nervos intră în panică, întrebându-se ce ai greșit.</div>"
+   },
+   {
+    "id": 1784043193442,
+    "n": 1784043193441,
+    "q": "<div class=\"front\">Praise withdrawal conditioning cycle</div>",
+    "a": "<div class=\"back\">The praise returns only in small, unpredictable doses to reward compliance and hook you again, then vanishes — training you to associate their approval with your worth; the longer the withdrawal, the more euphoric the return feels.</div><div class=\"ro\">Lauda revine doar în doze mici și imprevizibile, ca să răsplătească supunerea și să te agațe din nou, apoi dispare — antrenându-te să asociezi aprobarea lor cu propria valoare; cu cât retragerea durează mai mult, cu atât revenirea pare mai euforică.</div>"
+   },
+   {
+    "id": 1784043193444,
+    "n": 1784043193443,
+    "q": "<div class=\"front\">Praise withdrawal end state</div>",
+    "a": "<div class=\"back\">You apologize for things you didn&#x27;t do and mold yourself into whichever version of you they seemed to like, giving up parts of yourself to get the praise back — it&#x27;s about power, not love.</div><div class=\"ro\">Ajungi să îți ceri scuze pentru lucruri pe care nu le-ai făcut și să te modelezi după versiunea de tine care părea să le placă, renunțând la părți din tine ca să recapeți laudele — totul ține de putere, nu de dragoste.</div>"
+   },
+   {
+    "id": 1784043193446,
+    "n": 1784043193445,
+    "q": "<div class=\"front\">Distorted reciprocity</div>",
+    "a": "<div class=\"back\">Distorted reciprocity twists natural give-and-take into secret scorekeeping, then uses the hidden scoreboard (&quot;After all I&#x27;ve done for you&quot;) to make you feel you owe more than you agreed to give.</div><div class=\"ro\">Reciprocitatea distorsionată transformă schimbul firesc de a da și a primi într-o contabilitate secretă, apoi folosește acest tabel ascuns de scoruri („După tot ce am făcut eu pentru tine”) ca să te facă să simți că datorezi mai mult decât ai fost de acord să oferi.</div>"
+   },
+   {
+    "id": 1784043193448,
+    "n": 1784043193447,
+    "q": "<div class=\"front\">Distorted reciprocity rule change</div>",
+    "a": "<div class=\"back\">You were never told the help was transactional, but once you accept it the manipulator changes the rules — expecting unquestioning loyalty, endless emotional labor, and silence, and branding you ungrateful or toxic if you resist.</div><div class=\"ro\">Nu ți s-a spus niciodată că ajutorul era tranzacțional, dar odată ce îl accepți, manipulatorul schimbă regulile — așteptând loialitate necondiționată, muncă emoțională nesfârșită și tăcere, și numindu-te ingrat sau toxic dacă opui rezistență.</div>"
+   },
+   {
+    "id": 1784043193450,
+    "n": 1784043193449,
+    "q": "<div class=\"front\">Distorted reciprocity rigged scales</div>",
+    "a": "<div class=\"back\">No matter how much you give it&#x27;s never enough, because they inflate what they&#x27;ve done and minimize what you do in return — you become a servant to a balance sheet that exists only in their mind.</div><div class=\"ro\">Indiferent cât de mult oferi, nu e niciodată suficient, pentru că ei își umflă propriile merite și le minimizează pe ale tale — devii sluga unui bilanț contabil care există doar în mintea lor.</div>"
+   },
+   {
+    "id": 1784043193452,
+    "n": 1784043193451,
+    "q": "<div class=\"front\">Distorted reciprocity self-worth corrosion</div>",
+    "a": "<div class=\"back\">The tactic makes you believe love, safety, and peace must be bought by constantly paying an invisible emotional debt, until you can&#x27;t say no without guilt and stop asking for what you need.</div><div class=\"ro\">Tactica te face să crezi că dragostea, siguranța și liniștea trebuie cumpărate prin plata constantă a unei datorii emoționale invizibile, până când nu mai poți spune nu fără vinovăție și încetezi să mai ceri ce ai nevoie.</div>"
+   },
+   {
+    "id": 1784043193454,
+    "n": 1784043193453,
+    "q": "<div class=\"front\">Neuro-linguistic pattern disruption</div>",
+    "a": "<div class=\"back\">Pattern disruption interrupts your natural thought flow through confusion, contradiction, or emotional shock — a bizarre question, an off-beat compliment, an emotional pivot — creating a temporary mental vulnerability used to implant suggestions.</div><div class=\"ro\">Întreruperea tiparului îți întrerupe fluxul natural de gândire prin confuzie, contradicție sau șoc emoțional — o întrebare bizară, un compliment nepotrivit, o schimbare bruscă de ton emoțional — creând o vulnerabilitate mentală temporară, folosită pentru a implanta sugestii.</div>"
+   },
+   {
+    "id": 1784043193456,
+    "n": 1784043193455,
+    "q": "<div class=\"front\">Pattern disruption brain mechanism</div>",
+    "a": "<div class=\"back\">Brains rely on predictable conversational rhythms to keep the subconscious in control; when something suddenly doesn&#x27;t make sense, conscious processing stalls trying to decode it, and in that brief window of confusion you are suggestible.</div><div class=\"ro\">Creierul se bazează pe ritmuri conversaționale previzibile pentru a menține subconștientul la control; când brusc ceva nu mai are sens, procesarea conștientă se blochează încercând să decodifice situația, iar în acea scurtă fereastră de confuzie devii sugestibil.</div>"
+   },
+   {
+    "id": 1784043193458,
+    "n": 1784043193457,
+    "q": "<div class=\"front\">Pattern disruption in-conflict example</div>",
+    "a": "<div class=\"back\">Interrupting an argument with a random joke, philosophical question, or odd compliment (&quot;Why do you always look so beautiful when you&#x27;re upset?&quot;) derails your anger and lets the manipulator take control of the interaction&#x27;s emotional tone.</div><div class=\"ro\">Întreruperea unei certe cu o glumă la întâmplare, o întrebare filozofică sau un compliment ciudat („De ce arăți mereu atât de frumoasă când ești supărată?”) îți deraiază furia și îi permite manipulatorului să preia controlul asupra tonului emoțional al interacțiunii.</div>"
+   },
+   {
+    "id": 1784043193460,
+    "n": 1784043193459,
+    "q": "<div class=\"front\">Pattern disruption shock variant</div>",
+    "a": "<div class=\"back\">In darker cases a shocking confession, sudden apology, or unexpected outburst mid-calm-conversation throws the nervous system into a hyper-alert reactive state where you stop thinking logically and start feeling, and their words guide you through the chaos.</div><div class=\"ro\">În cazurile mai grave, o mărturisire șocantă, o scuză bruscă sau o izbucnire neașteptată în mijlocul unei conversații calme aruncă sistemul nervos într-o stare de hiperalertă reactivă în care încetezi să mai gândești logic și începi să simți, iar cuvintele lor te ghidează prin haos.</div>"
+   },
+   {
+    "id": 1784043193462,
+    "n": 1784043193461,
+    "q": "<div class=\"front\">Pattern disruption contexts and signal</div>",
+    "a": "<div class=\"back\">The tactic appears in cult recruitment, aggressive sales, psychological abuse, and pickup-artist strategies; walking away feeling off-balance, unsure why you gave in or why you feel empathy for someone who just hurt you, is the recognition signal — you didn&#x27;t decide, they disrupted.</div><div class=\"ro\">Tactica apare în recrutarea în culte, vânzările agresive, abuzul psihologic și strategiile de tip pickup-artist; semnul de recunoaștere este să pleci simțindu-te dezechilibrat, nesigur de ce ai cedat sau de ce simți empatie pentru cineva care tocmai te-a rănit — nu tu ai decis, ei ți-au perturbat gândirea.</div>"
+   },
+   {
+    "id": 1784043193464,
+    "n": 1784043193463,
+    "q": "<div class=\"front\">Strategic self-disclosure</div>",
+    "a": "<div class=\"back\">Strategic self-disclosure shares personal &quot;vulnerability&quot; (a trauma, a toxic ex, a dark struggle) not to connect but to lower your defenses, create false intimacy, and extract your trust, secrets, and loyalty in return.</div><div class=\"ro\">Autodezvăluirea strategică împărtășește o „vulnerabilitate” personală (o traumă, un fost partener toxic, o luptă întunecată) nu pentru a se conecta, ci pentru a-ți coborî apărările, a crea o intimitate falsă și a extrage în schimb încrederea, secretele și loialitatea ta.</div>"
+   },
+   {
+    "id": 1784043193466,
+    "n": 1784043193465,
+    "q": "<div class=\"front\">Strategic self-disclosure calibration</div>",
+    "a": "<div class=\"back\">The manipulator shares just enough pain to appear human and real but never enough to be genuinely exposed — the story is rehearsed, selectively edited, and often reused on many targets.</div><div class=\"ro\">Manipulatorul dezvăluie exact atâta durere cât să pară uman și autentic, dar niciodată suficient cât să fie cu adevărat expus — povestea este repetată, editată selectiv și adesea refolosită pe mai multe ținte.</div>"
+   },
+   {
+    "id": 1784043193468,
+    "n": 1784043193467,
+    "q": "<div class=\"front\">Strategic self-disclosure reciprocity trigger</div>",
+    "a": "<div class=\"back\">Because they &quot;went first&quot; and bared their soul, you feel honored and reciprocate, skipping normal boundaries and trusting faster than you should — which is exactly the trap.</div><div class=\"ro\">Pentru că „au făcut ei primul pas” și și-au deschis sufletul, te simți onorat și răspunzi la fel, sărind peste limitele normale și acordând încredere mai repede decât ar trebui — exact aceasta este capcana.</div>"
+   },
+   {
+    "id": 1784043193470,
+    "n": 1784043193469,
+    "q": "<div class=\"front\">Strategic self-disclosure contexts and payoff</div>",
+    "a": "<div class=\"back\">Effective in early-stage relationships, job interviews, political persuasion, and cult recruitment; eventually the stories don&#x27;t add up and what you told them is used against you — their vulnerability was a mask used to unlock yours.</div><div class=\"ro\">Eficientă în relațiile de la început, interviurile de angajare, persuasiunea politică și recrutarea în culte; în cele din urmă poveștile nu se mai leagă, iar ce le-ai spus tu este folosit împotriva ta — vulnerabilitatea lor a fost o mască folosită ca să o descuie pe a ta.</div>"
+   },
+   {
+    "id": 1784043193472,
+    "n": 1784043193471,
+    "q": "<div class=\"front\">Ambiguity control</div>",
+    "a": "<div class=\"back\">Ambiguity control weaponizes intentional vagueness — withholding clarity, avoiding commitment, giving mixed signals (&quot;Let&#x27;s see where it goes,&quot; &quot;I don&#x27;t like labels&quot;) — not because they&#x27;re confused but because they want you to be.</div><div class=\"ro\">Controlul prin ambiguitate transformă vagul intenționat în armă — refuzând claritatea, evitând angajamentul, dând semnale contradictorii („Hai să vedem unde ajunge”, „Nu-mi plac etichetele”) — nu pentru că ei sunt confuzi, ci pentru că vor ca tu să fii.</div>"
+   },
+   {
+    "id": 1784043193474,
+    "n": 1784043193473,
+    "q": "<div class=\"front\">Ambiguity control emotional labor shift</div>",
+    "a": "<div class=\"back\">When someone refuses to define the dynamic, you do all the emotional work — analyzing texts, replaying conversations, shapeshifting to earn clarity they deliberately deny — and the more unclear they are, the more invested you become.</div><div class=\"ro\">Când cineva refuză să definească dinamica, tu faci toată munca emoțională — analizezi mesaje, retrăiești conversații, te transformi ca să câștigi claritatea pe care ei ți-o refuză deliberat — și cu cât sunt mai neclari, cu atât te implici mai mult.</div>"
+   },
+   {
+    "id": 1784043193476,
+    "n": 1784043193475,
+    "q": "<div class=\"front\">Ambiguity control accountability shield</div>",
+    "a": "<div class=\"back\">The manipulator floats out of reach without appearing cruel: they never promised love or exclusivity, so they can&#x27;t be held accountable, but they never said no either — and fragments of warmth keep you hoping and waiting on &quot;potential.&quot;</div><div class=\"ro\">Manipulatorul plutește în afara razei de atins fără să pară crud: nu a promis niciodată dragoste sau exclusivitate, deci nu poate fi tras la răspundere, dar nici nu a spus vreodată nu — iar fragmentele de căldură te țin sperând și așteptând „potențialul”.</div>"
+   },
+   {
+    "id": 1784043193478,
+    "n": 1784043193477,
+    "q": "<div class=\"front\">Ambiguity control misattribution signal</div>",
+    "a": "<div class=\"back\">The fog feels like your own anxiety or impatience, but you&#x27;re not lost — you&#x27;re being kept lost, because as long as you&#x27;re in the fog they never have to show who they really are.</div><div class=\"ro\">Ceața pare a fi propria ta anxietate sau nerăbdare, dar tu nu ești pierdut — ești ținut pierdut, pentru că atât timp cât ești în ceață, ei nu trebuie niciodată să arate cine sunt de fapt.</div>"
+   },
+   {
+    "id": 1784043193480,
+    "n": 1784043193479,
+    "q": "<div class=\"front\">Value extraction framing</div>",
+    "a": "<div class=\"back\">Value extraction framing positions every interaction in terms of what you can offer and what they can gain, quietly conditioning you to measure your worth by your utility — the unspoken message: you are only as valuable as what you provide.</div><div class=\"ro\">Încadrarea prin extragere de valoare poziționează fiecare interacțiune în funcție de ce poți oferi tu și ce pot câștiga ei, condiționându-te discret să-ți măsori valoarea prin utilitate — mesajul nespus: valorezi doar cât oferi.</div>"
+   },
+   {
+    "id": 1784043193482,
+    "n": 1784043193481,
+    "q": "<div class=\"front\">Value extraction flattery hook</div>",
+    "a": "<div class=\"back\">Praise like &quot;You always come through when I need you&quot; and &quot;I don&#x27;t know what I&#x27;d do without you&quot; feels flattering but installs the belief &quot;If I stop being useful, I stop being loved.&quot;</div><div class=\"ro\">Laude precum „Mereu ești acolo când am nevoie de tine” sau „Nu știu ce m-aș face fără tine” par măgulitoare, dar instalează convingerea „Dacă încetez să fiu util, încetez să mai fiu iubit”.</div>"
+   },
+   {
+    "id": 1784043193484,
+    "n": 1784043193483,
+    "q": "<div class=\"front\">Value extraction boundary punishment</div>",
+    "a": "<div class=\"back\">When you assert boundaries or say no, you&#x27;re suddenly recast as difficult, cold, or replaceable, and you scramble to prove your worth again through service rather than love.</div><div class=\"ro\">Când îți impui limitele sau spui nu, ești brusc recatalogat drept dificil, rece sau înlocuibil, și te grăbești să îți demonstrezi din nou valoarea prin servicii, nu prin dragoste.</div>"
+   },
+   {
+    "id": 1784043193486,
+    "n": 1784043193485,
+    "q": "<div class=\"front\">Value extraction erosion signal</div>",
+    "a": "<div class=\"back\">It whispers unworthiness rather than screaming abuse — training you that needs matter less than function and love must be earned through sacrifice, until you stop being messy, real, and human and become merely efficient and convenient.</div><div class=\"ro\">Șoptește lipsa de valoare în loc să strige abuzul — te antrenează să crezi că nevoile contează mai puțin decât funcția și că dragostea trebuie câștigată prin sacrificiu, până când încetezi să mai fii dezordonat, real și uman și devii doar eficient și convenabil.</div>"
+   },
+   {
+    "id": 1784043193488,
+    "n": 1784043193487,
+    "q": "<div class=\"front\">Fear-then-relief technique</div>",
+    "a": "<div class=\"back\">The fear-then-relief technique jolts you with anxiety or dread (&quot;We need to talk about your job status right now,&quot; &quot;I can&#x27;t do this anymore&quot;) then suddenly removes the threat (&quot;I was just kidding,&quot; &quot;just testing you&quot;) to trigger compliance and gratitude.</div><div class=\"ro\">Tehnica frică-apoi-ușurare te lovește cu anxietate sau groază („Trebuie să vorbim chiar acum despre situația ta la job”, „Nu mai pot continua așa”), apoi elimină brusc amenințarea („Glumeam”, „doar te testam”), declanșând supunere și recunoștință.</div>"
+   },
+   {
+    "id": 1784043193490,
+    "n": 1784043193489,
+    "q": "<div class=\"front\">Fear-then-relief neurochemical mechanism</div>",
+    "a": "<div class=\"back\">The moment fear is relieved, the brain releases a flood of relief chemicals so powerful that you become more likely to trust, agree with, or obey the very person who scared you — you feel gratitude instead of clarity.</div><div class=\"ro\">În momentul în care frica dispare, creierul eliberează un val de substanțe chimice ale ușurării atât de puternic încât devii mai predispus să ai încredere, să fii de acord sau să te supui exact persoanei care te-a speriat — simți recunoștință în loc de claritate.</div>"
+   },
+   {
+    "id": 1784043193492,
+    "n": 1784043193491,
+    "q": "<div class=\"front\">Fear-then-relief savior illusion</div>",
+    "a": "<div class=\"back\">The manipulator becomes associated with the feeling of safety they themselves violated — they feel like a savior even though they were the source of the threat, building dependence on the person who took your peace away.</div><div class=\"ro\">Manipulatorul ajunge asociat cu sentimentul de siguranță pe care chiar el l-a încălcat — pare un salvator, deși a fost sursa amenințării, construind dependență față de persoana care ți-a luat liniștea.</div>"
+   },
+   {
+    "id": 1784043193494,
+    "n": 1784043193493,
+    "q": "<div class=\"front\">Fear-then-relief contexts</div>",
+    "a": "<div class=\"back\">The technique is widely used in interrogation rooms, sales pitches, toxic relationships, and emotional abuse — the emotional roller coaster leaves you too disoriented to resist and too drained to argue.</div><div class=\"ro\">Tehnica este folosită pe scară largă în camerele de interogatoriu, discursurile de vânzare, relațiile toxice și abuzul emoțional — caruselul emoțional te lasă prea dezorientat ca să reziști și prea epuizat ca să te mai contrazici.</div>"
+   },
+   {
+    "id": 1784043193496,
+    "n": 1784043193495,
+    "q": "<div class=\"front\">Reverse mirroring</div>",
+    "a": "<div class=\"back\">Reverse mirroring goes beyond mimicking gestures — the manipulator constructs an entire persona out of your own reflections, adopting your identity to become exactly who you want them to be as psychological camouflage.</div><div class=\"ro\">Oglindirea inversă depășește simpla imitare a gesturilor — manipulatorul construiește o întreagă persona din propriile tale reflecții, adoptându-ți identitatea pentru a deveni exact ceea ce vrei tu să fie, ca formă de camuflaj psihologic.</div>"
+   },
+   {
+    "id": 1784043193498,
+    "n": 1784043193497,
+    "q": "<div class=\"front\">Reverse mirroring material gathering</div>",
+    "a": "<div class=\"back\">The more you open up, the more material they gather — your language becomes their language, your emotional rhythms become their mask; it feels like destiny but it&#x27;s design.</div><div class=\"ro\">Cu cât te deschizi mai mult, cu atât adună mai mult material — limbajul tău devine limbajul lor, ritmurile tale emoționale devin masca lor; pare a fi destin, dar este de fapt un plan.</div>"
+   },
+   {
+    "id": 1784043193500,
+    "n": 1784043193499,
+    "q": "<div class=\"front\">Reverse mirroring familiarity bypass</div>",
+    "a": "<div class=\"back\">You bond quickly, trust faster than usual, and bypass red flags because the person feels familiar — but the familiarity is constructed entirely from what you&#x27;ve revealed; they&#x27;ve shown you yourself, not themselves.</div><div class=\"ro\">Te atașezi rapid, ai încredere mai repede decât de obicei și treci cu vederea semnalele de alarmă pentru că persoana ți se pare familiară — dar familiaritatea este construită în întregime din ce ai dezvăluit tu; ți-au arătat pe tine, nu pe ei înșiși.</div>"
+   },
+   {
+    "id": 1784043193502,
+    "n": 1784043193501,
+    "q": "<div class=\"front\">Reverse mirroring aftermath</div>",
+    "a": "<div class=\"back\">When the mask slips you feel betrayed and ashamed for being &quot;so wrong,&quot; but you weren&#x27;t wrong — you were targeted; they mirrored you not for connection but for access, influence, and control, so you&#x27;d never see who they really were.</div><div class=\"ro\">Când masca alunecă, te simți trădat și rușinat că te-ai „înșelat atât de mult”, dar nu te-ai înșelat — ai fost o țintă; te-au oglindit nu pentru conectare, ci pentru acces, influență și control, ca să nu vezi niciodată cine sunt de fapt.</div>"
+   },
+   {
+    "id": 1784043193504,
+    "n": 1784043193503,
+    "q": "<div class=\"front\">Social proof hoaxing</div>",
+    "a": "<div class=\"back\">Social proof hoaxing fabricates or exaggerates popularity, approval, or consensus (&quot;Everyone else thinks I&#x27;m right,&quot; &quot;My friends say you&#x27;re overreacting,&quot; &quot;No one else has ever had a problem with me&quot;) to make you doubt your instincts and follow a crowd that doesn&#x27;t exist.</div><div class=\"ro\">Falsificarea dovezii sociale fabrică sau exagerează popularitatea, aprobarea sau consensul („Toți ceilalți cred că am dreptate”, „Prietenii mei spun că reacționezi exagerat”, „Nimeni altcineva nu a avut vreodată o problemă cu mine”) ca să te facă să te îndoiești de instinctele tale și să urmezi o mulțime care nu există.</div>"
+   },
+   {
+    "id": 1784043193506,
+    "n": 1784043193505,
+    "q": "<div class=\"front\">Social proof survival wiring</div>",
+    "a": "<div class=\"back\">The tactic exploits the principle &quot;if others believe it, it must be true&quot; — your socially wired brain second-guesses itself when you seem to be the only one seeing a problem, concluding you must be the problem.</div><div class=\"ro\">Tactica exploatează principiul „dacă alții cred asta, trebuie să fie adevărat” — creierul tău, programat social, se pune singur la îndoială când pari a fi singurul care vede o problemă, concluzionând că tu ești problema.</div>"
+   },
+   {
+    "id": 1784043193508,
+    "n": 1784043193507,
+    "q": "<div class=\"front\">Social proof hoaxing ghost consensus</div>",
+    "a": "<div class=\"back\">Often there is no &quot;everyone&quot; — no friends weighing in, no silent consensus — just you doubting yourself because of a lie crafted to feel like evidence.</div><div class=\"ro\">Adesea nu există niciun „toată lumea” — niciun prieten care să-și dea cu părerea, niciun consens tăcut — doar tu, îndoindu-te de propria persoană din cauza unei minciuni construite ca să pară dovadă.</div>"
+   },
+   {
+    "id": 1784043193510,
+    "n": 1784043193509,
+    "q": "<div class=\"front\">Social proof hoaxing group tactics</div>",
+    "a": "<div class=\"back\">In groups and online, manipulators fake testimonials, cite anonymous support, name-drop authorities who never endorsed them, or punish dissent so harshly that silence becomes complicity — they only need to appear backed by numbers.</div><div class=\"ro\">În grupuri și online, manipulatorii falsifică mărturii, invocă sprijin anonim, își asumă susținerea unor autorități care nu i-au susținut niciodată sau pedepsesc disidența atât de aspru încât tăcerea devine complicitate — au nevoie doar să pară susținuți de numere.</div>"
+   },
+   {
+    "id": 1784043193512,
+    "n": 1784043193511,
+    "q": "<div class=\"front\">Social proof conformity mechanism</div>",
+    "a": "<div class=\"back\">Once you believe the group is behind them, resistance feels socially dangerous — you stay quiet to avoid being the outlier and may eventually parrot their narrative just to belong; the tactic runs on fear of exclusion, not facts.</div><div class=\"ro\">Odată ce crezi că grupul îi susține, rezistența pare periculoasă din punct de vedere social — taci ca să nu fii cel diferit și ajungi poate să le repeți narativul doar ca să aparții; tactica funcționează pe frica de excludere, nu pe fapte.</div>"
+   },
+   {
+    "id": 1784043193514,
+    "n": 1784043193513,
+    "q": "<div class=\"front\">False equivalence framing</div>",
+    "a": "<div class=\"back\">False equivalence framing compares two unlike things as if equal in weight, blame, or impact — &quot;Well, you do it too&quot; — to blur moral lines and shift accountability even when their act cut far deeper than yours.</div><div class=\"ro\">Încadrarea prin falsă echivalență compară două lucruri diferite ca și cum ar avea aceeași greutate, vină sau impact — „Păi și tu faci la fel” — pentru a estompa liniile morale și a muta responsabilitatea, chiar și atunci când fapta lor a rănit mult mai profund decât a ta.</div>"
+   },
+   {
+    "id": 1784043193516,
+    "n": 1784043193515,
+    "q": "<div class=\"front\">False equivalence deflection examples</div>",
+    "a": "<div class=\"back\">Confront a lie and hear &quot;You kept secrets too&quot;; call out manipulation and get &quot;You&#x27;re controlling sometimes, don&#x27;t act like a saint&quot; — it sounds balanced but dilutes accountability until you can&#x27;t tell abuser from victim.</div><div class=\"ro\">Confrunți o minciună și auzi „Și tu ai avut secrete”; denunți manipularea și primești „Și tu ești controlator uneori, nu te mai purta ca o sfântă” — sună echilibrat, dar diluează responsabilitatea până nu mai poți distinge abuzatorul de victimă.</div>"
+   },
+   {
+    "id": 1784043193518,
+    "n": 1784043193517,
+    "q": "<div class=\"front\">False equivalence empathy exploit</div>",
+    "a": "<div class=\"back\">The tactic targets your fairness and willingness to own your flaws — while you&#x27;re busy questioning yourself, they slip away from consequences, and the more you bend toward &quot;equal,&quot; the more power they regain.</div><div class=\"ro\">Tactica îți vizează simțul corectitudinii și disponibilitatea de a-ți recunoaște greșelile — cât timp ești ocupat să te chestionezi pe tine, ei scapă de consecințe, iar cu cât te apleci mai mult spre „egalitate”, cu atât recâștigă mai multă putere.</div>"
+   },
+   {
+    "id": 1784043193520,
+    "n": 1784043193519,
+    "q": "<div class=\"front\">False equivalence neutralization goal</div>",
+    "a": "<div class=\"back\">Reactions to abuse get framed as equally harmful (&quot;You yelling at me is no better than me lying to you&quot;) — the goal is neutralization, ensuring no one is held truly accountable, especially not them.</div><div class=\"ro\">Reacțiile la abuz sunt încadrate ca fiind la fel de dăunătoare („Faptul că țipi la mine nu e cu nimic mai bun decât faptul că te-am mințit”) — scopul este neutralizarea, asigurându-se că nimeni nu este tras cu adevărat la răspundere, în special nu ei.</div>"
+   },
+   {
+    "id": 1784043193522,
+    "n": 1784043193521,
+    "q": "<div class=\"front\">False equivalence moral erosion</div>",
+    "a": "<div class=\"back\">It erodes your moral compass into believing fairness means shared blame even when one person clearly crossed the line, so you minimize your pain to be &quot;the bigger person&quot; and let them off the hook — they win by convincing you no one is innocent.</div><div class=\"ro\">Îți erodează busola morală, făcându-te să crezi că echitatea înseamnă vină împărțită chiar și atunci când o singură persoană a depășit clar limita, așa că îți minimizezi durerea ca să fii „persoana mai matură” și îi lași să scape basma curată — ei câștigă convingându-te că nimeni nu este nevinovat.</div>"
+   },
+   {
+    "id": 1784043193524,
+    "n": 1784043193523,
+    "q": "<div class=\"front\">Artificial authority creation</div>",
+    "a": "<div class=\"back\">Artificial authority creation fabricates or exaggerates status, expertise, or credibility — unverifiable credentials, vague experience, name-dropping, borrowed jargon of psychology, business, religion, or science — to gain obedience without earning it.</div><div class=\"ro\">Crearea autorității artificiale fabrică sau exagerează statutul, expertiza sau credibilitatea — calificări neverificabile, experiență vagă, invocarea unor nume cunoscute, jargon împrumutat din psihologie, afaceri, religie sau știință — pentru a obține supunere fără a o merita.</div>"
+   },
+   {
+    "id": 1784043193526,
+    "n": 1784043193525,
+    "q": "<div class=\"front\">Authority conditioning mechanism</div>",
+    "a": "<div class=\"back\">People are conditioned from childhood to defer to teachers, bosses, doctors, and leaders, so the right tone, title, and image make the brain register someone as a person to obey — their confidence becomes your evidence.</div><div class=\"ro\">Oamenii sunt condiționați încă din copilărie să se supună profesorilor, șefilor, medicilor și liderilor, așa că tonul, titlul și imaginea potrivite fac ca creierul să înregistreze pe cineva drept o persoană căreia trebuie să i te supui — încrederea lor devine dovada ta.</div>"
+   },
+   {
+    "id": 1784043193528,
+    "n": 1784043193527,
+    "q": "<div class=\"front\">Artificial authority phrases</div>",
+    "a": "<div class=\"back\">Recognition signals include &quot;Trust me, I know people like you,&quot; &quot;You wouldn&#x27;t understand,&quot; &quot;I&#x27;ve studied this for years,&quot; and &quot;I&#x27;m only telling you this because no one else will be honest with you.&quot;</div><div class=\"ro\">Semnalele de recunoaștere includ „Ai încredere în mine, cunosc oameni ca tine”, „Nu ai înțelege”, „Am studiat asta ani de zile” și „Îți spun asta doar pentru că nimeni altcineva nu va fi sincer cu tine”.</div>"
+   },
+   {
+    "id": 1784043193530,
+    "n": 1784043193529,
+    "q": "<div class=\"front\">Artificial authority contexts and effect</div>",
+    "a": "<div class=\"back\">The tactic thrives in toxic relationships, workplace hierarchies, spiritual abuse, and predatory coaching/self-help; once you buy the authority, you stop challenging opinions, accept criticisms, and override your own screaming instincts. Counter: real authority doesn&#x27;t need costume or performance to convince you — only artificial authority does.</div><div class=\"ro\">Tactica prosperă în relațiile toxice, ierarhiile de la locul de muncă, abuzul spiritual și coaching-ul/self-help-ul predator; odată ce accepți autoritatea, încetezi să mai contești opiniile, accepți criticile și îți anulezi propriile instincte care țipă de alarmă. Contracarare: autoritatea reală nu are nevoie de costum sau spectacol ca să te convingă — doar cea artificială are nevoie.</div>"
+   },
+   {
+    "id": 1784043193532,
+    "n": 1784043193531,
+    "q": "<div class=\"front\">Empathy weaponization</div>",
+    "a": "<div class=\"back\">Empathy weaponization exploits your compassion to excuse harmful behavior and avoid consequences — instead of screaming or demanding, the manipulator suffers, cries, or invokes their trauma precisely when they should be apologizing.</div><div class=\"ro\">Transformarea empatiei în armă exploatează compasiunea ta pentru a scuza un comportament dăunător și a evita consecințele — în loc să țipe sau să pretindă ceva, manipulatorul suferă, plânge sau își invocă traumele exact în momentul în care ar trebui să-și ceară scuze.</div>"
+   },
+   {
+    "id": 1784043193534,
+    "n": 1784043193533,
+    "q": "<div class=\"front\">Empathy weaponization pivot</div>",
+    "a": "<div class=\"back\">When confronted about hurting you, they pivot to &quot;You have no idea what I&#x27;ve been through&quot; or &quot;I&#x27;m trying my best&quot; — and suddenly you&#x27;re comforting them, feeling bad for making them feel bad.</div><div class=\"ro\">Când sunt confruntați pentru că te-au rănit, se reorientează spre „Nu ai idee prin ce am trecut” sau „Fac tot ce pot” — și dintr-odată tu ești cel care îi consolează, simțindu-te vinovat că i-ai făcut să se simtă rău.</div>"
+   },
+   {
+    "id": 1784043193536,
+    "n": 1784043193535,
+    "q": "<div class=\"front\">Empathy weaponization emotional inversion</div>",
+    "a": "<div class=\"back\">The tactic inverts roles: you, the one being harmed, become the caretaker and fixer of someone who keeps dropping emotional bombs and handing you the guilt for the explosion.</div><div class=\"ro\">Tactica inversează rolurile: tu, cel rănit, devii îngrijitorul și „reparatorul” cuiva care continuă să arunce bombe emoționale și îți transferă vina pentru explozie.</div>"
+   },
+   {
+    "id": 1784043193538,
+    "n": 1784043193537,
+    "q": "<div class=\"front\">Empathy weaponization boundary paralysis</div>",
+    "a": "<div class=\"back\">It makes walking away feel heartless, boundaries feel cold, and asking for respect feel selfish — you gradually stop expecting accountability and sacrifice for someone who never intends to change.</div><div class=\"ro\">Te face să simți că a pleca e nemilos, că limitele sunt reci și că a cere respect e egoist — treptat încetezi să mai aștepți responsabilitate și te sacrifici pentru cineva care nu are de gând să se schimbe vreodată.</div>"
+   },
+   {
+    "id": 1784043193540,
+    "n": 1784043193539,
+    "q": "<div class=\"front\">Empathy weaponization control mechanism</div>",
+    "a": "<div class=\"back\">They don&#x27;t need to overpower you — they only need to trigger your compassion, and you&#x27;ll do the silencing, justifying, and forgiving for them; control is maintained not with violence but with your own goodness turned against you. Counter: question whether being good really means always forgiving, even when it&#x27;s destroying you.</div><div class=\"ro\">Nu au nevoie să te domine — trebuie doar să îți declanșeze compasiunea, iar tu vei face singur reducerea la tăcere, justificarea și iertarea pentru ei; controlul nu se menține prin violență, ci prin propria ta bunătate întoarsă împotriva ta. Contracarare: pune sub semnul întrebării dacă a fi bun înseamnă cu adevărat să ierți mereu, chiar și atunci când asta te distruge.</div>"
+   }
+  ]
+ }
+]
