@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#14343b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Recall">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Recall — LifeOS flashcards</title>
+<style>
+:root {
+  --bg: #f4f3ef; --card: #fdfdfb; --ink: #1f2933; --muted: #6b7680; --line: #dcd9d0;
+  --accent: #14606b; --accent-ink: #ffffff;
+  --good: #2c7a4b; --again: #b3423a; --hard: #b3742c; --easy: #3a6ea5;
+  --chip: #e9e7df; --hm0: #e6e4dc; --hm1: #b7d8c9; --hm2: #7cc0a3; --hm3: #45a37c; --hm4: #1f7d55;
+  --shadow: 0 1px 2px rgba(31,41,51,.06), 0 8px 24px rgba(31,41,51,.07); --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16191d; --card: #1f242a; --ink: #e7e9eb; --muted: #98a1a9; --line: #323942;
+    --accent: #4fa3ad; --accent-ink: #10262a;
+    --good: #58b380; --again: #d8776f; --hard: #d8a45f; --easy: #7ba7d4;
+    --chip: #272d34; --hm0: #272d34; --hm1: #2f5748; --hm2: #367a5c; --hm3: #3f9d73; --hm4: #58c491;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f4f3ef; --card: #fdfdfb; --ink: #1f2933; --muted: #6b7680; --line: #dcd9d0;
+  --accent: #14606b; --accent-ink: #ffffff; --good: #2c7a4b; --again: #b3423a; --hard: #b3742c; --easy: #3a6ea5;
+  --chip: #e9e7df; --hm0: #e6e4dc; --hm1: #b7d8c9; --hm2: #7cc0a3; --hm3: #45a37c; --hm4: #1f7d55;
+  --shadow: 0 1px 2px rgba(31,41,51,.06), 0 8px 24px rgba(31,41,51,.07);
+}
+:root[data-theme="dark"] {
+  --bg: #16191d; --card: #1f242a; --ink: #e7e9eb; --muted: #98a1a9; --line: #323942;
+  --accent: #4fa3ad; --accent-ink: #10262a; --good: #58b380; --again: #d8776f; --hard: #d8a45f; --easy: #7ba7d4;
+  --chip: #272d34; --hm0: #272d34; --hm1: #2f5748; --hm2: #367a5c; --hm3: #3f9d73; --hm4: #58c491;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font: 16px/1.5 -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg); color: var(--ink);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  -webkit-tap-highlight-color: transparent;
+}
+#app { max-width: 680px; margin: 0 auto; padding: 18px 16px 40px; }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+h1 { font-size: 21px; margin: 0; letter-spacing: -.01em; }
+h1 small { color: var(--muted); font-weight: 400; font-size: 13px; margin-left: 8px; }
+.hbtns { display: flex; gap: 8px; }
+.iconbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 9px; padding: 5px 10px; font-size: 14px; cursor: pointer; }
+.iconbtn.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.stats { display: flex; gap: 10px; margin: 0 0 16px; }
+.stat { flex: 1; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; }
+.stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.decklist { display: flex; flex-direction: column; gap: 8px; }
+.deck { display: flex; align-items: center; gap: 6px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; cursor: pointer; box-shadow: var(--shadow); }
+.deck:hover { border-color: var(--accent); }
+.deck.child { box-shadow: none; background: transparent; }
+.chev { border: none; background: none; color: var(--muted); font-size: 12px; cursor: pointer; padding: 6px; margin: -6px 2px -6px -4px; width: 24px; flex: none; text-align: center; }
+.deck .dn { flex: 1; min-width: 0; }
+.deck .dn b { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck.child .dn b { font-weight: 550; }
+.deck .dn span { color: var(--muted); font-size: 12.5px; }
+.badge { min-width: 28px; text-align: center; border-radius: 99px; padding: 3px 8px; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; margin-left: 4px; flex: none; }
+.b-due { background: var(--accent); color: var(--accent-ink); }
+.b-learn { background: var(--again); color: #fff; }
+.b-new { background: var(--chip); color: var(--ink); }
+.b-zero { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+/* review */
+.review { display: flex; flex-direction: column; min-height: 74vh; }
+.rtop { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.rtop .back { cursor: pointer; border: none; background: none; color: var(--accent); font-size: 15px; padding: 4px 6px 4px 0; }
+.rtop .title { flex: 1; font-size: 13.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.counts { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.counts b { color: var(--accent); }
+.cardface {
+  flex: 1; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 26px 22px; overflow-y: auto;
+  display: flex; flex-direction: column; justify-content: center; text-align: center;
+  font-size: 19px; line-height: 1.55;
+}
+.cardface .divider { border: none; border-top: 1.5px solid var(--line); margin: 20px 12%; width: 76%; }
+.cardface img { max-width: 100%; height: auto; border-radius: 8px; margin: 6px auto; }
+.cardface audio { width: 100%; margin-top: 8px; }
+.cardface hr { border: none; border-top: 1px solid var(--line); margin: 14px 20%; }
+.cardface .front { font-weight: 650; }
+.cardface .es, .cardface .value { color: var(--again); font-weight: 700; font-size: 1.05em; margin: 6px 0 2px; }
+.cardface .ro { color: var(--good); }
+.cardface .note, .cardface .info { color: var(--muted); font-style: italic; font-size: .82em; margin-top: 10px; }
+.cardface .type { color: var(--muted); font-size: .7em; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.actions { display: flex; gap: 8px; margin-top: 16px; }
+.actions button {
+  flex: 1; border: none; border-radius: 12px; padding: 14px 0 12px; font-size: 15px; font-weight: 650;
+  color: #fff; cursor: pointer; touch-action: manipulation;
+}
+.actions button small { display: block; font-weight: 400; font-size: 11px; opacity: .85; margin-top: 2px; }
+.showbtn { background: var(--accent); color: var(--accent-ink); }
+.b-again { background: var(--again); } .b-hard { background: var(--hard); }
+.b-good  { background: var(--good); } .b-easy  { background: var(--easy); }
+.done { text-align: center; padding: 60px 10px; color: var(--muted); }
+.done b { display: block; font-size: 24px; color: var(--ink); margin-bottom: 8px; }
+.kbd { color: var(--muted); font-size: 12px; text-align: center; margin-top: 10px; }
+/* stats */
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); margin-bottom: 14px; }
+.panel h2 { font-size: 14px; margin: 0 0 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.hmwrap { overflow-x: auto; }
+.hm { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); gap: 3px; }
+.hm i { width: 11px; height: 11px; border-radius: 2px; background: var(--hm0); display: block; }
+.hm i.l1 { background: var(--hm1); } .hm i.l2 { background: var(--hm2); }
+.hm i.l3 { background: var(--hm3); } .hm i.l4 { background: var(--hm4); }
+.hmleg { display: flex; align-items: center; gap: 4px; justify-content: flex-end; margin-top: 8px; font-size: 11px; color: var(--muted); }
+.hmleg i { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+.forecast { display: flex; align-items: flex-end; gap: 6px; height: 90px; margin-top: 6px; }
+.forecast .col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; height: 100%; }
+.forecast .bar { width: 100%; background: var(--accent); border-radius: 4px 4px 0 0; min-height: 2px; }
+.forecast .cl { font-size: 10px; color: var(--muted); }
+.forecast .cv { font-size: 11px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pbars { display: flex; flex-direction: column; gap: 9px; }
+.pbar .row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 3px; }
+.pbar .track { height: 8px; background: var(--chip); border-radius: 99px; overflow: hidden; }
+.pbar .fill { height: 100%; border-radius: 99px; }
+/* settings */
+.hint { color: var(--muted); font-size: 12.5px; margin: 0 0 12px; }
+.setgrp h2 { color: var(--ink); text-transform: none; font-size: 16px; letter-spacing: 0; margin-bottom: 4px; }
+.setrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.setrow.top { border-top: none; }
+.setrow label { font-size: 13.5px; }
+.setrow.sub { padding: 6px 0 6px 10px; }
+.setrow.sub label { color: var(--muted); font-size: 13px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.setrow input, .setrow select { background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 14px; width: 90px; text-align: right; }
+.setrow select { width: 124px; text-align: left; }
+.toggle { border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 99px; padding: 5px 12px; font-size: 12.5px; cursor: pointer; flex: none; }
+.toggle.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.toggle.sm { padding: 4px 9px; font-size: 11.5px; margin-left: 6px; }
+.setrow.sub > span { flex: none; white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) { .cardface { transition: opacity .12s ease; } }
+@media (max-width: 480px) { .kbd { display: none; } .cardface { font-size: 17.5px; } .actions button { font-size: 13.5px; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+'use strict';
+import { fsrs, generatorParameters, createEmptyCard, Rating, State } from './fsrs.js';
+
+const LS = 'recall.v2.';
+const DAY = 864e5;
+const state = { decks: [], tree: null, view: 'home', session: null, queue: [], idx: 0, showA: false, sessDone: 0 };
+const todayStr = (d = new Date()) => d.toISOString().slice(0, 10);
+
+const store = {
+  get: k => { try { return JSON.parse(localStorage.getItem(LS + k)); } catch { return null; } },
+  set: (k, v) => localStorage.setItem(LS + k, JSON.stringify(v)),
+};
+
+// ---- cross-device sync (best-effort) ----
+const SYNCED = ['c.', 'nq.', 'h.', 'b.', 'set.'];
+const ts = store.get('ts') || {};
+function setSynced(k, v) { store.set(k, v); ts[k] = Date.now(); store.set('ts', ts); }
+function collectState() {
+  const keys = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const full = localStorage.key(i);
+    if (!full.startsWith(LS)) continue;
+    const k = full.slice(LS.length);
+    if (!SYNCED.some(p => k.startsWith(p))) continue;
+    keys[k] = { t: ts[k] || 0, v: store.get(k) };
+  }
+  return keys;
+}
+let syncing = false;
+async function syncNow(rerender) {
+  if (syncing) return; syncing = true;
+  try {
+    const res = await fetch('api/sync', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ keys: collectState() }) });
+    if (!res.ok) return;
+    const data = await res.json();
+    let changed = false;
+    for (const [k, e] of Object.entries(data.keys || {})) {
+      if ((ts[k] || 0) < e.t) { store.set(k, e.v); ts[k] = e.t; changed = true; }
+    }
+    if (changed) { store.set('ts', ts); if (rerender && state.view !== 'review') render(); }
+  } catch { /* offline — reviews are safe locally */ }
+  finally { syncing = false; }
+}
+let ratingsSinceSync = 0;
+document.addEventListener('visibilitychange', () => { if (document.hidden) syncNow(false); });
+window.addEventListener('pagehide', () => syncNow(false));
+
+// ---- FSRS ----
+const schedCache = new Map();
+function schedFor(cfg = {}) {
+  const key = JSON.stringify([cfg.retention, cfg.learnSteps, cfg.relearnSteps, cfg.maxIvl]);
+  if (!schedCache.has(key)) {
+    schedCache.set(key, fsrs(generatorParameters({
+      request_retention: cfg.retention ?? 0.9,
+      maximum_interval: cfg.maxIvl ?? 365,
+      learning_steps: (cfg.learnSteps || [1, 10]).map(m => m + 'm'),
+      relearning_steps: (cfg.relearnSteps || [10]).map(m => m + 'm'),
+      enable_fuzz: true,
+    })));
+  }
+  return schedCache.get(key);
+}
+const cardKey = c => 'c.' + c.id;
+function reviveCard(r) { r.due = new Date(r.due); if (r.last_review) r.last_review = new Date(r.last_review); return r; }
+function getCard(c) { const r = store.get(cardKey(c)); return r ? reviveCard(r) : null; }
+const noteBuried = c => store.get('b.' + c.n) === todayStr();
+const isLearning = r => r && (r.state === State.Learning || r.state === State.Relearning);
+
+// ---- new-card budget: shared per top-level group (matches Anki's parent limit) ----
+const groupOf = deck => deck.name.split('::')[0];
+// per-deck/group settings overrides (stored under set.<name>, synced)
+const ov = name => store.get('set.' + name) || {};
+function excluded(name) { let p = ''; for (const s of name.split('::')) { p = p ? p + '::' + s : s; if (ov(p).excluded) return true; } return false; }
+function effCfg(deck) {
+  const g = ov(groupOf(deck)), c = deck.cfg || {};
+  let ret = g.retention ?? c.retention ?? 0.9; ret = Math.min(0.98, Math.max(0.70, ret));
+  return {
+    retention: ret,
+    newPerDay: Math.max(0, g.newPerDay ?? c.newPerDay ?? 20),
+    revPerDay: Math.max(0, g.revPerDay ?? c.revPerDay ?? 200),
+    order: g.order ?? c.order ?? 'random',
+    learnSteps: c.learnSteps || [1, 10], relearnSteps: c.relearnSteps || [10], maxIvl: c.maxIvl ?? 365,
+  };
+}
+function groupLimit(group) { const o = ov(group); if (o.newPerDay != null) return Math.max(0, o.newPerDay); const d = state.decks.find(x => groupOf(x) === group); return d?.cfg?.newPerDay ?? 20; }
+function newUsed(group) { const q = store.get('nq.' + group); return (q && q.d === todayStr()) ? (q.n || 0) : 0; }
+function newRemaining(group) { return Math.max(0, groupLimit(group) - newUsed(group)); }
+function useNew(group) { setSynced('nq.' + group, { d: todayStr(), n: newUsed(group) + 1 }); }
+
+// ---- daily history / streak ----
+function logReview() { const kk = 'h.' + todayStr(); setSynced(kk, (store.get(kk) || 0) + 1); }
+function history() {
+  const h = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const full = localStorage.key(i);
+    if (full && full.startsWith(LS + 'h.')) h[full.slice((LS + 'h.').length)] = store.get(full.slice(LS.length)) || 0;
+  }
+  return h;
+}
+function streak() {
+  const h = history(); let d = new Date();
+  if (!h[todayStr(d)]) d = new Date(Date.now() - DAY);
+  let n = 0; while (h[todayStr(d)]) { n++; d = new Date(d.getTime() - DAY); }
+  return n;
+}
+
+// ---- deck tree ----
+function buildTree(decks) {
+  const root = { label: '', path: '', children: new Map(), deck: null };
+  for (const d of decks) {
+    const parts = d.name.split('::');
+    let node = root, path = '';
+    for (const p of parts) {
+      path = path ? path + '::' + p : p;
+      if (!node.children.has(p)) node.children.set(p, { label: p, path, children: new Map(), deck: null });
+      node = node.children.get(p);
+    }
+    node.deck = d;
+  }
+  return root;
+}
+function subtreeLeaves(node, acc = []) {
+  if (node.deck) acc.push(node.deck);
+  for (const k of node.children.values()) subtreeLeaves(k, acc);
+  return acc;
+}
+function leafStats(deck) {
+  let due = 0, learn = 0, unseen = 0; const nowT = Date.now();
+  for (const c of deck.cards) {
+    const r = getCard(c);
+    if (isLearning(r)) { if (+r.due <= nowT) learn++; }
+    else if (noteBuried(c)) continue;
+    else if (!r) unseen++;
+    else if (+r.due <= nowT) due++;
+  }
+  return { due, learn, unseen };
+}
+function nodeAgg(node) {
+  let due = 0, learn = 0, unseen = 0;
+  for (const d of subtreeLeaves(node)) { if (excluded(d.name)) continue; const s = leafStats(d); due += s.due; learn += s.learn; unseen += s.unseen; }
+  // new shown: leaf → capped by its own per-day; parent → capped by shared group budget
+  const group = node.path.split('::')[0];
+  // subdeck rows show their own per-day limit (Anki-style); top-level rows show what's actually left today
+  const isSub = node.path.includes('::');
+  const cap = isSub ? effCfg(node.deck).newPerDay : newRemaining(group);
+  return { due, learn, fresh: Math.min(unseen, cap) };
+}
+
+// ---- rendering ----
+function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstChild; }
+const app = document.getElementById('app');
+const expanded = store.get('expanded') || {};
+
+function chrome(active) {
+  return `<header><h1>Recall<small>LifeOS</small></h1>
+    <div class="hbtns">
+      <button class="iconbtn ${active === 'home' ? 'on' : ''}" data-nav="home">Decks</button>
+      <button class="iconbtn ${active === 'stats' ? 'on' : ''}" data-nav="stats">Progress</button>
+      <button class="iconbtn ${active === 'settings' ? 'on' : ''}" data-nav="settings">⚙</button>
+      <button class="iconbtn" id="theme">◐</button>
+    </div></header>`;
+}
+function wireChrome() {
+  app.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => { state.view = b.dataset.nav; render(); });
+  const th = document.getElementById('theme'); if (th) th.onclick = toggleTheme;
+}
+function render() { return state.view === 'stats' ? renderStats() : state.view === 'settings' ? renderSettings() : renderHome(); }
+
+function badges(a) {
+  return `${a.learn ? `<span class="badge b-learn">${a.learn}</span>` : ''}`
+    + `${a.due ? `<span class="badge b-due">${a.due}</span>` : ''}`
+    + `${a.fresh ? `<span class="badge b-new">+${a.fresh}</span>` : ''}`
+    + `${!a.due && !a.learn && !a.fresh ? '<span class="badge b-zero">✓</span>' : ''}`;
+}
+function renderNode(node, depth, list) {
+  if (excluded(node.path)) return;   // hidden from daily; manage in Settings
+  const kids = [...node.children.values()].sort((x, y) => x.label.localeCompare(y.label));
+  const hasKids = kids.length > 0;
+  const a = nodeAgg(node);
+  const total = subtreeLeaves(node).reduce((s, d) => s + d.cards.length, 0);
+  const preset = (node.deck || subtreeLeaves(node)[0])?.preset || '';
+  const open = !!expanded[node.path];
+  const row = el(`<div class="deck ${depth ? 'child' : 'parent'}" style="padding-left:${14 + depth * 16}px">
+    ${hasKids ? `<button class="chev">${open ? '▾' : '▸'}</button>` : (depth ? '<span class="chev"></span>' : '')}
+    <div class="dn"><b>${node.label}</b><span>${total} cards · ${preset}</span></div>
+    ${badges(a)}</div>`);
+  if (hasKids) row.querySelector('.chev').onclick = e => { e.stopPropagation(); expanded[node.path] = !open; store.set('expanded', expanded); renderHome(); };
+  row.onclick = () => startSession(node);
+  list.appendChild(row);
+  if (hasKids && open) for (const k of kids) renderNode(k, depth + 1, list);
+}
+function renderHome() {
+  state.view = 'home';
+  let due = 0, learn = 0, fresh = 0;
+  for (const top of state.tree.children.values()) { const a = nodeAgg(top); due += a.due; learn += a.learn; fresh += a.fresh; }
+  app.innerHTML = '';
+  app.appendChild(el(chrome('home')));
+  app.appendChild(el(`<div class="stats">
+    <div class="stat"><b>${due + learn}</b><span>due now</span></div>
+    <div class="stat"><b>${fresh}</b><span>new today</span></div>
+    <div class="stat"><b>${streak()}</b><span>day streak</span></div></div>`));
+  const list = el('<div class="decklist"></div>');
+  for (const top of [...state.tree.children.values()].sort((x, y) => x.label.localeCompare(y.label))) renderNode(top, 0, list);
+  app.appendChild(list);
+  wireChrome();
+}
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-theme');
+  const sysDark = matchMedia('(prefers-color-scheme: dark)').matches;
+  const next = cur ? (cur === 'dark' ? 'light' : 'dark') : (sysDark ? 'light' : 'dark');
+  document.documentElement.setAttribute('data-theme', next);
+  store.set('theme', next);
+}
+
+// ---- review session (spans one node's whole subtree) ----
+function buildQueue(leaves, group) {
+  const nowT = Date.now(), learnq = [], due = [], fresh = [];
+  const budget = newRemaining(group);
+  for (const deck of leaves) { if (excluded(deck.name)) continue; for (const c of deck.cards) {
+    const r = getCard(c);
+    if (isLearning(r)) { if (+r.due <= nowT) learnq.push([+r.due, { deck, c }]); }
+    else if (noteBuried(c)) continue;
+    else if (!r) { if (fresh.length < budget) fresh.push({ deck, c }); }
+    else if (+r.due <= nowT) due.push({ deck, c });
+  } }
+  learnq.sort((a, b) => a[0] - b[0]);
+  if (leaves[0] && effCfg(leaves[0]).order !== 'sequential') shuffle(fresh);
+  return [...learnq.map(x => x[1]), ...due, ...fresh];
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } }
+
+function startSession(node) {
+  const leaves = subtreeLeaves(node);
+  state.session = { title: node.path.replace(/::/g, ' › '), leaves, group: node.path.split('::')[0] };
+  state.queue = buildQueue(leaves, state.session.group);
+  state.idx = 0; state.showA = false; state.sessDone = 0;
+  state.view = 'review';
+  state.queue.length ? renderCard() : renderDone();
+}
+function rate(deck, c, rating) {
+  const stored = getCard(c);
+  if (!stored) useNew(groupOf(deck));
+  const card = stored || createEmptyCard(new Date());
+  const { card: nc } = schedFor(effCfg(deck)).next(card, new Date(), rating);
+  setSynced(cardKey(c), nc);
+  setSynced('b.' + c.n, todayStr());
+  logReview();
+}
+function fmtIvl(ms) {
+  const m = ms / 60e3;
+  if (m < 1) return '<1m';
+  if (m < 60) return '<' + Math.round(m) + 'm';
+  const h = m / 60; if (h < 24) return Math.round(h) + 'h';
+  const d = h / 24; if (d < 31) return Math.round(d) + 'd';
+  const mo = d / 30.4; if (mo < 12) return Math.round(mo) + 'mo';
+  return (d / 365).toFixed(1) + 'y';
+}
+function renderCard() {
+  state.view = 'review';
+  while (state.idx < state.queue.length) {
+    const { c } = state.queue[state.idx];
+    if (!isLearning(getCard(c)) && noteBuried(c)) { state.idx++; continue; }
+    break;
+  }
+  if (state.idx >= state.queue.length) {
+    state.queue = buildQueue(state.session.leaves, state.session.group); state.idx = 0;
+    if (!state.queue.length) return renderDone();
+  }
+  const { deck, c } = state.queue[state.idx];
+  const remaining = state.queue.length - state.idx;
+  const flip = ov(deck.name).flip;
+  const front = flip ? c.a : c.q, back = flip ? c.q : c.a;
+  app.innerHTML = '';
+  const v = el(`<div class="review">
+    <div class="rtop"><button class="back">‹ Decks</button>
+    <div class="title">${state.session.title}</div>
+    <div class="counts"><b>${state.sessDone}</b> done · ${remaining} left</div></div>
+    <div class="cardface"><div class="q">${front}</div>${state.showA ? `<hr class="divider"><div class="a">${back}</div>` : ''}</div>
+    <div class="actions"></div><div class="kbd"></div></div>`);
+  const acts = v.querySelector('.actions'), kbd = v.querySelector('.kbd');
+  if (!state.showA) {
+    const b = el('<button class="showbtn">Show answer</button>');
+    b.onclick = () => { state.showA = true; renderCard(); };
+    acts.appendChild(b); kbd.textContent = 'space — show answer';
+  } else {
+    const cur = getCard(c) || createEmptyCard(new Date());
+    const rec = schedFor(effCfg(deck)).repeat(cur, new Date());
+    const lbl = g => fmtIvl(+rec[g].card.due - Date.now());
+    const mk = (cls, label, g) => {
+      const b = el(`<button class="${cls}">${label}<small>${lbl(g)}</small></button>`);
+      b.onclick = () => { rate(deck, c, g); state.sessDone++; if (++ratingsSinceSync >= 20) { ratingsSinceSync = 0; syncNow(false); } state.showA = false; state.idx++; renderCard(); };
+      return b;
+    };
+    acts.appendChild(mk('b-again', 'Again', Rating.Again));
+    acts.appendChild(mk('b-hard', 'Hard', Rating.Hard));
+    acts.appendChild(mk('b-good', 'Good', Rating.Good));
+    acts.appendChild(mk('b-easy', 'Easy', Rating.Easy));
+    kbd.textContent = '1 again · 2 hard · 3 / space good · 4 easy';
+  }
+  v.querySelector('.back').onclick = () => { state.view = 'home'; render(); };
+  app.appendChild(v);
+}
+function renderDone() {
+  app.innerHTML = '';
+  const v = el(`<div class="review"><div class="rtop"><button class="back">‹ Decks</button></div>
+    <div class="cardface"><div class="done"><b>All clear ✓</b>${state.sessDone} cards reviewed. Nothing due in ${state.session.title}.</div></div></div>`);
+  v.querySelector('.back').onclick = () => { state.view = 'home'; render(); };
+  app.appendChild(v);
+}
+
+// ---- progress / heatmap ----
+function renderStats() {
+  state.view = 'stats';
+  const nowT = Date.now();
+  let neu = 0, learning = 0, young = 0, mature = 0;
+  const forecast = new Array(7).fill(0);
+  for (const deck of state.decks) for (const c of deck.cards) {
+    const r = getCard(c);
+    if (!r) { neu++; continue; }
+    if (isLearning(r)) learning++; else if (r.scheduled_days >= 21) mature++; else young++;
+    const days = Math.floor((+r.due - nowT) / DAY);
+    if (days >= 0 && days < 7) forecast[days]++;
+  }
+  const h = history();
+  const reviewedToday = h[todayStr()] || 0;
+  const total = Object.values(h).reduce((a, b) => a + b, 0);
+  app.innerHTML = '';
+  app.appendChild(el(chrome('stats')));
+  app.appendChild(el(`<div class="stats">
+    <div class="stat"><b>${reviewedToday}</b><span>today</span></div>
+    <div class="stat"><b>${streak()}</b><span>streak</span></div>
+    <div class="stat"><b>${total}</b><span>reviews</span></div></div>`));
+  const hm = el('<div class="panel"><h2>Activity</h2><div class="hmwrap"></div><div class="hmleg">less <i style="background:var(--hm0)"></i><i style="background:var(--hm1)"></i><i style="background:var(--hm2)"></i><i style="background:var(--hm3)"></i><i style="background:var(--hm4)"></i> more</div></div>');
+  const grid = el('<div class="hm"></div>');
+  const start = new Date(); start.setDate(start.getDate() - (25 * 7 + start.getDay()));
+  for (let i = 0; i < 26 * 7; i++) {
+    const d = new Date(start.getTime() + i * DAY);
+    const n = h[todayStr(d)] || 0;
+    const lvl = n === 0 ? 0 : n < 10 ? 1 : n < 25 ? 2 : n < 50 ? 3 : 4;
+    grid.appendChild(el(`<i class="${lvl ? 'l' + lvl : ''}" title="${todayStr(d)}: ${n}"></i>`));
+  }
+  hm.querySelector('.hmwrap').appendChild(grid);
+  app.appendChild(hm);
+  const fc = el('<div class="panel"><h2>Due next 7 days</h2><div class="forecast"></div></div>');
+  const fmax = Math.max(1, ...forecast);
+  const labels = ['today', '+1', '+2', '+3', '+4', '+5', '+6'];
+  forecast.forEach((v, i) => fc.querySelector('.forecast').appendChild(el(`<div class="col"><span class="cv">${v || ''}</span><div class="bar" style="height:${Math.round(v / fmax * 100)}%"></div><span class="cl">${labels[i]}</span></div>`)));
+  app.appendChild(fc);
+  const totalCards = neu + learning + young + mature || 1;
+  const bar = (label, n, color) => `<div class="pbar"><div class="row"><span>${label}</span><span>${n}</span></div><div class="track"><div class="fill" style="width:${(n / totalCards * 100).toFixed(1)}%;background:${color}"></div></div></div>`;
+  app.appendChild(el(`<div class="panel"><h2>Card maturity</h2><div class="pbars">
+    ${bar('New', neu, 'var(--easy)')}${bar('Learning', learning, 'var(--again)')}
+    ${bar('Young (&lt;21d)', young, 'var(--hard)')}${bar('Mature (≥21d)', mature, 'var(--good)')}
+  </div></div>`));
+  wireChrome();
+}
+
+function setOv(name, patch) { setSynced('set.' + name, { ...ov(name), ...patch }); }
+function renderSettings() {
+  state.view = 'settings';
+  app.innerHTML = '';
+  app.appendChild(el(chrome('settings')));
+  app.appendChild(el('<p class="hint">Syncs across your devices. New/day, reviews/day, retention and order apply per group; exclude and flip (front↔back) apply per deck.</p>'));
+  const wrap = el('<div></div>');
+  for (const top of [...state.tree.children.values()].sort((a, b) => a.label.localeCompare(b.label))) {
+    const group = top.path;
+    const c = effCfg(top.deck || subtreeLeaves(top)[0]);
+    const o = ov(group);
+    const panel = el(`<div class="panel setgrp">
+      <h2>${top.label}</h2>
+      <div class="setrow top"><label>New cards / day</label><input type="number" min="0" max="999" data-k="newPerDay" value="${c.newPerDay}"></div>
+      <div class="setrow"><label>Reviews / day</label><input type="number" min="0" max="9999" data-k="revPerDay" value="${c.revPerDay}"></div>
+      <div class="setrow"><label>Desired retention</label><input type="number" min="0.7" max="0.98" step="0.01" data-k="retention" value="${c.retention}"></div>
+      <div class="setrow"><label>New card order</label><select data-k="order">
+        <option value="sequential" ${c.order === 'sequential' ? 'selected' : ''}>Sequential</option>
+        <option value="random" ${c.order === 'random' ? 'selected' : ''}>Shuffle</option></select></div>
+      <div class="setrow"><label>Exclude whole group from daily</label><button class="toggle ${o.excluded ? 'on' : ''}" data-gex>${o.excluded ? 'Excluded' : 'Active'}</button></div>
+      <div class="subset"></div></div>`);
+    panel.querySelectorAll('[data-k]').forEach(inp => inp.onchange = () => {
+      const v = inp.tagName === 'SELECT' ? inp.value : parseFloat(inp.value);
+      if (inp.tagName !== 'SELECT' && isNaN(v)) return;
+      setOv(group, { [inp.dataset.k]: v }); schedCache.clear();
+    });
+    panel.querySelector('[data-gex]').onclick = () => { setOv(group, { excluded: !ov(group).excluded }); renderSettings(); };
+    const sub = panel.querySelector('.subset');
+    const leaves = subtreeLeaves(top);
+    const perDeck = (name, labelText) => {
+      const od = ov(name);
+      const r = el(`<div class="setrow sub"><label>${labelText}</label><span>
+        <button class="toggle sm ${od.excluded ? 'on' : ''}" data-dex>${od.excluded ? 'Excluded' : 'Active'}</button>
+        <button class="toggle sm ${od.flip ? 'on' : ''}" data-flip>${od.flip ? 'Flipped' : 'Front→Back'}</button></span></div>`);
+      r.querySelector('[data-dex]').onclick = () => { setOv(name, { excluded: !ov(name).excluded }); renderSettings(); };
+      r.querySelector('[data-flip]').onclick = () => { setOv(name, { flip: !ov(name).flip }); renderSettings(); };
+      sub.appendChild(r);
+    };
+    if (leaves.length > 1 || (leaves[0] && leaves[0].name !== group)) {
+      for (const d of leaves) perDeck(d.name, d.name.slice(group.length).replace(/^::/, '') || top.label);
+    } else if (leaves[0]) {
+      perDeck(leaves[0].name, 'This deck');
+    }
+    wrap.appendChild(panel);
+  }
+  app.appendChild(wrap);
+  wireChrome();
+}
+
+document.addEventListener('keydown', e => {
+  if (state.view !== 'review') return;
+  if (e.key === ' ') { e.preventDefault(); if (!state.showA) { state.showA = true; renderCard(); } else document.querySelector('.b-good')?.click(); }
+  if (state.showA) { if (e.key === '1') document.querySelector('.b-again')?.click(); if (e.key === '2') document.querySelector('.b-hard')?.click(); if (e.key === '3') document.querySelector('.b-good')?.click(); if (e.key === '4') document.querySelector('.b-easy')?.click(); }
+});
+
+const savedTheme = store.get('theme');
+if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
+
+fetch('decks.json').then(r => r.json()).then(d => { state.decks = d; state.tree = buildTree(d); render(); syncNow(true); })
+  .catch(() => { app.innerHTML = '<p style="color:var(--muted);padding:40px 10px;text-align:center">Could not load decks.json — serve this folder over http.</p>'; });
+</script>
+</body>
+</html>
