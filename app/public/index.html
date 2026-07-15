@@ -10,6 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="Recall">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <title>Recall — LifeOS flashcards</title>
 <style>
 :root {
@@ -564,6 +565,11 @@ if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
 
 fetch('decks.json').then(r => r.json()).then(d => { state.decks = d; state.tree = buildTree(d); render(); syncNow(true); })
   .catch(() => { app.innerHTML = '<p style="color:var(--muted);padding:40px 10px;text-align:center">Could not load decks.json — serve this folder over http.</p>'; });
+
+// pull latest when returning to the app (freshness across devices)
+document.addEventListener('visibilitychange', () => { if (!document.hidden) syncNow(true); });
+// PWA: installable + offline
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 </script>
 </body>
 </html>
