@@ -1,8 +1,8 @@
 # Recall — homelab deploy (single Node/Express service), CasaOS-ready.
 #
-# Content (decks/) is baked into the image. Progress lives on the recall-data
-# volume as /data/state.json, seeded on first deploy by `./deploy.sh` and
-# persisted across deploys.
+# Content (decks/) is baked into the image. Progress lives in ./state.json
+# next to this compose file (bind-mounted to /data/state.json) — the homelab
+# copy is the source of truth; deploys never overwrite it.
 #
 #   docker compose up -d web
 #
@@ -22,7 +22,7 @@ services:
       STATE_FILE: /data/state.json
       PORT: "8790"
     volumes:
-      - recall-data:/data # state.json (progress DB)
+      - ./state.json:/data/state.json # progress DB, bind-mounted next to compose
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8790/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
       interval: 30s
@@ -42,12 +42,9 @@ services:
           description:
             en_us: Web UI
       volumes:
-        - container: /data
+        - container: /data/state.json
           description:
             en_us: Progress database (state.json) — FSRS card states, streak, per-deck settings
-
-volumes:
-  recall-data:
 
 x-casaos:
   architectures:
