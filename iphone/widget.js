@@ -4,16 +4,9 @@
 // /api/sync echo (no Mac/launchd push needed).
 // Setup: install "Scriptable" (free, App Store) > new script > paste this >
 // long-press home screen > add Scriptable widget (small) > choose this script.
-//
-// Tap-to-open-PWA setup (one time):
-//   1. Add Recall to the Home Screen first: open https://recall.iliutaadrian.com
-//      in Safari > Share > "Add to Home Screen" (installs the standalone PWA).
-//   2. Shortcuts app > + > add action "Open App" > pick "Recall" (the web app).
-//   3. Name the shortcut EXACTLY "Open Recall" (must match SHORTCUT below).
-//   4. Done — tapping this widget runs that shortcut and opens the PWA.
+// Tap opens the site URL directly (Safari / default browser).
 
 const BASE = "https://recall.iliutaadrian.com"; // public (works on- and off-LAN)
-const SHORTCUT = "Open Recall"; // Shortcuts name that opens the home-screen PWA
 const cache = Keychain.contains("recall.anki")
   ? JSON.parse(Keychain.get("recall.anki"))
   : { due: 0, streak: 0, reviewedToday: 0, updated: "" };
@@ -37,8 +30,8 @@ try {
 
 const w = new ListWidget();
 w.backgroundColor = new Color("#14606b");
-// tap → run the Shortcut that opens the installed PWA (not Safari)
-w.url = "shortcuts://run-shortcut?name=" + encodeURIComponent(SHORTCUT);
+// tap → open the site
+w.url = BASE;
 w.setPadding(14, 16, 14, 16);
 
 const title = w.addText("ANKI");
@@ -60,10 +53,15 @@ const streak = w.addText(`🔥 ${data.streak} day streak`);
 streak.font = Font.mediumSystemFont(13);
 streak.textColor = new Color("#ffffff", 0.9);
 
-// tiny freshness footer: last Mac push time, or a dot when showing stale cache
-const foot = w.addText(live ? `updated ${data.updated}` : "offline · cached");
+// tiny freshness footer: formatted on-device so the timezone is always local
+const fmt = ms => { const d = new Date(ms); return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
+const when = data.updatedAt ? fmt(data.updatedAt) : data.updated;
+const foot = w.addText(live && when ? `updated ${when}` : "offline · cached");
 foot.font = Font.systemFont(9);
 foot.textColor = new Color("#ffffff", 0.4);
+
+// hint iOS to re-run this script soon; actual cadence is still OS-controlled
+w.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);
 
 Script.setWidget(w);
 Script.complete();
