@@ -18,502 +18,10 @@
   },
   "cards": [
    {
-    "id": 1708201008371,
-    "n": 1708201008370,
-    "q": "<div class=\"value value--top\">England</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>"
-   },
-   {
-    "id": 1708201008372,
-    "n": 1708201008370,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">London</div>\n  <div class=\"info\">Hint: Not a sovereign country</div>",
-    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>\n<div class=\"info\">Hint: Not a sovereign country</div>"
-   },
-   {
-    "id": 1708201008373,
-    "n": 1708201008370,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-england.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-england.svg\" /></div>"
-   },
-   {
-    "id": 1708201008374,
-    "n": 1708201008370,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-england.png\"></div>",
-    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-england.png\"></div>"
-   },
-   {
-    "id": 1708201008375,
-    "n": 1708201008373,
-    "q": "<div class=\"value value--top\">Scotland</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Edinburgh</div>"
-   },
-   {
-    "id": 1708201008376,
-    "n": 1708201008373,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Edinburgh</div>",
-    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Edinburgh</div>"
-   },
-   {
-    "id": 1708201008377,
-    "n": 1708201008373,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-scotland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-scotland.svg\" /></div>"
-   },
-   {
-    "id": 1708201008378,
-    "n": 1708201008373,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-scotland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-scotland.png\" /></div>"
-   },
-   {
-    "id": 1708201008379,
-    "n": 1708201008376,
-    "q": "<div class=\"value value--top\">United Kingdom</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>"
-   },
-   {
-    "id": 1708201008380,
-    "n": 1708201008376,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">London</div>\n  <div class=\"info\">Hint: Sovereign country</div>",
-    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>\n<div class=\"info\">Hint: Sovereign country</div>"
-   },
-   {
-    "id": 1708201008381,
-    "n": 1708201008376,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-united_kingdom.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-united_kingdom.svg\" /></div>"
-   },
-   {
-    "id": 1708201008382,
-    "n": 1708201008376,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-united_kingdom.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-united_kingdom.png\" /></div>"
-   },
-   {
-    "id": 1708201008383,
-    "n": 1708201008378,
-    "q": "<div class=\"value value--top\">Northern Ireland</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Belfast</div>"
-   },
-   {
-    "id": 1708201008384,
-    "n": 1708201008378,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Belfast</div>",
-    "a": "<div id=answer class=\"value value--top\">Northern Ireland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Belfast</div>"
-   },
-   {
-    "id": 1708201008385,
-    "n": 1708201008378,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-northern_ireland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Northern Ireland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-northern_ireland.png\" /></div>"
-   },
-   {
-    "id": 1708201008386,
-    "n": 1708201008380,
-    "q": "<div class=\"value value--top\">France</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Paris</div>"
-   },
-   {
-    "id": 1708201008387,
-    "n": 1708201008380,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Paris</div>",
-    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Paris</div>"
-   },
-   {
-    "id": 1708201008388,
-    "n": 1708201008380,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-france.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-france.svg\" /></div>"
-   },
-   {
-    "id": 1708201008389,
-    "n": 1708201008380,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-france.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-france.png\" /></div>"
-   },
-   {
-    "id": 1708201008390,
-    "n": 1708201008383,
-    "q": "<div class=\"value value--top\">Wales</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Cardiff</div>"
-   },
-   {
-    "id": 1708201008391,
-    "n": 1708201008383,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Cardiff</div>",
-    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Cardiff</div>"
-   },
-   {
-    "id": 1708201008392,
-    "n": 1708201008383,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-wales.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-wales.svg\" /></div>"
-   },
-   {
-    "id": 1708201008393,
-    "n": 1708201008383,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-wales.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-wales.png\" /></div>"
-   },
-   {
-    "id": 1708201008394,
-    "n": 1708201008385,
-    "q": "<div class=\"value value--top\">Georgia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tbilisi</div>"
-   },
-   {
-    "id": 1708201008395,
-    "n": 1708201008385,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tbilisi</div>",
-    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tbilisi</div>"
-   },
-   {
-    "id": 1708201008396,
-    "n": 1708201008385,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-georgia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-georgia.svg\" /></div>"
-   },
-   {
-    "id": 1708201008397,
-    "n": 1708201008385,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-georgia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-georgia.png\" /></div>"
-   },
-   {
-    "id": 1708201008398,
-    "n": 1708201008388,
-    "q": "<div class=\"value value--top\">Germany</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Berlin</div>"
-   },
-   {
-    "id": 1708201008399,
-    "n": 1708201008388,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Berlin</div>",
-    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Berlin</div>"
-   },
-   {
-    "id": 1708201008400,
-    "n": 1708201008388,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-germany.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-germany.svg\" /></div>"
-   },
-   {
-    "id": 1708201008401,
-    "n": 1708201008388,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-germany.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-germany.png\" /></div>"
-   },
-   {
-    "id": 1708201008402,
-    "n": 1708201008390,
-    "q": "<div class=\"value value--top\">Greece</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Athens</div>"
-   },
-   {
-    "id": 1708201008403,
-    "n": 1708201008390,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Athens</div>",
-    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Athens</div>"
-   },
-   {
-    "id": 1708201008404,
-    "n": 1708201008390,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-greece.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-greece.svg\" /></div>"
-   },
-   {
-    "id": 1708201008405,
-    "n": 1708201008390,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-greece.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-greece.png\" /></div>"
-   },
-   {
-    "id": 1708201008410,
-    "n": 1708201008397,
-    "q": "<div class=\"value value--top\">Hungary</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Budapest</div>"
-   },
-   {
-    "id": 1708201008411,
-    "n": 1708201008397,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Budapest</div>",
-    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Budapest</div>"
-   },
-   {
-    "id": 1708201008412,
-    "n": 1708201008397,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-hungary.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-hungary.svg\" /></div>"
-   },
-   {
-    "id": 1708201008413,
-    "n": 1708201008397,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-hungary.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-hungary.png\" /></div>"
-   },
-   {
-    "id": 1708201008414,
-    "n": 1708201008401,
-    "q": "<div class=\"value value--top\">Albania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tirana</div>"
-   },
-   {
-    "id": 1708201008415,
-    "n": 1708201008401,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tirana</div>",
-    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tirana</div>"
-   },
-   {
-    "id": 1708201008416,
-    "n": 1708201008401,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-albania.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-albania.svg\" /></div>"
-   },
-   {
-    "id": 1708201008417,
-    "n": 1708201008401,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-albania.png\"></div>",
-    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-albania.png\"></div>"
-   },
-   {
-    "id": 1708201008418,
-    "n": 1708201008404,
-    "q": "<div class=\"value value--top\">Andorra</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Andorra la Vella</div>"
-   },
-   {
-    "id": 1708201008419,
-    "n": 1708201008404,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Andorra la Vella</div>",
-    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Andorra la Vella</div>"
-   },
-   {
-    "id": 1708201008420,
-    "n": 1708201008404,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-andorra.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-andorra.svg\" /></div>\n<div class=\"info\">Flag similar to Moldova (wider, coat of arms with eagle).</div>"
-   },
-   {
-    "id": 1708201008421,
-    "n": 1708201008404,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-andorra.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-andorra.png\" /></div>"
-   },
-   {
-    "id": 1708201008422,
-    "n": 1708201008407,
-    "q": "<div class=\"value value--top\">Austria</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vienna</div>"
-   },
-   {
-    "id": 1708201008423,
-    "n": 1708201008407,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vienna</div>",
-    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vienna</div>"
-   },
-   {
-    "id": 1708201008424,
-    "n": 1708201008407,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-austria.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-austria.svg\" /></div>\n<div class=\"info\">Flag similar to Latvia (darker red, narrower white band).</div>"
-   },
-   {
-    "id": 1708201008425,
-    "n": 1708201008407,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-austria.png\"></div>",
-    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-austria.png\"></div>"
-   },
-   {
-    "id": 1708201008426,
-    "n": 1708201008411,
-    "q": "<div class=\"value value--top\">Azerbaijan</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Baku</div>"
-   },
-   {
-    "id": 1708201008427,
-    "n": 1708201008411,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Baku</div>",
-    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Baku</div>"
-   },
-   {
-    "id": 1708201008428,
-    "n": 1708201008411,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-azerbaijan.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-azerbaijan.svg\" /></div>"
-   },
-   {
-    "id": 1708201008429,
-    "n": 1708201008411,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-azerbaijan.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-azerbaijan.png\" /></div>"
-   },
-   {
-    "id": 1708201008430,
-    "n": 1708201008414,
-    "q": "<div class=\"value value--top\">Belarus</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Minsk</div>"
-   },
-   {
-    "id": 1708201008431,
-    "n": 1708201008414,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Minsk</div>",
-    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Minsk</div>"
-   },
-   {
-    "id": 1708201008432,
-    "n": 1708201008414,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-belarus.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-belarus.svg\" /></div>"
-   },
-   {
-    "id": 1708201008433,
-    "n": 1708201008414,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-belarus.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-belarus.png\" /></div>"
-   },
-   {
-    "id": 1708201008434,
-    "n": 1708201008418,
-    "q": "<div class=\"value value--top\">Belgium</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Brussels</div>"
-   },
-   {
-    "id": 1708201008435,
-    "n": 1708201008418,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Brussels</div>",
-    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Brussels</div>"
-   },
-   {
-    "id": 1708201008436,
-    "n": 1708201008418,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-belgium.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-belgium.svg\" /></div>"
-   },
-   {
-    "id": 1708201008437,
-    "n": 1708201008418,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-belgium.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-belgium.png\" /></div>"
-   },
-   {
     "id": 1708201008438,
     "n": 1708201008421,
     "q": "<div class=\"value value--top\">Bosnia and Herzegovina</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
     "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Sarajevo</div>"
-   },
-   {
-    "id": 1708201008439,
-    "n": 1708201008421,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sarajevo</div>",
-    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sarajevo</div>"
-   },
-   {
-    "id": 1708201008440,
-    "n": 1708201008421,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-bosnia_and_herzegovina.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-bosnia_and_herzegovina.svg\" /></div>"
-   },
-   {
-    "id": 1708201008441,
-    "n": 1708201008421,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-bosnia_and_herzegovina.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-bosnia_and_herzegovina.png\" /></div>"
-   },
-   {
-    "id": 1708201008442,
-    "n": 1708201008424,
-    "q": "<div class=\"value value--top\">Bulgaria</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Sofia</div>"
-   },
-   {
-    "id": 1708201008443,
-    "n": 1708201008424,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sofia</div>",
-    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sofia</div>"
-   },
-   {
-    "id": 1708201008444,
-    "n": 1708201008424,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-bulgaria.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-bulgaria.svg\" /></div>"
-   },
-   {
-    "id": 1708201008445,
-    "n": 1708201008424,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-bulgaria.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-bulgaria.png\" /></div>"
-   },
-   {
-    "id": 1708201008446,
-    "n": 1708201008427,
-    "q": "<div class=\"value value--top\">Croatia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Zagreb</div>"
-   },
-   {
-    "id": 1708201008447,
-    "n": 1708201008427,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Zagreb</div>",
-    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Zagreb</div>"
-   },
-   {
-    "id": 1708201008448,
-    "n": 1708201008427,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-croatia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-croatia.svg\" /></div>"
-   },
-   {
-    "id": 1708201008449,
-    "n": 1708201008427,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-croatia.png\"></div>",
-    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-croatia.png\"></div>"
-   },
-   {
-    "id": 1708201008450,
-    "n": 1708201008429,
-    "q": "<div class=\"value value--top\">Czech Republic</div>\n  <div class=\"info\">Also known as Czechia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Prague</div>"
-   },
-   {
-    "id": 1708201008451,
-    "n": 1708201008429,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Prague</div>",
-    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Prague</div>"
-   },
-   {
-    "id": 1708201008452,
-    "n": 1708201008429,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-czech_republic.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-czech_republic.svg\" /></div>"
-   },
-   {
-    "id": 1708201008453,
-    "n": 1708201008429,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-czech_republic.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-czech_republic.png\" /></div>"
-   },
-   {
-    "id": 1708201008454,
-    "n": 1708201008432,
-    "q": "<div class=\"value value--top\">Denmark</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Copenhagen</div>"
-   },
-   {
-    "id": 1708201008455,
-    "n": 1708201008432,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Copenhagen</div>",
-    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Copenhagen</div>"
-   },
-   {
-    "id": 1708201008456,
-    "n": 1708201008432,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-denmark.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-denmark.svg\" /></div>"
-   },
-   {
-    "id": 1708201008457,
-    "n": 1708201008432,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-denmark.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-denmark.png\" /></div>"
    },
    {
     "id": 1708201008458,
@@ -522,160 +30,40 @@
     "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tallinn</div>"
    },
    {
-    "id": 1708201008459,
-    "n": 1708201008435,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tallinn</div>",
-    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tallinn</div>"
-   },
-   {
-    "id": 1708201008460,
-    "n": 1708201008435,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-estonia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-estonia.svg\" /></div>"
-   },
-   {
-    "id": 1708201008461,
-    "n": 1708201008435,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-estonia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-estonia.png\" /></div>"
-   },
-   {
-    "id": 1708201008462,
-    "n": 1708201008438,
-    "q": "<div class=\"value value--top\">Faroe Islands</div>\n  <div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tórshavn</div>"
-   },
-   {
-    "id": 1708201008463,
-    "n": 1708201008438,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tórshavn</div>",
-    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tórshavn</div>"
-   },
-   {
-    "id": 1708201008464,
-    "n": 1708201008438,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-faroe_islands.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-faroe_islands.svg\" /></div>\n<div class=\"info\">Flag similar to Iceland (blue background, red and white cross), Norway (red background, blue and white cross).</div>"
-   },
-   {
-    "id": 1708201008465,
-    "n": 1708201008438,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-faroe_islands.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-faroe_islands.png\" /></div>"
-   },
-   {
-    "id": 1708201008466,
-    "n": 1708201008441,
-    "q": "<div class=\"value value--top\">Finland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Helsinki</div>"
-   },
-   {
-    "id": 1708201008467,
-    "n": 1708201008441,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Helsinki</div>",
-    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Helsinki</div>"
-   },
-   {
-    "id": 1708201008468,
-    "n": 1708201008441,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-finland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-finland.svg\" /></div>"
-   },
-   {
-    "id": 1708201008469,
-    "n": 1708201008441,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-finland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-finland.png\" /></div>"
-   },
-   {
     "id": 1708201008470,
     "n": 1708201008444,
     "q": "<div class=\"value value--top\">Iceland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
     "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Reykjavík</div>"
    },
    {
-    "id": 1708201008471,
-    "n": 1708201008444,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Reykjavík</div>",
-    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Reykjavík</div>"
+    "id": 1708201009181,
+    "n": 1708201008870,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-azores.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Azores</div>\n<div class=\"info\">Autonomous region of Portugal.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-azores.png\" /></div>"
    },
    {
-    "id": 1708201008472,
-    "n": 1708201008444,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-iceland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-iceland.svg\" /></div>\n<div class=\"info\">Flag similar to Norway (red background, blue cross), Faroe Islands (white background, red and blue cross).</div>"
+    "id": 1708201008535,
+    "n": 1708201008485,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bucharest</div>",
+    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bucharest</div>"
    },
    {
-    "id": 1708201008473,
-    "n": 1708201008444,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-iceland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-iceland.png\" /></div>"
+    "id": 1708201009247,
+    "n": 1708201008922,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tskhinvali</div>",
+    "a": "<div id=answer class=\"value value--top\">South Ossetia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tskhinvali</div>"
    },
    {
-    "id": 1708201008474,
-    "n": 1708201008446,
-    "q": "<div class=\"value value--top\">Ireland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Dublin</div>"
+    "id": 1708201009197,
+    "n": 1708201008891,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-madeira.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Madeira</div>\n<div class=\"info\">Autonomous region of Portugal.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-madeira.png\" /></div>"
    },
    {
-    "id": 1708201008475,
-    "n": 1708201008446,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Dublin</div>",
-    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Dublin</div>"
-   },
-   {
-    "id": 1708201008476,
-    "n": 1708201008446,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-ireland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-ireland.svg\" /></div>\n<div class=\"info\">Flag similar to Ivory Coast (green and orange flipped, narrower).</div>"
-   },
-   {
-    "id": 1708201008477,
-    "n": 1708201008446,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-ireland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-ireland.png\" /></div>"
-   },
-   {
-    "id": 1708201008478,
-    "n": 1708201008449,
-    "q": "<div class=\"value value--top\">Italy</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Rome</div>"
-   },
-   {
-    "id": 1708201008479,
-    "n": 1708201008449,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Rome</div>",
-    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Rome</div>"
-   },
-   {
-    "id": 1708201008480,
-    "n": 1708201008449,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-italy.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-italy.svg\" /></div>"
-   },
-   {
-    "id": 1708201008481,
-    "n": 1708201008449,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-italy.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-italy.png\" /></div>"
-   },
-   {
-    "id": 1708201008482,
-    "n": 1708201008452,
-    "q": "<div class=\"value value--top\">Latvia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Riga</div>"
-   },
-   {
-    "id": 1708201008483,
-    "n": 1708201008452,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Riga</div>",
-    "a": "<div id=answer class=\"value value--top\">Latvia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Riga</div>"
-   },
-   {
-    "id": 1708201008484,
-    "n": 1708201008452,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-latvia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Latvia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-latvia.svg\" /></div>\n<div class=\"info\">Flag similar to Austria (brighter red, wider white band).</div>"
+    "id": 1708201008410,
+    "n": 1708201008397,
+    "q": "<div class=\"value value--top\">Hungary</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Budapest</div>"
    },
    {
     "id": 1708201008485,
@@ -684,22 +72,292 @@
     "a": "<div id=answer class=\"value value--top\">Latvia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-latvia.png\" /></div>"
    },
    {
+    "id": 1708201008437,
+    "n": 1708201008418,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-belgium.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-belgium.png\" /></div>"
+   },
+   {
+    "id": 1708201009265,
+    "n": 1708201008937,
+    "q": "<div class=\"value value--top\">Transnistria</div>\n  <div class=\"info\">Independent state claimed by Moldova.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tiraspol</div>"
+   },
+   {
+    "id": 1708201008389,
+    "n": 1708201008380,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-france.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-france.png\" /></div>"
+   },
+   {
+    "id": 1708201008515,
+    "n": 1708201008474,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Podgorica</div>",
+    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Podgorica</div>\n\n<div class=\"info\">Cetinje is an honorary capital.</div>"
+   },
+   {
+    "id": 1708201008461,
+    "n": 1708201008435,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-estonia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-estonia.png\" /></div>"
+   },
+   {
+    "id": 1708201008371,
+    "n": 1708201008370,
+    "q": "<div class=\"value value--top\">England</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>"
+   },
+   {
+    "id": 1708201008427,
+    "n": 1708201008411,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Baku</div>",
+    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Baku</div>"
+   },
+   {
+    "id": 1708201008502,
+    "n": 1708201008468,
+    "q": "<div class=\"value value--top\">Malta</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Valletta</div>"
+   },
+   {
+    "id": 1708201008442,
+    "n": 1708201008424,
+    "q": "<div class=\"value value--top\">Bulgaria</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Sofia</div>"
+   },
+   {
+    "id": 1708201008540,
+    "n": 1708201008487,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-russia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-russia.svg\" /></div>\n<div class=\"info\">Flag similar to Slovakia (with coat of arms).</div>"
+   },
+   {
+    "id": 1708201008533,
+    "n": 1708201008483,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-portugal.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-portugal.png\" /></div>"
+   },
+   {
+    "id": 1708201008505,
+    "n": 1708201008468,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-malta.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-malta.png\" /></div>"
+   },
+   {
+    "id": 1708201008426,
+    "n": 1708201008411,
+    "q": "<div class=\"value value--top\">Azerbaijan</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Baku</div>"
+   },
+   {
+    "id": 1708201008451,
+    "n": 1708201008429,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Prague</div>",
+    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Prague</div>"
+   },
+   {
+    "id": 1708201008521,
+    "n": 1708201008476,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-netherlands.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-netherlands.png\" /></div>"
+   },
+   {
+    "id": 1708201008453,
+    "n": 1708201008429,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-czech_republic.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-czech_republic.png\" /></div>"
+   },
+   {
+    "id": 1708201008403,
+    "n": 1708201008390,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Athens</div>",
+    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Athens</div>"
+   },
+   {
+    "id": 1708201008381,
+    "n": 1708201008376,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-united_kingdom.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-united_kingdom.svg\" /></div>"
+   },
+   {
+    "id": 1708201009156,
+    "n": 1708201008844,
+    "q": "<div class=\"value value--top\">Kosovo</div>\n  <div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Pristina</div>"
+   },
+   {
+    "id": 1708201009268,
+    "n": 1708201008937,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-transnistria.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-transnistria.png\" /></div>"
+   },
+   {
+    "id": 1708201008378,
+    "n": 1708201008373,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-scotland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-scotland.png\" /></div>"
+   },
+   {
+    "id": 1708201008394,
+    "n": 1708201008385,
+    "q": "<div class=\"value value--top\">Georgia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tbilisi</div>"
+   },
+   {
+    "id": 1708201008380,
+    "n": 1708201008376,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">London</div>\n  <div class=\"info\">Hint: Sovereign country</div>",
+    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>\n<div class=\"info\">Hint: Sovereign country</div>"
+   },
+   {
+    "id": 1708201008399,
+    "n": 1708201008388,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Berlin</div>",
+    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Berlin</div>"
+   },
+   {
+    "id": 1708201008569,
+    "n": 1708201008503,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-switzerland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-switzerland.png\" /></div>"
+   },
+   {
+    "id": 1708201008418,
+    "n": 1708201008404,
+    "q": "<div class=\"value value--top\">Andorra</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Andorra la Vella</div>"
+   },
+   {
+    "id": 1708201008490,
+    "n": 1708201008460,
+    "q": "<div class=\"value value--top\">Lithuania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vilnius</div>"
+   },
+   {
+    "id": 1708201008397,
+    "n": 1708201008385,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-georgia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-georgia.png\" /></div>"
+   },
+   {
+    "id": 1708201008376,
+    "n": 1708201008373,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Edinburgh</div>",
+    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Edinburgh</div>"
+   },
+   {
+    "id": 1708201008582,
+    "n": 1708201008512,
+    "q": "<div class=\"value value--top\">Armenia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Yerevan</div>"
+   },
+   {
+    "id": 1708201009318,
+    "n": 1708201009045,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-scandinavia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Scandinavia</div>\n<div class=\"info\">Historical and cultural region in Northern Europe, which includes the countries of Denmark, Norway and Sweden, and sometimes Finland and Iceland.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-scandinavia.png\" /></div>"
+   },
+   {
+    "id": 1708201008528,
+    "n": 1708201008481,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-poland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-poland.svg\" /></div>\n<div class=\"info\">Flag similar to Indonesia (white and red flipped, brighter red), Monaco (white and red flipped, narrower).</div>"
+   },
+   {
+    "id": 1708201009335,
+    "n": 1708201009083,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-svalbard.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Svalbard</div>\n<div class=\"info\">Unincorporated internal area of Norway.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-svalbard.png\" /></div>"
+   },
+   {
+    "id": 1708201008562,
+    "n": 1708201008501,
+    "q": "<div class=\"value value--top\">Sweden</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Stockholm</div>"
+   },
+   {
+    "id": 1708201008519,
+    "n": 1708201008476,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Amsterdam</div>",
+    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Amsterdam</div>\n\n<div class=\"info\">While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.</div>"
+   },
+   {
+    "id": 1708201009267,
+    "n": 1708201008937,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-transnistria.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-transnistria.svg\" /></div>"
+   },
+   {
+    "id": 1708201009321,
+    "n": 1708201009053,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-sicily.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Sicily</div>\n<div class=\"info\">Autonomous region of Italy.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-sicily.png\" /></div>"
+   },
+   {
+    "id": 1708201008538,
+    "n": 1708201008487,
+    "q": "<div class=\"value value--top\">Russia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Moscow</div>"
+   },
+   {
+    "id": 1708201008440,
+    "n": 1708201008421,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-bosnia_and_herzegovina.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-bosnia_and_herzegovina.svg\" /></div>"
+   },
+   {
+    "id": 1708201008422,
+    "n": 1708201008407,
+    "q": "<div class=\"value value--top\">Austria</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vienna</div>"
+   },
+   {
+    "id": 1708201008469,
+    "n": 1708201008441,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-finland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-finland.png\" /></div>"
+   },
+   {
     "id": 1708201008486,
     "n": 1708201008456,
     "q": "<div class=\"value value--top\">Liechtenstein</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
     "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vaduz</div>"
    },
    {
-    "id": 1708201008487,
-    "n": 1708201008456,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vaduz</div>",
-    "a": "<div id=answer class=\"value value--top\">Liechtenstein</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vaduz</div>"
+    "id": 1708201009190,
+    "n": 1708201008884,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-jersey.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Jersey</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-jersey.png\" /></div>"
    },
    {
-    "id": 1708201008488,
-    "n": 1708201008456,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-liechtenstein.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Liechtenstein</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-liechtenstein.svg\" /></div>"
+    "id": 1708201009274,
+    "n": 1708201008949,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-european_union.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">European Union</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-european_union.svg\" /></div>"
+   },
+   {
+    "id": 1708201008480,
+    "n": 1708201008449,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-italy.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-italy.svg\" /></div>"
+   },
+   {
+    "id": 1708201008527,
+    "n": 1708201008481,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Warsaw</div>",
+    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Warsaw</div>"
+   },
+   {
+    "id": 1708201008412,
+    "n": 1708201008397,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-hungary.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-hungary.svg\" /></div>"
+   },
+   {
+    "id": 1708201008423,
+    "n": 1708201008407,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vienna</div>",
+    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vienna</div>"
    },
    {
     "id": 1708201008489,
@@ -708,10 +366,778 @@
     "a": "<div id=answer class=\"value value--top\">Liechtenstein</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-liechtenstein.png\" /></div>"
    },
    {
-    "id": 1708201008490,
-    "n": 1708201008460,
-    "q": "<div class=\"value value--top\">Lithuania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vilnius</div>"
+    "id": 1708201008549,
+    "n": 1708201008492,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-serbia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-serbia.png\" /></div>"
+   },
+   {
+    "id": 1708201008456,
+    "n": 1708201008432,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-denmark.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-denmark.svg\" /></div>"
+   },
+   {
+    "id": 1708201008454,
+    "n": 1708201008432,
+    "q": "<div class=\"value value--top\">Denmark</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Copenhagen</div>"
+   },
+   {
+    "id": 1708201008444,
+    "n": 1708201008424,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-bulgaria.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-bulgaria.svg\" /></div>"
+   },
+   {
+    "id": 1708201008575,
+    "n": 1708201008507,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Kyiv</div>",
+    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Kyiv</div>\n\n<div class=\"info\">Also known as Kiev.</div>"
+   },
+   {
+    "id": 1708201009248,
+    "n": 1708201008922,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-south_ossetia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">South Ossetia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-south_ossetia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008550,
+    "n": 1708201008494,
+    "q": "<div class=\"value value--top\">Slovakia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bratislava</div>"
+   },
+   {
+    "id": 1708201008457,
+    "n": 1708201008432,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-denmark.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-denmark.png\" /></div>"
+   },
+   {
+    "id": 1708201008459,
+    "n": 1708201008435,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tallinn</div>",
+    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tallinn</div>"
+   },
+   {
+    "id": 1708201008475,
+    "n": 1708201008446,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Dublin</div>",
+    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Dublin</div>"
+   },
+   {
+    "id": 1708201008415,
+    "n": 1708201008401,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tirana</div>",
+    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tirana</div>"
+   },
+   {
+    "id": 1708201008391,
+    "n": 1708201008383,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Cardiff</div>",
+    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Cardiff</div>"
+   },
+   {
+    "id": 1708201008404,
+    "n": 1708201008390,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-greece.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-greece.svg\" /></div>"
+   },
+   {
+    "id": 1708201008414,
+    "n": 1708201008401,
+    "q": "<div class=\"value value--top\">Albania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tirana</div>"
+   },
+   {
+    "id": 1708201008441,
+    "n": 1708201008421,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-bosnia_and_herzegovina.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-bosnia_and_herzegovina.png\" /></div>"
+   },
+   {
+    "id": 1708201008448,
+    "n": 1708201008427,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-croatia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-croatia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008510,
+    "n": 1708201008472,
+    "q": "<div class=\"value value--top\">Monaco</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Monaco</div>"
+   },
+   {
+    "id": 1708201008585,
+    "n": 1708201008512,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-armenia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Armenia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-armenia.png\" /></div>"
+   },
+   {
+    "id": 1708201009297,
+    "n": 1708201008999,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-balkan_peninsula.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Balkan Peninsula</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-balkan_peninsula.png\" /></div>"
+   },
+   {
+    "id": 1708201008419,
+    "n": 1708201008404,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Andorra la Vella</div>",
+    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Andorra la Vella</div>"
+   },
+   {
+    "id": 1708201008482,
+    "n": 1708201008452,
+    "q": "<div class=\"value value--top\">Latvia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Riga</div>"
+   },
+   {
+    "id": 1708201008387,
+    "n": 1708201008380,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Paris</div>",
+    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Paris</div>"
+   },
+   {
+    "id": 1708201008402,
+    "n": 1708201008390,
+    "q": "<div class=\"value value--top\">Greece</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Athens</div>"
+   },
+   {
+    "id": 1708201008522,
+    "n": 1708201008479,
+    "q": "<div class=\"value value--top\">Norway</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Oslo</div>"
+   },
+   {
+    "id": 1708201008421,
+    "n": 1708201008404,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-andorra.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-andorra.png\" /></div>"
+   },
+   {
+    "id": 1708201008503,
+    "n": 1708201008468,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Valletta</div>",
+    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Valletta</div>"
+   },
+   {
+    "id": 1708201008473,
+    "n": 1708201008444,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-iceland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-iceland.png\" /></div>"
+   },
+   {
+    "id": 1708201008537,
+    "n": 1708201008485,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-romania.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-romania.png\" /></div>"
+   },
+   {
+    "id": 1708201008546,
+    "n": 1708201008492,
+    "q": "<div class=\"value value--top\">Serbia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Belgrade</div>"
+   },
+   {
+    "id": 1708201009256,
+    "n": 1708201008931,
+    "q": "<div class=\"value value--top\">Abkhazia</div>\n  <div class=\"info\">Independent state claimed by Georgia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Sukhumi</div>"
+   },
+   {
+    "id": 1708201008450,
+    "n": 1708201008429,
+    "q": "<div class=\"value value--top\">Czech Republic</div>\n  <div class=\"info\">Also known as Czechia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Prague</div>"
+   },
+   {
+    "id": 1708201008483,
+    "n": 1708201008452,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Riga</div>",
+    "a": "<div id=answer class=\"value value--top\">Latvia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Riga</div>"
+   },
+   {
+    "id": 1708201009257,
+    "n": 1708201008931,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sukhumi</div>",
+    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sukhumi</div>"
+   },
+   {
+    "id": 1708201008561,
+    "n": 1708201008499,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-spain.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-spain.png\" /></div>"
+   },
+   {
+    "id": 1708201008474,
+    "n": 1708201008446,
+    "q": "<div class=\"value value--top\">Ireland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Dublin</div>"
+   },
+   {
+    "id": 1708201008424,
+    "n": 1708201008407,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-austria.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-austria.svg\" /></div>\n<div class=\"info\">Flag similar to Latvia (darker red, narrower white band).</div>"
+   },
+   {
+    "id": 1708201008460,
+    "n": 1708201008435,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-estonia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Estonia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-estonia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008478,
+    "n": 1708201008449,
+    "q": "<div class=\"value value--top\">Italy</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Rome</div>"
+   },
+   {
+    "id": 1708201008531,
+    "n": 1708201008483,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Lisbon</div>",
+    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Lisbon</div>"
+   },
+   {
+    "id": 1708201008516,
+    "n": 1708201008474,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-montenegro.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-montenegro.svg\" /></div>"
+   },
+   {
+    "id": 1708201009187,
+    "n": 1708201008877,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-gibraltar.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Gibraltar</div>\n<div class=\"info\">Overseas territory of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-gibraltar.png\" /></div>"
+   },
+   {
+    "id": 1708201008547,
+    "n": 1708201008492,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Belgrade</div>",
+    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Belgrade</div>"
+   },
+   {
+    "id": 1708201008525,
+    "n": 1708201008479,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-norway.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-norway.png\" /></div>"
+   },
+   {
+    "id": 1708201008471,
+    "n": 1708201008444,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Reykjavík</div>",
+    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Reykjavík</div>"
+   },
+   {
+    "id": 1708201008584,
+    "n": 1708201008512,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-armenia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Armenia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-armenia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008524,
+    "n": 1708201008479,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-norway.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-norway.svg\" /></div>\n<div class=\"info\">Flag similar to Iceland (blue background, red cross), Faroe Islands (white background, red and blue cross).</div>"
+   },
+   {
+    "id": 1708201008534,
+    "n": 1708201008485,
+    "q": "<div class=\"value value--top\">Romania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bucharest</div>"
+   },
+   {
+    "id": 1708201008529,
+    "n": 1708201008481,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-poland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-poland.png\" /></div>"
+   },
+   {
+    "id": 1708201008477,
+    "n": 1708201008446,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-ireland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-ireland.png\" /></div>"
+   },
+   {
+    "id": 1708201008487,
+    "n": 1708201008456,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vaduz</div>",
+    "a": "<div id=answer class=\"value value--top\">Liechtenstein</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vaduz</div>"
+   },
+   {
+    "id": 1708201009157,
+    "n": 1708201008844,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Pristina</div>",
+    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Pristina</div>"
+   },
+   {
+    "id": 1708201008374,
+    "n": 1708201008370,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-england.png\"></div>",
+    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-england.png\"></div>"
+   },
+   {
+    "id": 1708201008556,
+    "n": 1708201008496,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-slovenia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-slovenia.svg\" /></div>\n<div class=\"info\">Flag similar to Slovakia (narrower, bigger coat of arms).</div>"
+   },
+   {
+    "id": 1708201008504,
+    "n": 1708201008468,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-malta.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-malta.svg\" /></div>"
+   },
+   {
+    "id": 1708201008382,
+    "n": 1708201008376,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-united_kingdom.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">United Kingdom</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-united_kingdom.png\" /></div>"
+   },
+   {
+    "id": 1708201008388,
+    "n": 1708201008380,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-france.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">France</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-france.svg\" /></div>"
+   },
+   {
+    "id": 1708201008541,
+    "n": 1708201008487,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-russia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-russia.png\" /></div>"
+   },
+   {
+    "id": 1708201008411,
+    "n": 1708201008397,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Budapest</div>",
+    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Budapest</div>"
+   },
+   {
+    "id": 1708201008481,
+    "n": 1708201008449,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-italy.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-italy.png\" /></div>"
+   },
+   {
+    "id": 1708201008405,
+    "n": 1708201008390,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-greece.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Greece</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-greece.png\" /></div>"
+   },
+   {
+    "id": 1708201008436,
+    "n": 1708201008418,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-belgium.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-belgium.svg\" /></div>"
+   },
+   {
+    "id": 1708201008542,
+    "n": 1708201008489,
+    "q": "<div class=\"value value--top\">San Marino</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">City of San Marino</div>"
+   },
+   {
+    "id": 1708201008567,
+    "n": 1708201008503,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bern</div>",
+    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bern</div>\n\n<div class=\"info\">Switzerland has no official capital; Bern is the de facto capital.</div>"
+   },
+   {
+    "id": 1708201008398,
+    "n": 1708201008388,
+    "q": "<div class=\"value value--top\">Germany</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Berlin</div>"
+   },
+   {
+    "id": 1708201008385,
+    "n": 1708201008378,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-northern_ireland.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Northern Ireland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-northern_ireland.png\" /></div>"
+   },
+   {
+    "id": 1708201008416,
+    "n": 1708201008401,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-albania.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-albania.svg\" /></div>"
+   },
+   {
+    "id": 1708201008580,
+    "n": 1708201008509,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-vatican_city.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-vatican_city.svg\" /></div>"
+   },
+   {
+    "id": 1708201008511,
+    "n": 1708201008472,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Monaco</div>",
+    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Monaco</div>"
+   },
+   {
+    "id": 1708201008532,
+    "n": 1708201008483,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-portugal.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-portugal.svg\" /></div>"
+   },
+   {
+    "id": 1708201008509,
+    "n": 1708201008470,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-moldova.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-moldova.png\" /></div>"
+   },
+   {
+    "id": 1708201009242,
+    "n": 1708201008920,
+    "q": "<div class=\"value value--top\">Åland Islands</div>\n  <div class=\"info\">Autonomous region of Finland.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Mariehamn</div>"
+   },
+   {
+    "id": 1708201008564,
+    "n": 1708201008501,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-sweden.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-sweden.svg\" /></div>"
+   },
+   {
+    "id": 1708201008560,
+    "n": 1708201008499,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-spain.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-spain.svg\" /></div>"
+   },
+   {
+    "id": 1708201008417,
+    "n": 1708201008401,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-albania.png\"></div>",
+    "a": "<div id=answer class=\"value value--top\">Albania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-albania.png\"></div>"
+   },
+   {
+    "id": 1708201008574,
+    "n": 1708201008507,
+    "q": "<div class=\"value value--top\">Ukraine</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Kyiv</div>\n<div class=\"info\">Also known as Kiev.</div>"
+   },
+   {
+    "id": 1708201008559,
+    "n": 1708201008499,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Madrid</div>",
+    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Madrid</div>"
+   },
+   {
+    "id": 1708201009259,
+    "n": 1708201008931,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-abkhazia.png\"></div>",
+    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-abkhazia.png\"></div>"
+   },
+   {
+    "id": 1708201008530,
+    "n": 1708201008483,
+    "q": "<div class=\"value value--top\">Portugal</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Lisbon</div>"
+   },
+   {
+    "id": 1708201008386,
+    "n": 1708201008380,
+    "q": "<div class=\"value value--top\">France</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Paris</div>"
+   },
+   {
+    "id": 1708201009188,
+    "n": 1708201008879,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-guernsey.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Guernsey</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-guernsey.png\" /></div>"
+   },
+   {
+    "id": 1708201008472,
+    "n": 1708201008444,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-iceland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Iceland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-iceland.svg\" /></div>\n<div class=\"info\">Flag similar to Norway (red background, blue cross), Faroe Islands (white background, red and blue cross).</div>"
+   },
+   {
+    "id": 1708201008500,
+    "n": 1708201008466,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-north_macedonia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">North Macedonia</div>\n<div class=\"info\">Formerly known as Macedonia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-north_macedonia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008452,
+    "n": 1708201008429,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-czech_republic.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Czech Republic</div>\n<div class=\"info\">Also known as Czechia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-czech_republic.svg\" /></div>"
+   },
+   {
+    "id": 1708201008568,
+    "n": 1708201008503,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-switzerland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-switzerland.svg\" /></div>"
+   },
+   {
+    "id": 1708201008465,
+    "n": 1708201008438,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-faroe_islands.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-faroe_islands.png\" /></div>"
+   },
+   {
+    "id": 1708201008373,
+    "n": 1708201008370,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-england.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-england.svg\" /></div>"
+   },
+   {
+    "id": 1708201008377,
+    "n": 1708201008373,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-scotland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Scotland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-scotland.svg\" /></div>"
+   },
+   {
+    "id": 1708201008539,
+    "n": 1708201008487,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Moscow</div>",
+    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Moscow</div>"
+   },
+   {
+    "id": 1708201008468,
+    "n": 1708201008441,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-finland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-finland.svg\" /></div>"
+   },
+   {
+    "id": 1708201008520,
+    "n": 1708201008476,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-netherlands.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-netherlands.svg\" /></div>\n<div class=\"info\">Flag similar to Luxembourg (lighter blue).</div>"
+   },
+   {
+    "id": 1708201009258,
+    "n": 1708201008931,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-abkhazia.svg\"></div>",
+    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-abkhazia.svg\"></div>"
+   },
+   {
+    "id": 1708201008497,
+    "n": 1708201008463,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-luxembourg.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-luxembourg.png\" /></div>"
+   },
+   {
+    "id": 1708201008506,
+    "n": 1708201008470,
+    "q": "<div class=\"value value--top\">Moldova</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Chișinău</div>"
+   },
+   {
+    "id": 1708201008563,
+    "n": 1708201008501,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Stockholm</div>",
+    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Stockholm</div>"
+   },
+   {
+    "id": 1708201008432,
+    "n": 1708201008414,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-belarus.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-belarus.svg\" /></div>"
+   },
+   {
+    "id": 1708201008555,
+    "n": 1708201008496,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Ljubljana</div>",
+    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Ljubljana</div>"
+   },
+   {
+    "id": 1708201008431,
+    "n": 1708201008414,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Minsk</div>",
+    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Minsk</div>"
+   },
+   {
+    "id": 1708201008467,
+    "n": 1708201008441,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Helsinki</div>",
+    "a": "<div id=answer class=\"value value--top\">Finland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Helsinki</div>"
+   },
+   {
+    "id": 1708201008526,
+    "n": 1708201008481,
+    "q": "<div class=\"value value--top\">Poland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Warsaw</div>"
+   },
+   {
+    "id": 1708201008393,
+    "n": 1708201008383,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-wales.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-wales.png\" /></div>"
+   },
+   {
+    "id": 1708201008495,
+    "n": 1708201008463,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Luxembourg City</div>",
+    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Luxembourg City</div>\n\n<div class=\"info\">Officially Luxembourg.</div>"
+   },
+   {
+    "id": 1708201008383,
+    "n": 1708201008378,
+    "q": "<div class=\"value value--top\">Northern Ireland</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Belfast</div>"
+   },
+   {
+    "id": 1708201009275,
+    "n": 1708201008949,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-european_union.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">European Union</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-european_union.png\" /></div>"
+   },
+   {
+    "id": 1708201008494,
+    "n": 1708201008463,
+    "q": "<div class=\"value value--top\">Luxembourg</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Luxembourg City</div>\n<div class=\"info\">Officially Luxembourg.</div>"
+   },
+   {
+    "id": 1708201008445,
+    "n": 1708201008424,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-bulgaria.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-bulgaria.png\" /></div>"
+   },
+   {
+    "id": 1708201008501,
+    "n": 1708201008466,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-north_macedonia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">North Macedonia</div>\n<div class=\"info\">Formerly known as Macedonia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-north_macedonia.png\" /></div>"
+   },
+   {
+    "id": 1708201008396,
+    "n": 1708201008385,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-georgia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-georgia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008428,
+    "n": 1708201008411,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-azerbaijan.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-azerbaijan.svg\" /></div>"
+   },
+   {
+    "id": 1708201008455,
+    "n": 1708201008432,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Copenhagen</div>",
+    "a": "<div id=answer class=\"value value--top\">Denmark</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Copenhagen</div>"
+   },
+   {
+    "id": 1708201008476,
+    "n": 1708201008446,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-ireland.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Ireland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-ireland.svg\" /></div>\n<div class=\"info\">Flag similar to Ivory Coast (green and orange flipped, narrower).</div>"
+   },
+   {
+    "id": 1708201008578,
+    "n": 1708201008509,
+    "q": "<div class=\"value value--top\">Vatican City</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vatican City</div>"
+   },
+   {
+    "id": 1708201009244,
+    "n": 1708201008920,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-aland_islands.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-aland_islands.svg\" /></div>"
+   },
+   {
+    "id": 1708201008498,
+    "n": 1708201008466,
+    "q": "<div class=\"value value--top\">North Macedonia</div>\n  <div class=\"info\">Formerly known as Macedonia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Skopje</div>"
+   },
+   {
+    "id": 1708201008390,
+    "n": 1708201008383,
+    "q": "<div class=\"value value--top\">Wales</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Cardiff</div>"
+   },
+   {
+    "id": 1708201008484,
+    "n": 1708201008452,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-latvia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Latvia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-latvia.svg\" /></div>\n<div class=\"info\">Flag similar to Austria (brighter red, wider white band).</div>"
+   },
+   {
+    "id": 1708201008553,
+    "n": 1708201008494,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-slovakia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-slovakia.png\" /></div>"
+   },
+   {
+    "id": 1708201008577,
+    "n": 1708201008507,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-ukraine.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-ukraine.png\" /></div>"
+   },
+   {
+    "id": 1708201008395,
+    "n": 1708201008385,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tbilisi</div>",
+    "a": "<div id=answer class=\"value value--top\">Georgia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tbilisi</div>"
+   },
+   {
+    "id": 1708201008462,
+    "n": 1708201008438,
+    "q": "<div class=\"value value--top\">Faroe Islands</div>\n  <div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tórshavn</div>"
+   },
+   {
+    "id": 1708201008552,
+    "n": 1708201008494,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-slovakia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-slovakia.svg\" /></div>\n<div class=\"info\">Flag similar to Russia (no coat of arms), Slovenia (wider, smaller coat of arms).</div>"
+   },
+   {
+    "id": 1708201008443,
+    "n": 1708201008424,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sofia</div>",
+    "a": "<div id=answer class=\"value value--top\">Bulgaria</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sofia</div>"
+   },
+   {
+    "id": 1708201008512,
+    "n": 1708201008472,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-monaco.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-monaco.svg\" /></div>\n<div class=\"info\">Flag similar to Indonesia (wider, brighter red), Poland (red and white flipped, wider).</div>"
+   },
+   {
+    "id": 1708201008464,
+    "n": 1708201008438,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-faroe_islands.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-faroe_islands.svg\" /></div>\n<div class=\"info\">Flag similar to Iceland (blue background, red and white cross), Norway (red background, blue and white cross).</div>"
+   },
+   {
+    "id": 1708201008576,
+    "n": 1708201008507,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-ukraine.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-ukraine.svg\" /></div>"
+   },
+   {
+    "id": 1708201008518,
+    "n": 1708201008476,
+    "q": "<div class=\"value value--top\">Netherlands</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Amsterdam</div>\n<div class=\"info\">While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.</div>"
+   },
+   {
+    "id": 1708201008446,
+    "n": 1708201008427,
+    "q": "<div class=\"value value--top\">Croatia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Zagreb</div>"
+   },
+   {
+    "id": 1708201008557,
+    "n": 1708201008496,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-slovenia.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-slovenia.png\" /></div>"
+   },
+   {
+    "id": 1708201008429,
+    "n": 1708201008411,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-azerbaijan.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Azerbaijan</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-azerbaijan.png\" /></div>"
+   },
+   {
+    "id": 1708201008514,
+    "n": 1708201008474,
+    "q": "<div class=\"value value--top\">Montenegro</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Podgorica</div>\n<div class=\"info\">Cetinje is an honorary capital.</div>"
    },
    {
     "id": 1708201008491,
@@ -726,40 +1152,16 @@
     "a": "<div id=answer class=\"value value--top\">Lithuania</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-lithuania.svg\" /></div>"
    },
    {
-    "id": 1708201008493,
-    "n": 1708201008460,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-lithuania.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Lithuania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-lithuania.png\" /></div>"
+    "id": 1708201008581,
+    "n": 1708201008509,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-vatican_city.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-vatican_city.png\" /></div>"
    },
    {
-    "id": 1708201008494,
-    "n": 1708201008463,
-    "q": "<div class=\"value value--top\">Luxembourg</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Luxembourg City</div>\n<div class=\"info\">Officially Luxembourg.</div>"
-   },
-   {
-    "id": 1708201008495,
-    "n": 1708201008463,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Luxembourg City</div>",
-    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Luxembourg City</div>\n\n<div class=\"info\">Officially Luxembourg.</div>"
-   },
-   {
-    "id": 1708201008496,
-    "n": 1708201008463,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-luxembourg.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-luxembourg.svg\" /></div>\n<div class=\"info\">Flag similar to Netherlands (darker blue).</div>"
-   },
-   {
-    "id": 1708201008497,
-    "n": 1708201008463,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-luxembourg.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-luxembourg.png\" /></div>"
-   },
-   {
-    "id": 1708201008498,
-    "n": 1708201008466,
-    "q": "<div class=\"value value--top\">North Macedonia</div>\n  <div class=\"info\">Formerly known as Macedonia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Skopje</div>"
+    "id": 1708201008392,
+    "n": 1708201008383,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-wales.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Wales</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-wales.svg\" /></div>"
    },
    {
     "id": 1708201008499,
@@ -768,478 +1170,10 @@
     "a": "<div id=answer class=\"value value--top\">North Macedonia</div>\n<div class=\"info\">Formerly known as Macedonia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Skopje</div>"
    },
    {
-    "id": 1708201008500,
-    "n": 1708201008466,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-north_macedonia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">North Macedonia</div>\n<div class=\"info\">Formerly known as Macedonia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-north_macedonia.svg\" /></div>"
-   },
-   {
-    "id": 1708201008501,
-    "n": 1708201008466,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-north_macedonia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">North Macedonia</div>\n<div class=\"info\">Formerly known as Macedonia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-north_macedonia.png\" /></div>"
-   },
-   {
-    "id": 1708201008502,
-    "n": 1708201008468,
-    "q": "<div class=\"value value--top\">Malta</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Valletta</div>"
-   },
-   {
-    "id": 1708201008503,
-    "n": 1708201008468,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Valletta</div>",
-    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Valletta</div>"
-   },
-   {
-    "id": 1708201008504,
-    "n": 1708201008468,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-malta.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-malta.svg\" /></div>"
-   },
-   {
-    "id": 1708201008505,
-    "n": 1708201008468,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-malta.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Malta</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-malta.png\" /></div>"
-   },
-   {
-    "id": 1708201008506,
-    "n": 1708201008470,
-    "q": "<div class=\"value value--top\">Moldova</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Chișinău</div>"
-   },
-   {
-    "id": 1708201008507,
-    "n": 1708201008470,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Chișinău</div>",
-    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Chișinău</div>"
-   },
-   {
-    "id": 1708201008508,
-    "n": 1708201008470,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-moldova.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-moldova.svg\" /></div>\n<div class=\"info\">Flag similar to Andorra (narrower, coat of arms with motto).</div>"
-   },
-   {
-    "id": 1708201008509,
-    "n": 1708201008470,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-moldova.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-moldova.png\" /></div>"
-   },
-   {
-    "id": 1708201008510,
-    "n": 1708201008472,
-    "q": "<div class=\"value value--top\">Monaco</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Monaco</div>"
-   },
-   {
-    "id": 1708201008511,
-    "n": 1708201008472,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Monaco</div>",
-    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Monaco</div>"
-   },
-   {
-    "id": 1708201008512,
-    "n": 1708201008472,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-monaco.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-monaco.svg\" /></div>\n<div class=\"info\">Flag similar to Indonesia (wider, brighter red), Poland (red and white flipped, wider).</div>"
-   },
-   {
-    "id": 1708201008513,
-    "n": 1708201008472,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-monaco.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-monaco.png\" /></div>"
-   },
-   {
-    "id": 1708201008514,
-    "n": 1708201008474,
-    "q": "<div class=\"value value--top\">Montenegro</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Podgorica</div>\n<div class=\"info\">Cetinje is an honorary capital.</div>"
-   },
-   {
-    "id": 1708201008515,
-    "n": 1708201008474,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Podgorica</div>",
-    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Podgorica</div>\n\n<div class=\"info\">Cetinje is an honorary capital.</div>"
-   },
-   {
-    "id": 1708201008516,
-    "n": 1708201008474,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-montenegro.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-montenegro.svg\" /></div>"
-   },
-   {
-    "id": 1708201008517,
-    "n": 1708201008474,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-montenegro.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-montenegro.png\" /></div>"
-   },
-   {
-    "id": 1708201008518,
-    "n": 1708201008476,
-    "q": "<div class=\"value value--top\">Netherlands</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Amsterdam</div>\n<div class=\"info\">While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.</div>"
-   },
-   {
-    "id": 1708201008519,
-    "n": 1708201008476,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Amsterdam</div>",
-    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Amsterdam</div>\n\n<div class=\"info\">While Amsterdam is the official capital, The Hague is the seat of the executive and legislative branches.</div>"
-   },
-   {
-    "id": 1708201008520,
-    "n": 1708201008476,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-netherlands.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-netherlands.svg\" /></div>\n<div class=\"info\">Flag similar to Luxembourg (lighter blue).</div>"
-   },
-   {
-    "id": 1708201008521,
-    "n": 1708201008476,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-netherlands.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Netherlands</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-netherlands.png\" /></div>"
-   },
-   {
-    "id": 1708201008522,
-    "n": 1708201008479,
-    "q": "<div class=\"value value--top\">Norway</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Oslo</div>"
-   },
-   {
-    "id": 1708201008523,
-    "n": 1708201008479,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Oslo</div>",
-    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Oslo</div>"
-   },
-   {
-    "id": 1708201008524,
-    "n": 1708201008479,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-norway.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-norway.svg\" /></div>\n<div class=\"info\">Flag similar to Iceland (blue background, red cross), Faroe Islands (white background, red and blue cross).</div>"
-   },
-   {
-    "id": 1708201008525,
-    "n": 1708201008479,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-norway.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-norway.png\" /></div>"
-   },
-   {
-    "id": 1708201008526,
-    "n": 1708201008481,
-    "q": "<div class=\"value value--top\">Poland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Warsaw</div>"
-   },
-   {
-    "id": 1708201008527,
-    "n": 1708201008481,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Warsaw</div>",
-    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Warsaw</div>"
-   },
-   {
-    "id": 1708201008528,
-    "n": 1708201008481,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-poland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-poland.svg\" /></div>\n<div class=\"info\">Flag similar to Indonesia (white and red flipped, brighter red), Monaco (white and red flipped, narrower).</div>"
-   },
-   {
-    "id": 1708201008529,
-    "n": 1708201008481,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-poland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Poland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-poland.png\" /></div>"
-   },
-   {
-    "id": 1708201008530,
-    "n": 1708201008483,
-    "q": "<div class=\"value value--top\">Portugal</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Lisbon</div>"
-   },
-   {
-    "id": 1708201008531,
-    "n": 1708201008483,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Lisbon</div>",
-    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Lisbon</div>"
-   },
-   {
-    "id": 1708201008532,
-    "n": 1708201008483,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-portugal.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-portugal.svg\" /></div>"
-   },
-   {
-    "id": 1708201008533,
-    "n": 1708201008483,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-portugal.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Portugal</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-portugal.png\" /></div>"
-   },
-   {
-    "id": 1708201008534,
-    "n": 1708201008485,
-    "q": "<div class=\"value value--top\">Romania</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bucharest</div>"
-   },
-   {
-    "id": 1708201008535,
-    "n": 1708201008485,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bucharest</div>",
-    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bucharest</div>"
-   },
-   {
-    "id": 1708201008536,
-    "n": 1708201008485,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-romania.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-romania.svg\" /></div>\n<div class=\"info\">Flag similar to Chad (slightly darker blue).</div>"
-   },
-   {
-    "id": 1708201008537,
-    "n": 1708201008485,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-romania.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-romania.png\" /></div>"
-   },
-   {
-    "id": 1708201008538,
-    "n": 1708201008487,
-    "q": "<div class=\"value value--top\">Russia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Moscow</div>"
-   },
-   {
-    "id": 1708201008539,
-    "n": 1708201008487,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Moscow</div>",
-    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Moscow</div>"
-   },
-   {
-    "id": 1708201008540,
-    "n": 1708201008487,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-russia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-russia.svg\" /></div>\n<div class=\"info\">Flag similar to Slovakia (with coat of arms).</div>"
-   },
-   {
-    "id": 1708201008541,
-    "n": 1708201008487,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-russia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Russia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-russia.png\" /></div>"
-   },
-   {
-    "id": 1708201008542,
-    "n": 1708201008489,
-    "q": "<div class=\"value value--top\">San Marino</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">City of San Marino</div>"
-   },
-   {
-    "id": 1708201008543,
-    "n": 1708201008489,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">City of San Marino</div>",
-    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">City of San Marino</div>"
-   },
-   {
-    "id": 1708201008544,
-    "n": 1708201008489,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-san_marino.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-san_marino.svg\" /></div>"
-   },
-   {
-    "id": 1708201008545,
-    "n": 1708201008489,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-san_marino.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-san_marino.png\" /></div>"
-   },
-   {
-    "id": 1708201008546,
-    "n": 1708201008492,
-    "q": "<div class=\"value value--top\">Serbia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Belgrade</div>"
-   },
-   {
-    "id": 1708201008547,
-    "n": 1708201008492,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Belgrade</div>",
-    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Belgrade</div>"
-   },
-   {
-    "id": 1708201008548,
-    "n": 1708201008492,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-serbia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-serbia.svg\" /></div>"
-   },
-   {
-    "id": 1708201008549,
-    "n": 1708201008492,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-serbia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-serbia.png\" /></div>"
-   },
-   {
-    "id": 1708201008550,
-    "n": 1708201008494,
-    "q": "<div class=\"value value--top\">Slovakia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bratislava</div>"
-   },
-   {
-    "id": 1708201008551,
-    "n": 1708201008494,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bratislava</div>",
-    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bratislava</div>"
-   },
-   {
-    "id": 1708201008552,
-    "n": 1708201008494,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-slovakia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-slovakia.svg\" /></div>\n<div class=\"info\">Flag similar to Russia (no coat of arms), Slovenia (wider, smaller coat of arms).</div>"
-   },
-   {
-    "id": 1708201008553,
-    "n": 1708201008494,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-slovakia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-slovakia.png\" /></div>"
-   },
-   {
-    "id": 1708201008554,
-    "n": 1708201008496,
-    "q": "<div class=\"value value--top\">Slovenia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Ljubljana</div>"
-   },
-   {
-    "id": 1708201008555,
-    "n": 1708201008496,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Ljubljana</div>",
-    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Ljubljana</div>"
-   },
-   {
-    "id": 1708201008556,
-    "n": 1708201008496,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-slovenia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-slovenia.svg\" /></div>\n<div class=\"info\">Flag similar to Slovakia (narrower, bigger coat of arms).</div>"
-   },
-   {
-    "id": 1708201008557,
-    "n": 1708201008496,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-slovenia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Slovenia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-slovenia.png\" /></div>"
-   },
-   {
-    "id": 1708201008558,
-    "n": 1708201008499,
-    "q": "<div class=\"value value--top\">Spain</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Madrid</div>"
-   },
-   {
-    "id": 1708201008559,
-    "n": 1708201008499,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Madrid</div>",
-    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Madrid</div>"
-   },
-   {
-    "id": 1708201008560,
-    "n": 1708201008499,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-spain.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-spain.svg\" /></div>"
-   },
-   {
-    "id": 1708201008561,
-    "n": 1708201008499,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-spain.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Spain</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-spain.png\" /></div>"
-   },
-   {
-    "id": 1708201008562,
-    "n": 1708201008501,
-    "q": "<div class=\"value value--top\">Sweden</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Stockholm</div>"
-   },
-   {
-    "id": 1708201008563,
-    "n": 1708201008501,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Stockholm</div>",
-    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Stockholm</div>"
-   },
-   {
-    "id": 1708201008564,
-    "n": 1708201008501,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-sweden.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-sweden.svg\" /></div>"
-   },
-   {
-    "id": 1708201008565,
-    "n": 1708201008501,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-sweden.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-sweden.png\" /></div>"
-   },
-   {
-    "id": 1708201008566,
-    "n": 1708201008503,
-    "q": "<div class=\"value value--top\">Switzerland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bern</div>\n<div class=\"info\">Switzerland has no official capital; Bern is the de facto capital.</div>"
-   },
-   {
-    "id": 1708201008567,
-    "n": 1708201008503,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bern</div>",
-    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bern</div>\n\n<div class=\"info\">Switzerland has no official capital; Bern is the de facto capital.</div>"
-   },
-   {
-    "id": 1708201008568,
-    "n": 1708201008503,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-switzerland.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-switzerland.svg\" /></div>"
-   },
-   {
-    "id": 1708201008569,
-    "n": 1708201008503,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-switzerland.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Switzerland</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-switzerland.png\" /></div>"
-   },
-   {
-    "id": 1708201008574,
-    "n": 1708201008507,
-    "q": "<div class=\"value value--top\">Ukraine</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Kyiv</div>\n<div class=\"info\">Also known as Kiev.</div>"
-   },
-   {
-    "id": 1708201008575,
-    "n": 1708201008507,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Kyiv</div>",
-    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Kyiv</div>\n\n<div class=\"info\">Also known as Kiev.</div>"
-   },
-   {
-    "id": 1708201008576,
-    "n": 1708201008507,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-ukraine.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-ukraine.svg\" /></div>"
-   },
-   {
-    "id": 1708201008577,
-    "n": 1708201008507,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-ukraine.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Ukraine</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-ukraine.png\" /></div>"
-   },
-   {
-    "id": 1708201008578,
-    "n": 1708201008509,
-    "q": "<div class=\"value value--top\">Vatican City</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Vatican City</div>"
-   },
-   {
-    "id": 1708201008579,
-    "n": 1708201008509,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vatican City</div>",
-    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vatican City</div>"
-   },
-   {
-    "id": 1708201008580,
-    "n": 1708201008509,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-vatican_city.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-vatican_city.svg\" /></div>"
-   },
-   {
-    "id": 1708201008581,
-    "n": 1708201008509,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-vatican_city.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-vatican_city.png\" /></div>"
-   },
-   {
-    "id": 1708201008582,
-    "n": 1708201008512,
-    "q": "<div class=\"value value--top\">Armenia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Yerevan</div>"
+    "id": 1708201009158,
+    "n": 1708201008844,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-kosovo.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-kosovo.svg\" /></div>"
    },
    {
     "id": 1708201008583,
@@ -1248,118 +1182,40 @@
     "a": "<div id=answer class=\"value value--top\">Armenia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Yerevan</div>"
    },
    {
-    "id": 1708201008584,
-    "n": 1708201008512,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-armenia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Armenia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-armenia.svg\" /></div>"
+    "id": 1708201008449,
+    "n": 1708201008427,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-croatia.png\"></div>",
+    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-croatia.png\"></div>"
    },
    {
-    "id": 1708201008585,
-    "n": 1708201008512,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-armenia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Armenia</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-armenia.png\" /></div>"
+    "id": 1708201008435,
+    "n": 1708201008418,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Brussels</div>",
+    "a": "<div id=answer class=\"value value--top\">Belgium</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Brussels</div>"
    },
    {
-    "id": 1708201009156,
-    "n": 1708201008844,
-    "q": "<div class=\"value value--top\">Kosovo</div>\n  <div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Pristina</div>"
+    "id": 1708201008401,
+    "n": 1708201008388,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-germany.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-germany.png\" /></div>"
    },
    {
-    "id": 1708201009157,
-    "n": 1708201008844,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Pristina</div>",
-    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Pristina</div>"
+    "id": 1708201008496,
+    "n": 1708201008463,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-luxembourg.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Luxembourg</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-luxembourg.svg\" /></div>\n<div class=\"info\">Flag similar to Netherlands (darker blue).</div>"
    },
    {
-    "id": 1708201009158,
-    "n": 1708201008844,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-kosovo.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-kosovo.svg\" /></div>"
+    "id": 1708201008479,
+    "n": 1708201008449,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Rome</div>",
+    "a": "<div id=answer class=\"value value--top\">Italy</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Rome</div>"
    },
    {
-    "id": 1708201009159,
-    "n": 1708201008844,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-kosovo.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-kosovo.png\" /></div>"
-   },
-   {
-    "id": 1708201009181,
-    "n": 1708201008870,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-azores.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Azores</div>\n<div class=\"info\">Autonomous region of Portugal.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-azores.png\" /></div>"
-   },
-   {
-    "id": 1708201009187,
-    "n": 1708201008877,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-gibraltar.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Gibraltar</div>\n<div class=\"info\">Overseas territory of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-gibraltar.png\" /></div>"
-   },
-   {
-    "id": 1708201009188,
-    "n": 1708201008879,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-guernsey.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Guernsey</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-guernsey.png\" /></div>"
-   },
-   {
-    "id": 1708201009189,
-    "n": 1708201008882,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-isle_of_man.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Isle of Man</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-isle_of_man.png\" /></div>"
-   },
-   {
-    "id": 1708201009190,
-    "n": 1708201008884,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-jersey.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Jersey</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-jersey.png\" /></div>"
-   },
-   {
-    "id": 1708201009197,
-    "n": 1708201008891,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-madeira.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Madeira</div>\n<div class=\"info\">Autonomous region of Portugal.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-madeira.png\" /></div>"
-   },
-   {
-    "id": 1708201009242,
-    "n": 1708201008920,
-    "q": "<div class=\"value value--top\">Åland Islands</div>\n  <div class=\"info\">Autonomous region of Finland.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Mariehamn</div>"
-   },
-   {
-    "id": 1708201009243,
-    "n": 1708201008920,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Mariehamn</div>",
-    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Mariehamn</div>"
-   },
-   {
-    "id": 1708201009244,
-    "n": 1708201008920,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-aland_islands.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-aland_islands.svg\" /></div>"
-   },
-   {
-    "id": 1708201009245,
-    "n": 1708201008920,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-aland_islands.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-aland_islands.png\" /></div>"
-   },
-   {
-    "id": 1708201009246,
-    "n": 1708201008922,
-    "q": "<div class=\"value value--top\">South Ossetia</div>\n  <div class=\"info\">Independent state claimed by Georgia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tskhinvali</div>"
-   },
-   {
-    "id": 1708201009247,
-    "n": 1708201008922,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tskhinvali</div>",
-    "a": "<div id=answer class=\"value value--top\">South Ossetia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tskhinvali</div>"
-   },
-   {
-    "id": 1708201009248,
-    "n": 1708201008922,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-south_ossetia.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">South Ossetia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-south_ossetia.svg\" /></div>"
+    "id": 1708201008517,
+    "n": 1708201008474,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-montenegro.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Montenegro</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-montenegro.png\" /></div>"
    },
    {
     "id": 1708201009249,
@@ -1368,52 +1224,22 @@
     "a": "<div id=answer class=\"value value--top\">South Ossetia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-south_ossetia.png\" /></div>"
    },
    {
-    "id": 1708201009256,
-    "n": 1708201008931,
-    "q": "<div class=\"value value--top\">Abkhazia</div>\n  <div class=\"info\">Independent state claimed by Georgia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Sukhumi</div>"
+    "id": 1708201008433,
+    "n": 1708201008414,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-belarus.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Belarus</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-belarus.png\" /></div>"
    },
    {
-    "id": 1708201009257,
-    "n": 1708201008931,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sukhumi</div>",
-    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sukhumi</div>"
+    "id": 1708201008543,
+    "n": 1708201008489,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">City of San Marino</div>",
+    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">City of San Marino</div>"
    },
    {
-    "id": 1708201009258,
-    "n": 1708201008931,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-abkhazia.svg\"></div>",
-    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-abkhazia.svg\"></div>"
-   },
-   {
-    "id": 1708201009259,
-    "n": 1708201008931,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-abkhazia.png\"></div>",
-    "a": "<div id=answer class=\"value value--top\">Abkhazia</div>\n<div class=\"info\">Independent state claimed by Georgia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-abkhazia.png\"></div>"
-   },
-   {
-    "id": 1708201009265,
-    "n": 1708201008937,
-    "q": "<div class=\"value value--top\">Transnistria</div>\n  <div class=\"info\">Independent state claimed by Moldova.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
-    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tiraspol</div>"
-   },
-   {
-    "id": 1708201009266,
-    "n": 1708201008937,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tiraspol</div>",
-    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tiraspol</div>"
-   },
-   {
-    "id": 1708201009267,
-    "n": 1708201008937,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-transnistria.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-transnistria.svg\" /></div>"
-   },
-   {
-    "id": 1708201009268,
-    "n": 1708201008937,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-transnistria.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-transnistria.png\" /></div>"
+    "id": 1708201009243,
+    "n": 1708201008920,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Mariehamn</div>",
+    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Mariehamn</div>"
    },
    {
     "id": 1708201009269,
@@ -1422,10 +1248,94 @@
     "a": "<div id=answer class=\"value value--top\">Sardinia</div>\n<div class=\"info\">Autonomous region of Italy.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-sardinia.png\" /></div>"
    },
    {
+    "id": 1708201008548,
+    "n": 1708201008492,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-serbia.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Serbia</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-serbia.svg\" /></div>"
+   },
+   {
+    "id": 1708201008493,
+    "n": 1708201008460,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-lithuania.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Lithuania</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-lithuania.png\" /></div>"
+   },
+   {
+    "id": 1708201008379,
+    "n": 1708201008376,
+    "q": "<div class=\"value value--top\">United Kingdom</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>"
+   },
+   {
+    "id": 1708201009159,
+    "n": 1708201008844,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-kosovo.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Kosovo</div>\n<div class=\"info\">Partially recognised state claimed by Serbia.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-kosovo.png\" /></div>"
+   },
+   {
+    "id": 1708201008523,
+    "n": 1708201008479,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Oslo</div>",
+    "a": "<div id=answer class=\"value value--top\">Norway</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Oslo</div>"
+   },
+   {
+    "id": 1708201008420,
+    "n": 1708201008404,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-andorra.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Andorra</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-andorra.svg\" /></div>\n<div class=\"info\">Flag similar to Moldova (wider, coat of arms with eagle).</div>"
+   },
+   {
+    "id": 1708201009189,
+    "n": 1708201008882,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-isle_of_man.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Isle of Man</div>\n<div class=\"info\">Crown dependency of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-isle_of_man.png\" /></div>"
+   },
+   {
+    "id": 1708201009245,
+    "n": 1708201008920,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-aland_islands.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Åland Islands</div>\n<div class=\"info\">Autonomous region of Finland.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-aland_islands.png\" /></div>"
+   },
+   {
+    "id": 1708201008447,
+    "n": 1708201008427,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Zagreb</div>",
+    "a": "<div id=answer class=\"value value--top\">Croatia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Zagreb</div>"
+   },
+   {
+    "id": 1708201008551,
+    "n": 1708201008494,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Bratislava</div>",
+    "a": "<div id=answer class=\"value value--top\">Slovakia</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Bratislava</div>"
+   },
+   {
+    "id": 1708201008513,
+    "n": 1708201008472,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-monaco.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Monaco</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-monaco.png\" /></div>"
+   },
+   {
+    "id": 1708201008375,
+    "n": 1708201008373,
+    "q": "<div class=\"value value--top\">Scotland</div>\n  <div class=\"info\">Constituent country of the United Kingdom.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Edinburgh</div>"
+   },
+   {
+    "id": 1708201008554,
+    "n": 1708201008496,
+    "q": "<div class=\"value value--top\">Slovenia</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Ljubljana</div>"
+   },
+   {
     "id": 1708201009270,
     "n": 1708201008941,
     "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-kaliningrad_oblast.png\" /></div>",
     "a": "<div id=answer class=\"value value--top\">Kaliningrad Oblast</div>\n<div class=\"info\">Oblast (administrative region) of the Russian Federation.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-kaliningrad_oblast.png\" /></div>"
+   },
+   {
+    "id": 1708201008466,
+    "n": 1708201008441,
+    "q": "<div class=\"value value--top\">Finland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Helsinki</div>"
    },
    {
     "id": 1708201009273,
@@ -1434,40 +1344,130 @@
     "a": "<div id=answer class=\"value value--top\">Corsica</div>\n<div class=\"info\">Region of France.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-corsica.png\" /></div>"
    },
    {
-    "id": 1708201009274,
-    "n": 1708201008949,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-european_union.svg\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">European Union</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-european_union.svg\" /></div>"
+    "id": 1708201008439,
+    "n": 1708201008421,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Sarajevo</div>",
+    "a": "<div id=answer class=\"value value--top\">Bosnia and Herzegovina</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Sarajevo</div>"
    },
    {
-    "id": 1708201009275,
-    "n": 1708201008949,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-european_union.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">European Union</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-european_union.png\" /></div>"
+    "id": 1708201008536,
+    "n": 1708201008485,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-romania.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Romania</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-romania.svg\" /></div>\n<div class=\"info\">Flag similar to Chad (slightly darker blue).</div>"
    },
    {
-    "id": 1708201009297,
-    "n": 1708201008999,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-balkan_peninsula.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Balkan Peninsula</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-balkan_peninsula.png\" /></div>"
+    "id": 1708201008544,
+    "n": 1708201008489,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-san_marino.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-san_marino.svg\" /></div>"
    },
    {
-    "id": 1708201009318,
-    "n": 1708201009045,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-scandinavia.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Scandinavia</div>\n<div class=\"info\">Historical and cultural region in Northern Europe, which includes the countries of Denmark, Norway and Sweden, and sometimes Finland and Iceland.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-scandinavia.png\" /></div>"
+    "id": 1708201008384,
+    "n": 1708201008378,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Belfast</div>",
+    "a": "<div id=answer class=\"value value--top\">Northern Ireland</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Belfast</div>"
    },
    {
-    "id": 1708201009321,
-    "n": 1708201009053,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-sicily.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Sicily</div>\n<div class=\"info\">Autonomous region of Italy.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-sicily.png\" /></div>"
+    "id": 1708201009246,
+    "n": 1708201008922,
+    "q": "<div class=\"value value--top\">South Ossetia</div>\n  <div class=\"info\">Independent state claimed by Georgia.</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Tskhinvali</div>"
    },
    {
-    "id": 1708201009335,
-    "n": 1708201009083,
-    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-svalbard.png\" /></div>",
-    "a": "<div id=answer class=\"value value--top\">Svalbard</div>\n<div class=\"info\">Unincorporated internal area of Norway.</div>\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-svalbard.png\" /></div>"
+    "id": 1708201008430,
+    "n": 1708201008414,
+    "q": "<div class=\"value value--top\">Belarus</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Minsk</div>"
+   },
+   {
+    "id": 1708201008425,
+    "n": 1708201008407,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-austria.png\"></div>",
+    "a": "<div id=answer class=\"value value--top\">Austria</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-austria.png\"></div>"
+   },
+   {
+    "id": 1708201009266,
+    "n": 1708201008937,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tiraspol</div>",
+    "a": "<div id=answer class=\"value value--top\">Transnistria</div>\n<div class=\"info\">Independent state claimed by Moldova.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tiraspol</div>"
+   },
+   {
+    "id": 1708201008579,
+    "n": 1708201008509,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Vatican City</div>",
+    "a": "<div id=answer class=\"value value--top\">Vatican City</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Vatican City</div>"
+   },
+   {
+    "id": 1708201008434,
+    "n": 1708201008418,
+    "q": "<div class=\"value value--top\">Belgium</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Brussels</div>"
+   },
+   {
+    "id": 1708201008400,
+    "n": 1708201008388,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-germany.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Germany</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-germany.svg\" /></div>"
+   },
+   {
+    "id": 1708201008488,
+    "n": 1708201008456,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-liechtenstein.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Liechtenstein</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-liechtenstein.svg\" /></div>"
+   },
+   {
+    "id": 1708201008545,
+    "n": 1708201008489,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-san_marino.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">San Marino</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-san_marino.png\" /></div>"
+   },
+   {
+    "id": 1708201008508,
+    "n": 1708201008470,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Flag</div>\n  <div class=\"value value--image value--front\"><img src=\"media/ug-flag-moldova.svg\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Flag</div>\n<div class=\"value value--image value--back\"><img src=\"media/ug-flag-moldova.svg\" /></div>\n<div class=\"info\">Flag similar to Andorra (narrower, coat of arms with motto).</div>"
+   },
+   {
+    "id": 1708201008558,
+    "n": 1708201008499,
+    "q": "<div class=\"value value--top\">Spain</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Madrid</div>"
+   },
+   {
+    "id": 1708201008565,
+    "n": 1708201008501,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-sweden.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Sweden</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-sweden.png\" /></div>"
+   },
+   {
+    "id": 1708201008372,
+    "n": 1708201008370,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">London</div>\n  <div class=\"info\">Hint: Not a sovereign country</div>",
+    "a": "<div id=answer class=\"value value--top\">England</div>\n<div class=\"info\">Constituent country of the United Kingdom.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">London</div>\n<div class=\"info\">Hint: Not a sovereign country</div>"
+   },
+   {
+    "id": 1708201008566,
+    "n": 1708201008503,
+    "q": "<div class=\"value value--top\">Switzerland</div>\n  \n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">?</div>",
+    "a": "<div class=\"type\">Capital</div>\n<div class=\"value\">Bern</div>\n<div class=\"info\">Switzerland has no official capital; Bern is the de facto capital.</div>"
+   },
+   {
+    "id": 1708201008463,
+    "n": 1708201008438,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Tórshavn</div>",
+    "a": "<div id=answer class=\"value value--top\">Faroe Islands</div>\n<div class=\"info\">Constituent country in the Kingdom of Denmark.</div>\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Tórshavn</div>"
+   },
+   {
+    "id": 1708201008413,
+    "n": 1708201008397,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Location</div>\n  <div class=\"value value--image\"><img src=\"media/ug-map-hungary.png\" /></div>",
+    "a": "<div id=answer class=\"value value--top\">Hungary</div>\n\n\n<hr>\n\n<div class=\"type\">Location</div>\n<div class=\"value value--image\"><img src=\"media/ug-map-hungary.png\" /></div>"
+   },
+   {
+    "id": 1708201008507,
+    "n": 1708201008470,
+    "q": "<div class=\"value value--top\">?</div>\n\n  <hr>\n\n  <div class=\"type\">Capital</div>\n  <div class=\"value\">Chișinău</div>",
+    "a": "<div id=answer class=\"value value--top\">Moldova</div>\n\n\n<hr>\n\n<div class=\"type\">Capital</div>\n<div class=\"value\">Chișinău</div>"
    }
   ]
  }
