@@ -117,6 +117,7 @@ function computeSummary() {
     if (excluded(deck.name)) continue;
     const group = groupOf(deck.name);
     for (const c of deck.cards) {
+      if (val('sus.' + c.id)) continue; // manually suspended — out of all queues
       const r = val('c.' + c.id);
       if (isLearning(r)) { if (dueMs(r) <= now) learn++; }
       else if (val('b.' + c.n) === todayStr()) continue;

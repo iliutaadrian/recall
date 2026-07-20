@@ -91,11 +91,17 @@ h1 small { color: var(--muted); font-weight: 400; font-size: 13px; margin-left: 
 .cardface img { max-width: 100%; height: auto; border-radius: 8px; margin: 6px auto; }
 .cardface audio { width: 100%; margin-top: 8px; }
 .cardface hr { border: none; border-top: 1px solid var(--line); margin: 14px 20%; }
+.cardface .q { font-weight: 650; }
 .cardface .front { font-weight: 650; }
 .cardface .es, .cardface .value { color: var(--again); font-weight: 700; font-size: 1.05em; margin: 6px 0 2px; }
 .cardface .ro { color: var(--good); }
 .cardface .note, .cardface .info { color: var(--muted); font-style: italic; font-size: .82em; margin-top: 10px; }
 .cardface .type { color: var(--muted); font-size: .7em; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.cardface .name { font-weight: 700; font-size: 1.15em; margin: 2px 0; }
+.cardface .synonym { color: var(--muted); font-size: .85em; margin-bottom: 10px; }
+.cardface .fact { margin: 7px 0; }
+.cardface .fact-label { display: block; color: var(--muted); font-size: .68em; text-transform: uppercase; letter-spacing: .05em; }
+.cardface .credits { font-size: .6em; color: var(--muted); margin-top: 12px; opacity: .7; }
 .actions { display: flex; gap: 8px; margin-top: 16px; }
 .actions button {
   flex: 1; border: none; border-radius: 12px; padding: 14px 0 12px; font-size: 15px; font-weight: 650;
@@ -143,6 +149,31 @@ h1 small { color: var(--muted); font-weight: 400; font-size: 13px; margin-left: 
 .setrow.sub > span { flex: none; white-space: nowrap; }
 @media (prefers-reduced-motion: no-preference) { .cardface { transition: opacity .12s ease; } }
 @media (max-width: 480px) { .kbd { display: none; } .cardface { font-size: 17.5px; } .actions button { font-size: 13.5px; } }
+/* card tools (review) */
+.cardtools { display: flex; gap: 8px; justify-content: center; margin-top: 14px; }
+.ctool { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 8px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+.ctool:hover { color: var(--fg); border-color: var(--muted); }
+/* hardest / suspended lists */
+.hardlist { display: flex; flex-direction: column; gap: 8px; }
+.hardrow { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; cursor: pointer; }
+.hardrow:hover { background: var(--line); }
+.hardrow .hq { flex: 1; min-width: 0; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hardrow .hd { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+.suspflag { color: var(--hard); font-size: 11px; font-weight: 600; }
+/* history overlay */
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: flex-end; justify-content: center; z-index: 50; }
+.sheet { background: var(--card); width: 100%; max-width: 520px; max-height: 82vh; overflow-y: auto; border-radius: 18px 18px 0 0; padding: 18px; box-shadow: var(--shadow); }
+@media (min-width: 560px) { .overlay { align-items: center; } .sheet { border-radius: 18px; } }
+.shead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.shead .x { background: none; border: none; color: var(--muted); font-size: 18px; cursor: pointer; }
+.qprev { font-size: 15px; margin-bottom: 6px; }
+.hsum { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+.susbtn { width: 100%; background: none; border: 1px solid var(--line); color: var(--fg); border-radius: 10px; padding: 10px; font-size: 13px; cursor: pointer; margin-bottom: 14px; }
+.hlist { display: flex; flex-direction: column; gap: 6px; }
+.hrow { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.hrow .ht { flex: 1; color: var(--muted); }
+.hrow .hi { color: var(--muted); font-variant-numeric: tabular-nums; }
+.hempty { color: var(--muted); font-size: 13px; }
 </style>
 </head>
 <body>
@@ -162,7 +193,7 @@ const store = {
 };
 
 // ---- cross-device sync (best-effort) ----
-const SYNCED = ['c.', 'nq.', 'h.', 'b.', 'set.'];
+const SYNCED = ['c.', 'nq.', 'h.', 'b.', 'set.', 'rl.', 'sus.'];
 const ts = store.get('ts') || {};
 function setSynced(k, v) { store.set(k, v); ts[k] = Date.now(); store.set('ts', ts); }
 function collectState() {
@@ -213,7 +244,31 @@ function schedFor(cfg = {}) {
 const cardKey = c => 'c.' + c.id;
 function reviveCard(r) { r.due = new Date(r.due); if (r.last_review) r.last_review = new Date(r.last_review); return r; }
 function getCard(c) { const r = store.get(cardKey(c)); return r ? reviveCard(r) : null; }
+// answer render: `a` is a role-keyed object {es,back,ro,note,...}; build styled divs in a fixed order.
+// falls back to a raw string for any not-yet-migrated card.
+const A_ORDER = ['es', 'en', 'value', 'ro', 'note', 'info', 'type',
+  'name', 'synonym', 'location', 'style', 'architect', 'period', 'description', 'credits'];
+// fact roles rendered with a visible label (architecture/geo); others render label-less.
+const A_LABELS = { location: 'Location', style: 'Main style', architect: 'Architect', period: 'Construction period', description: 'Description' };
+function renderAnswer(a) {
+  if (a == null) return '';
+  if (typeof a === 'string') return a;
+  const keys = [...A_ORDER.filter(k => a[k] != null), ...Object.keys(a).filter(k => !A_ORDER.includes(k))];
+  return keys.map(k => A_LABELS[k]
+    ? `<div class="fact"><span class="fact-label">${A_LABELS[k]}</span>${a[k]}</div>`
+    : `<div class="${k}">${a[k]}</div>`).join('');
+}
 const noteBuried = c => store.get('b.' + c.n) === todayStr();
+// manual suspend (indefinite hold) — keyed per card id, synced
+const isSuspended = c => !!store.get('sus.' + c.id);
+function toggleSuspend(c) { setSynced('sus.' + c.id, !isSuspended(c)); }
+// per-card review log: array of {r:rating 1-4, t:ms, iv:scheduled_days}, synced, capped
+const getLog = c => store.get('rl.' + c.id) || [];
+function pushLog(c, rating, iv) {
+  const log = getLog(c); log.push({ r: rating, t: Date.now(), iv });
+  if (log.length > 200) log.splice(0, log.length - 200);
+  setSynced('rl.' + c.id, log);
+}
 const isLearning = r => r && (r.state === State.Learning || r.state === State.Relearning);
 
 // ---- new-card budget: shared per top-level group (matches Anki's parent limit) ----
@@ -277,6 +332,7 @@ function subtreeLeaves(node, acc = []) {
 function leafStats(deck) {
   let due = 0, learn = 0, unseen = 0; const nowT = Date.now();
   for (const c of deck.cards) {
+    if (isSuspended(c)) continue;
     const r = getCard(c);
     if (isLearning(r)) { if (+r.due <= nowT) learn++; }
     else if (noteBuried(c)) continue;
@@ -367,6 +423,7 @@ function buildQueue(leaves, group) {
   const nowT = Date.now(), learnq = [], due = [], fresh = [];
   const budget = newRemaining(group);
   for (const deck of leaves) { if (excluded(deck.name)) continue; for (const c of deck.cards) {
+    if (isSuspended(c)) continue;
     const r = getCard(c);
     if (isLearning(r)) { if (+r.due <= nowT) learnq.push([+r.due, { deck, c }]); }
     else if (noteBuried(c)) continue;
@@ -394,6 +451,7 @@ function rate(deck, c, rating) {
   const { card: nc } = schedFor(effCfg(deck)).next(card, new Date(), rating);
   setSynced(cardKey(c), nc);
   setSynced('b.' + c.n, todayStr());
+  pushLog(c, rating, nc.scheduled_days);
   logReview();
 }
 function fmtIvl(ms) {
@@ -409,6 +467,7 @@ function renderCard() {
   state.view = 'review';
   while (state.idx < state.queue.length) {
     const { c } = state.queue[state.idx];
+    if (isSuspended(c)) { state.idx++; continue; }
     if (!isLearning(getCard(c)) && noteBuried(c)) { state.idx++; continue; }
     break;
   }
@@ -419,14 +478,18 @@ function renderCard() {
   const { deck, c } = state.queue[state.idx];
   const remaining = state.queue.length - state.idx;
   const flip = ov(deck.name).flip;
-  const front = flip ? c.a : c.q, back = flip ? c.q : c.a;
+  const qHtml = c.q, aHtml = renderAnswer(c.a);
+  const front = flip ? aHtml : qHtml, back = flip ? qHtml : aHtml;
   app.innerHTML = '';
   const v = el(`<div class="review">
     <div class="rtop"><button class="back">‹ Decks</button>
     <div class="title">${state.session.title}</div>
     <div class="counts"><b>${state.sessDone}</b> done · ${remaining} left</div></div>
     <div class="cardface"><div class="q">${front}</div>${state.showA ? `<hr class="divider"><div class="a">${back}</div>` : ''}</div>
-    <div class="actions"></div><div class="kbd"></div></div>`);
+    <div class="actions"></div><div class="kbd"></div>
+    <div class="cardtools"><button class="ctool" data-t="hist">History</button><button class="ctool" data-t="susp">Suspend</button></div></div>`);
+  v.querySelector('[data-t="hist"]').onclick = () => showHistory(deck, c);
+  v.querySelector('[data-t="susp"]').onclick = () => { toggleSuspend(c); state.showA = false; state.idx++; renderCard(); };
   const acts = v.querySelector('.actions'), kbd = v.querySelector('.kbd');
   if (!state.showA) {
     const b = el('<button class="showbtn">Show answer</button>');
@@ -456,6 +519,43 @@ function renderDone() {
     <div class="cardface"><div class="done"><b>All clear ✓</b>${state.sessDone} cards reviewed. Nothing due in ${state.session.title}.</div></div></div>`);
   v.querySelector('.back').onclick = () => { state.view = 'home'; render(); };
   app.appendChild(v);
+}
+
+// ---- per-card history + hardest-cards ----
+const RATE_LBL = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' };
+const RATE_CLS = { 1: 'b-again', 2: 'b-hard', 3: 'b-good', 4: 'b-easy' };
+const stripHtml = s => (s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+function logStats(log) {
+  const n = log.length, again = log.filter(e => e.r === 1).length, hard = log.filter(e => e.r === 2).length;
+  return { n, again, hard, rate: n ? again / n : 0 };
+}
+function suspendedCards() {
+  const rows = [];
+  for (const deck of state.decks) for (const c of deck.cards) if (isSuspended(c)) rows.push({ deck, c });
+  return rows;
+}
+function showHistory(deck, c) {
+  const log = getLog(c), s = logStats(log);
+  const dm = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const rows = [...log].reverse().map(e =>
+    `<div class="hrow"><span class="badge ${RATE_CLS[e.r]}">${RATE_LBL[e.r]}</span>
+     <span class="ht">${dm.format(new Date(e.t))}</span><span class="hi">${fmtIvl(e.iv * DAY)}</span></div>`).join('');
+  const ov = el(`<div class="overlay"><div class="sheet">
+    <div class="shead"><b>Card history</b><button class="x">✕</button></div>
+    <div class="qprev">${stripHtml(c.q)}</div>
+    <div class="hsum">${s.n} reviews · ${s.again} again · ${s.hard} hard · ${(s.rate * 100).toFixed(0)}% again-rate</div>
+    <button class="susbtn">${isSuspended(c) ? 'Un-suspend card' : 'Suspend card'}</button>
+    <div class="hlist">${rows || '<div class="hempty">No reviews yet.</div>'}</div>
+  </div></div>`);
+  const close = () => ov.remove();
+  ov.querySelector('.x').onclick = close;
+  ov.onclick = e => { if (e.target === ov) close(); };
+  ov.querySelector('.susbtn').onclick = () => {
+    toggleSuspend(c); close();
+    if (state.view === 'stats') renderStats();
+    else if (state.view === 'review') { state.showA = false; renderCard(); } // advance past now-suspended card
+  };
+  document.body.appendChild(ov);
 }
 
 // ---- progress / heatmap ----
@@ -502,6 +602,19 @@ function renderStats() {
     ${bar('New', neu, 'var(--easy)')}${bar('Learning', learning, 'var(--again)')}
     ${bar('Young (&lt;21d)', young, 'var(--hard)')}${bar('Mature (≥21d)', mature, 'var(--good)')}
   </div></div>`));
+  // suspended cards — tap to review/un-suspend
+  const susp = suspendedCards();
+  if (susp.length) {
+    const p = el(`<div class="panel"><h2>Suspended (${susp.length})</h2><div class="hardlist"></div></div>`);
+    const list = p.querySelector('.hardlist');
+    for (const r of susp) {
+      const row = el(`<div class="hardrow"><div class="hq">${stripHtml(r.c.q)}<span class="hd">${groupOf(r.deck)}</span></div><button class="ctool">Un-suspend</button></div>`);
+      row.querySelector('.ctool').onclick = e => { e.stopPropagation(); toggleSuspend(r.c); renderStats(); };
+      row.onclick = () => showHistory(r.deck, r.c);
+      list.appendChild(row);
+    }
+    app.appendChild(p);
+  }
   wireChrome();
 }
 
