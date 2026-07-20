@@ -1,8 +1,13 @@
 # Recall — homelab deploy (single Node/Express service), CasaOS-ready.
 #
-# Content (decks/) is baked into the image. Progress lives in ./state.json
-# next to this compose file (bind-mounted to /data/state.json) — the homelab
-# copy is the source of truth; deploys never overwrite it.
+# Content (decks/) is baked into the image AND bind-mounted from ./decks so it
+# can be edited live on the homelab: change a JSON, then POST /reload — no rebuild.
+# The bind mount shadows the baked copy, so ./decks on the homelab is canonical.
+#
+# Progress lives in ./data/state.json — the ./data DIRECTORY is bind-mounted to
+# /data (a whole dir, NOT a single file: atomic writes rename state.json.tmp ->
+# state.json inside the mount, which only persists across a directory mount).
+# Both ./decks and ./data are the homelab's source of truth; deploys never overwrite them.
 #
 #   docker compose up -d web
 #
@@ -22,7 +27,8 @@ services:
       STATE_FILE: /data/state.json
       PORT: "8790"
     volumes:
-      - ./state.json:/data/state.json # progress DB, bind-mounted next to compose
+      - ./data:/data # progress dir (holds state.json) — dir mount so atomic writes persist
+      - ./decks:/app/decks # content: edit JSON here on the homelab, then POST /reload (no rebuild)
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8790/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
       interval: 30s
@@ -42,9 +48,12 @@ services:
           description:
             en_us: Web UI
       volumes:
-        - container: /data/state.json
+        - container: /data
           description:
-            en_us: Progress database (state.json) — FSRS card states, streak, per-deck settings
+            en_us: Progress directory (holds state.json) — FSRS card states, streak, per-deck settings
+        - container: /app/decks
+          description:
+            en_us: Deck content (JSON + media) — edit here to add or change flashcards
 
 x-casaos:
   architectures:

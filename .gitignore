@@ -10,6 +10,9 @@ decks/state.json
 # Anki export packages / backups (large binaries)
 *.apkg
 
+# Local state snapshots / backups (never commit progress data)
+state.backup.*.json
+
 # macOS
 .DS_Store
 .playwright-mcp

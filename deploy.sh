@@ -4,9 +4,11 @@
 #
 #   ./deploy.sh          # build + deploy the app
 #
-# Content (decks/) is baked into the image. Progress (state.json) is the
-# homelab's source of truth: it lives at ${REMOTE_PATH}/state.json (bind-mounted
-# to /data/state.json) and is never overwritten by this script.
+# Content (all decks/*.json + media, recursively) is baked into the image AND
+# bind-mounted from ${REMOTE_PATH}/decks so it can be edited live on the homelab.
+# Progress lives at ${REMOTE_PATH}/data/state.json (./data bind-mounted to /data).
+# Both decks/ and data/ are the homelab's source of truth: this script SEEDS each
+# on first deploy (if absent) and never overwrites an existing copy afterward.
 set -euo pipefail
 
 # ── CONFIG ───────────────────────────────────────────────────────────────────
@@ -32,9 +34,18 @@ deploy_app() {
   docker save -o "$tar" "$IMAGE"
 
   echo "▶ transferring to ${HOMELAB_HOST}:${REMOTE_PATH}..."
-  ssh "$HOMELAB_HOST" "mkdir -p ${REMOTE_PATH}"
+  ssh "$HOMELAB_HOST" "mkdir -p ${REMOTE_PATH}/data"   # data/ holds state.json; never overwritten
   scp "$tar" "${HOMELAB_HOST}:/tmp/"
   scp "$COMPOSE_FILE" "${HOMELAB_HOST}:${REMOTE_PATH}/"
+
+  # Seed editable content on first deploy only; never clobber homelab edits afterward.
+  if ssh "$HOMELAB_HOST" "test -d ${REMOTE_PATH}/decks"; then
+    echo "▶ ${REMOTE_PATH}/decks exists — leaving homelab content untouched"
+  else
+    echo "▶ seeding ${REMOTE_PATH}/decks (first deploy: JSON + media)..."
+    scp -rq decks "${HOMELAB_HOST}:${REMOTE_PATH}/decks"
+    ssh "$HOMELAB_HOST" "rm -f ${REMOTE_PATH}/decks/state.json"  # progress lives in data/, not decks/
+  fi
 
   echo "▶ deploying on ${HOMELAB_HOST}..."
   ssh "$HOMELAB_HOST" bash -s <<EOF
