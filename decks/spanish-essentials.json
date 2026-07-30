@@ -6,8 +6,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "random"
     },
@@ -311,8 +316,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -358,16 +368,6 @@
         }
       },
       {
-        "id": 1784043627754,
-        "n": 1784043627753,
-        "q": "Why?",
-        "a": {
-          "es": "¿Por qué?",
-          "ro": "De ce?",
-          "note": "¿Por qué? (two words) asks why; porque (one word) means because."
-        }
-      },
-      {
         "id": 1784043627756,
         "n": 1784043627755,
         "q": "Help, I&#x27;m drowning!",
@@ -395,16 +395,6 @@
           "es": "¿Cuál es tu número de teléfono?",
           "ro": "Care este numărul tău de telefon?",
           "note": "Use cuál, not qué, before ser when asking &#x27;what is&#x27;."
-        }
-      },
-      {
-        "id": 1784043627762,
-        "n": 1784043627761,
-        "q": "Of course (yes)",
-        "a": {
-          "es": "Claro que sí / Por supuesto que sí",
-          "ro": "Sigur că da / Bineînțeles că da",
-          "note": "Claro que sí is the everyday emphatic yes."
         }
       },
       {
@@ -608,13 +598,33 @@
         }
       },
       {
+        "id": 1785300000001,
+        "n": 1785300000000,
+        "q": "She put on a red shirt for the party.",
+        "a": {
+          "es": "Se puso una camisa roja para la fiesta.",
+          "ro": "Și-a pus o cămașă roșie pentru petrecere.",
+          "note": "Ponerse = to put on (the one-time action of dressing); reflexive of poner."
+        }
+      },
+      {
+        "id": 1785300000003,
+        "n": 1785300000002,
+        "q": "She was wearing a red shirt at the party.",
+        "a": {
+          "es": "Llevaba una camisa roja en la fiesta.",
+          "ro": "Purta o cămașă roșie la petrecere.",
+          "note": "Llevaba (imperfect of llevar) = was wearing, an ongoing state, vs ponerse's single action."
+        }
+      },
+      {
         "id": 1784043627804,
         "n": 1784043627803,
-        "q": "She wore a red shirt for the party.",
+        "q": "She wore a red shirt at the party.",
         "a": {
-          "es": "Ella se puso una camiseta roja para la fiesta.",
-          "ro": "Ea și-a pus un tricou roșu pentru petrecere.",
-          "note": "Ponerse (reflexive) means to put on clothing."
+          "es": "Ella llevaba una camiseta roja en la fiesta.",
+          "ro": "Ea purta un tricou roșu la petrecere.",
+          "note": "Llevar means 'to wear' (to have clothing on)."
         }
       },
       {
@@ -814,7 +824,7 @@
         "a": {
           "es": "Llevan uniforme en el colegio",
           "ro": "Poartă uniformă la școală",
-          "note": "Uniforme stays singular for the general practice of wearing it."
+          "note": "Uniforme stays singular for the general practice of wearing it. escuela or colegio"
         }
       },
       {
@@ -926,8 +936,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -1071,22 +1086,17 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
     "cards": [
-      {
-        "id": 1784043627856,
-        "n": 1784043627855,
-        "q": "I love you",
-        "a": {
-          "es": "Te quiero",
-          "ro": "Te iubesc",
-          "note": "Te quiero suits family and friends; te amo is more intense."
-        }
-      },
       {
         "id": 1784043627858,
         "n": 1784043627857,
@@ -1152,9 +1162,9 @@
         "n": 1784043627869,
         "q": "What do you think of my new hairstyle?",
         "a": {
-          "es": "¿Qué piensas de mi nuevo peinado?",
+          "es": "¿Qué te parece mi nuevo peinado?",
           "ro": "Ce părere ai despre noua mea coafură?",
-          "note": "Pensar de asks for an opinion about something."
+          "note": "What does my new hairstyle seem like to you?"
         }
       },
       {
@@ -1396,8 +1406,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -1453,16 +1468,6 @@
         }
       },
       {
-        "id": 1784043627902,
-        "n": 1784043627901,
-        "q": "The weekend",
-        "a": {
-          "es": "El fin de semana",
-          "ro": "Sfârșitul de săptămână",
-          "note": "Literally &#x27;the end of the week&#x27;; plural is los fines de semana."
-        }
-      },
-      {
         "id": 1784043627904,
         "n": 1784043627903,
         "q": "What day is today?",
@@ -1485,7 +1490,7 @@
       {
         "id": 1784043627908,
         "n": 1784043627907,
-        "q": "Monday always feels like the longest day of the week.",
+        "q": "Monday always seems like the longest day of the week.",
         "a": {
           "es": "El lunes siempre parece el día más largo de la semana.",
           "ro": "Lunea pare mereu cea mai lungă zi din săptămână.",
@@ -1821,8 +1826,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -2116,8 +2126,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -2491,8 +2506,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -2856,8 +2876,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -3291,8 +3316,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -3606,8 +3636,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -3861,8 +3896,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -4106,8 +4146,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -4401,8 +4446,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -6076,8 +6126,13 @@
       "retention": 0.9,
       "newPerDay": 30,
       "revPerDay": 200,
-      "learnSteps": [1, 10],
-      "relearnSteps": [10],
+      "learnSteps": [
+        1,
+        10
+      ],
+      "relearnSteps": [
+        10
+      ],
       "maxIvl": 365,
       "order": "sequential"
     },
@@ -6675,4 +6730,3 @@
     ]
   }
 ]
-
